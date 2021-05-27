@@ -1,8 +1,9 @@
 doc file name
 
 [Link Text](Home)
+<https://github.com/>
 
 <dl>
-<dt>[Home](Home)</dt>
+<dt>term</dt>
 <dd>def</dd>
 </dl>
