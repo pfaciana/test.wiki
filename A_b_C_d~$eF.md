@@ -5,7 +5,6 @@ doc file name
 <dd>def</dd>
 </dl>
 
-<section id="layout-content">
 
 			<div class="refentry">
 
@@ -153,5 +152,3 @@ doc file name
 				
 				
 			</div>
-
-		</section>
