@@ -1,6 +1,6 @@
 doc file name
 
-[Link Text](http://example-url.com "Hover/Title Link Text")
+[Link Text](http://example-url.com)
 
 <dl>
 <dt>[Link Text](http://example-url.com "Hover/Title Link Text")</dt>
