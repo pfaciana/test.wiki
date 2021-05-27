@@ -6,6 +6,6 @@ doc file name
 http://example-url.com
 
 <dl>
-<dt>[Link Text](http://example-url.com "Hover/Title Link Text")</dt>
+<dt>[Link Text](Home)</dt>
 <dd>def</dd>
 </dl>
