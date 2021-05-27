@@ -19,7 +19,7 @@ Strikethrough with ~~two tildes~~
 ![Alt Text 1](https://snickersdayout.com/images/logo.png "Hover/Title Text 1")
 ![Alt Text 2][logo]
 
-[Relative Link](Interior.md "Hover/Title Link Text")
+[Relative Link](Interior "Hover/Title Link Text")
 [Link Text](http://example-url.com "Hover/Title Link Text")
 [Reference Text A][reference text A]
 [Reference Text 1][1]
