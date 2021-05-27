@@ -1,11 +1,8 @@
 doc file name
 
-[Link Text](http://example-url.com)
-[Link Text]
-(http://example-url.com)
-http://example-url.com
+[Link Text](Home)
 
 <dl>
-<dt>[Link Text](Home)</dt>
+<dt>[Home](Home)</dt>
 <dd>def</dd>
 </dl>
