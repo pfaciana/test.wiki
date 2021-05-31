@@ -1,0 +1,15 @@
+
+# get_woocommerce_currencies
+___
+Get full list of currency codes.
+
+### Description
+___
+
+```php
+get_woocommerce_currencies (  ) : array
+```
+
+### Returns
+___
+*(array)*

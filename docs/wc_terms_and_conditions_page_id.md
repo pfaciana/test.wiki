@@ -1,0 +1,22 @@
+
+# wc_terms_and_conditions_page_id
+___
+Get the terms and conditons page ID.
+
+### Description
+___
+
+```php
+wc_terms_and_conditions_page_id (  ) : int
+```
+
+### Returns
+___
+*(int)*
+
+### Changelog
+___
+
+|Version|Description|
+|---|---|
+|3.4.0|@since|
