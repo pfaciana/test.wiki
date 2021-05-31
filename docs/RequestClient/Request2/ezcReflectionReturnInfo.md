@@ -1,0 +1,40 @@
+
+# ezcReflectionReturnInfo
+___
+
+
+
+## Synopsis
+___
+
+```php
+trait ezcReflectionReturnInfo {
+
+  /* Traits */
+  use CurlProxyTrait2, A, B {
+    smallTalk from B;
+    bigTalk from A;
+    talk from B::bigTalk;
+  }
+
+  /* Constants */
+  None.
+
+  /* Properties */
+  None.
+
+  /* Methods */
+  public getReturnDescription (  )
+  public getReturnType ( string $name = NULL, $value = NULL, $expires = 1, $path = '', $domain = '', $secure = FALSE, $httponly = FALSE, $samesite = NULL, $maxage = NULL, string $post_status = NULL, array|string $args = NULL ) : object
+
+}  
+```
+
+
+
+## Table of Contents
+___
+### Methods
+___
+* [getReturnDescription](RequestClient_Request2_ezcReflectionReturnInfo~getReturnDescription.md)
+* [getReturnType](RequestClient_Request2_ezcReflectionReturnInfo~getReturnType.md) - Register a post status. Do not use before init.
