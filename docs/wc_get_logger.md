@@ -18,4 +18,4 @@ ___
 
 ### See Also
 ___
-* [WC_Logger_Interface](false)
+* WC_Logger_Interface

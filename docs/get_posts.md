@@ -31,7 +31,7 @@ ___
 
 ### See Also
 ___
-* [WP_Query::parse_query](false)
+* WP_Query::parse_query
 
 
 ### Changelog

@@ -27,7 +27,7 @@ ___
 
 ### See Also
 ___
-* [wp_clear_scheduled_hook](false)
+* wp_clear_scheduled_hook
 
 
 ### Changelog

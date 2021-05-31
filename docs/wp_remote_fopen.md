@@ -21,7 +21,7 @@ ___
 
 ### See Also
 ___
-* [wp_safe_remote_get](false)
+* wp_safe_remote_get
 
 
 ### Changelog

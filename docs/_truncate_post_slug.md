@@ -23,7 +23,7 @@ ___
 
 ### See Also
 ___
-* [utf8_uri_encode](false)
+* utf8_uri_encode
 
 
 ### Changelog

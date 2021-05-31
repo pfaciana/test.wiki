@@ -25,7 +25,7 @@ ___
 
 ### See Also
 ___
-* [wp_find_hierarchy_loop](false)
+* wp_find_hierarchy_loop
 
 
 ### Changelog

@@ -25,7 +25,7 @@ ___
 
 ### See Also
 ___
-* [wp_set_object_terms](false)
+* wp_set_object_terms
 
 
 ### Changelog

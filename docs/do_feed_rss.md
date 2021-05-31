@@ -12,7 +12,7 @@ do_feed_rss (  )
 
 ### See Also
 ___
-* [load_template](false)
+* load_template
 
 
 ### Changelog

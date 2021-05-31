@@ -33,7 +33,7 @@ ___
 ___
 *(array)* See above for description.
 
-### See Also
+### Usage
 ___
 #### Uses
 * [_wp_upload_dir](_wp_upload_dir)

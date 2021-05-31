@@ -12,7 +12,7 @@ do_feed_rdf (  )
 
 ### See Also
 ___
-* [load_template](false)
+* load_template
 
 
 ### Changelog

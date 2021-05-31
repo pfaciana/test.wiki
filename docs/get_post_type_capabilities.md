@@ -38,7 +38,7 @@ ___
 ### See Also
 ___
 * [register_post_type](register_post_type)
-* [map_meta_cap](false)
+* map_meta_cap
 
 
 ### Changelog

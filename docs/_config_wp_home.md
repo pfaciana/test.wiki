@@ -23,7 +23,7 @@ ___
 
 ### See Also
 ___
-* [WP_HOME](false)
+* WP_HOME
 
 
 ### Changelog
