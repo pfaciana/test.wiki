@@ -4,7 +4,9 @@ array_search  ( mixed $needle , array $haystack , bool $strict = false ) : int|s
 <a href="">asfd</a>
 ```
 
-[abc](def)
+**[text1](link1)**
+
+[t**ex**t2](link2)
 
 ### Parameters
 ___
