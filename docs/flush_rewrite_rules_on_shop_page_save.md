@@ -13,4 +13,4 @@ flush_rewrite_rules_on_shop_page_save (  )
 
 ___
 
-[Go back to the Table of Contents](Home)
+[Go back to the Phil's Table of Contents](Phil's-Table-of-Contents)
