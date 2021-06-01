@@ -13,3 +13,8 @@ public check_cart_item_stock (  ) : bool|WP_Error
 ### Returns
 ___
 *(bool|WP_Error)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

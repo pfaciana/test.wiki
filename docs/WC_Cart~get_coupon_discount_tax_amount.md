@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(float)* discount amount
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

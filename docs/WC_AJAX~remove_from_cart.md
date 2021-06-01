@@ -9,3 +9,8 @@ ___
 ```php
 public remove_from_cart (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

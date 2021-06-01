@@ -13,3 +13,8 @@ public get_applied_coupons (  ) : array
 ### Returns
 ___
 *(array)* of applied coupons
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

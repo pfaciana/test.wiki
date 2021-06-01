@@ -9,3 +9,8 @@ ___
 ```php
 public array $removed_cart_contents = [];
 ```
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -13,3 +13,8 @@ public getKey (  ) : mixed
 ### Returns
 ___
 *(mixed)* key name
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

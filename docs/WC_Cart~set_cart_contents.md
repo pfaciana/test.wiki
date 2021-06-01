@@ -14,3 +14,8 @@ public set_cart_contents ( array $value )
 ___
 #### value
 > **Required.** *(array)* Cart array.
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

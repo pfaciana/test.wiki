@@ -20,3 +20,8 @@ ___
 ### Returns
 ___
 *(string)* Url encoded string
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

@@ -16,3 +16,8 @@ ___
 > **Optional.** *(string)*  **Default: ''**
 #### include_variations
 > **Optional.** *(bool)* in search or not  **Default: FALSE**
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

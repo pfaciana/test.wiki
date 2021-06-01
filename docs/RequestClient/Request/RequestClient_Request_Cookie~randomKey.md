@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(int|string|null)*
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)

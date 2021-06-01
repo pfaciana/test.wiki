@@ -13,3 +13,8 @@ public get_cross_sells (  ) : array
 ### Returns
 ___
 *(array)* cross_sells (item ids)
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

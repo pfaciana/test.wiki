@@ -13,3 +13,8 @@ public needs_shipping (  ) : bool
 ### Returns
 ___
 *(bool)* whether or not the cart needs shipping
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

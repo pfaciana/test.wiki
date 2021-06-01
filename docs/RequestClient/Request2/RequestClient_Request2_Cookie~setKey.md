@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(mixed)* The key name
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

@@ -13,3 +13,8 @@ public needs_payment (  ) : bool
 ### Returns
 ___
 *(bool)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

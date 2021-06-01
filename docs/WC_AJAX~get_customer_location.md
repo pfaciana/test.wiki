@@ -9,3 +9,8 @@ ___
 ```php
 public get_customer_location (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

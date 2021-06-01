@@ -16,3 +16,8 @@ Checks two types of coupons: 1. Where a list of customer emails are set (limits 
 ___
 #### posted
 > **Required.** *(array)* Post data.
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

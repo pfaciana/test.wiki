@@ -14,3 +14,8 @@ public set_applied_coupons ( array $value = [] )
 ___
 #### value
 > **Optional.** *(array)* List of applied coupon codes.  **Default: []**
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

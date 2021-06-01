@@ -9,3 +9,8 @@ ___
 ```php
 public string $tax_display_cart = 'incl';
 ```
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

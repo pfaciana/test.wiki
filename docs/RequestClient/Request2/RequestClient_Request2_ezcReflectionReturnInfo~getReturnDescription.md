@@ -9,3 +9,8 @@ ___
 ```php
 public getReturnDescription (  )
 ```
+
+
+___
+
+[Go back to \RequestClient\Request2\ezcReflectionReturnInfo](RequestClient_Request2_ezcReflectionReturnInfo)

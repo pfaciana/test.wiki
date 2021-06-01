@@ -13,3 +13,8 @@ public get_cart_shipping_total (  ) : string
 ### Returns
 ___
 *(string)* price or string for the shipping total
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

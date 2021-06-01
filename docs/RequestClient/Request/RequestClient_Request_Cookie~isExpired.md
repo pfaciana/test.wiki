@@ -15,3 +15,8 @@ A cookie is NOT expired if there is no `Expires`, `Max-Age` data provided `Expir
 ### Returns
 ___
 *(bool)* Is the cookie expired
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)

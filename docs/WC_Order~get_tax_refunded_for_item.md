@@ -22,3 +22,8 @@ ___
 ### Returns
 ___
 *(double)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

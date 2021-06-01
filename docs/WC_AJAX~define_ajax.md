@@ -9,3 +9,8 @@ ___
 ```php
 public define_ajax (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

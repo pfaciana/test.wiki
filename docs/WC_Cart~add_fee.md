@@ -27,3 +27,9 @@ ___
 ___
 #### Uses
 * [WC_Cart_Fees::add_fee](false)
+
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

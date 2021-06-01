@@ -11,3 +11,8 @@ public product_ordering (  )
 ```
 
 Based on Simple Page Ordering by 10up (https://wordpress.org/plugins/simple-page-ordering/).
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

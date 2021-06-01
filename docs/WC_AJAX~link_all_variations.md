@@ -9,3 +9,8 @@ ___
 ```php
 public link_all_variations (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

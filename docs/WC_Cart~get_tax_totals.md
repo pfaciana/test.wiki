@@ -13,3 +13,8 @@ public get_tax_totals (  ) : array
 ### Returns
 ___
 *(array)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -13,3 +13,8 @@ public get_cart_contents_count (  ) : int
 ### Returns
 ___
 *(int)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

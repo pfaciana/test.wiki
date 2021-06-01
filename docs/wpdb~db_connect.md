@@ -28,3 +28,9 @@ ___
 |---|---|
 |3.9.0|$allow_bail parameter added.|
 |3.0.0|@since|
+
+
+
+___
+
+[Go back to wpdb](wpdb)

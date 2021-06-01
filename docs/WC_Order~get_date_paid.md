@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(WC_DateTime|NULL)* object if the date is set or null if there is no date.
+
+
+___
+
+[Go back to WC_Order](WC_Order)

@@ -9,3 +9,8 @@ ___
 ```php
 public get_cart_totals (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

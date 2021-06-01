@@ -16,3 +16,9 @@ ___
 |Version|Description|
 |---|---|
 |1.2.0|@since|
+
+
+
+___
+
+[Go back to wpdb](wpdb)

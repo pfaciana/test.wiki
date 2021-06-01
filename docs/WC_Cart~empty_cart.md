@@ -14,3 +14,8 @@ public empty_cart ( bool $clear_persistent_cart = TRUE )
 ___
 #### clear_persistent_cart
 > **Optional.** *(bool)* Should the persistant cart be cleared too.  **Default: TRUE**
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

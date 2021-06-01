@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(string)* formatted price
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

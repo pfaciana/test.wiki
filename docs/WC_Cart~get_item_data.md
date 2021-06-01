@@ -20,3 +20,8 @@ ___
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -14,3 +14,8 @@ public remove_coupons ( null $deprecated = NULL )
 ___
 #### deprecated
 > **Required.** *(null)* No longer used.
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(string)* url to page
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -28,3 +28,8 @@ ___
 ### Returns
 ___
 *(mixed)* The value for `$key`
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

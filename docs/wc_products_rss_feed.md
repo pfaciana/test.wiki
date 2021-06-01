@@ -18,4 +18,4 @@ ___
 
 ___
 
-[Go back to Home](Home)
+[Go back to the Home page](Home)

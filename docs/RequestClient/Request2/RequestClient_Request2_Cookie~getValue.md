@@ -13,3 +13,8 @@ public getValue (  ) : mixed
 ### Returns
 ___
 *(mixed)* cookie value
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

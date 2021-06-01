@@ -71,3 +71,9 @@ ___
 |Version|Description|
 |---|---|
 |3.0.0|@since|
+
+
+
+___
+
+[Go back to \RequestClient\Request2\ezcReflectionReturnInfo](RequestClient_Request2_ezcReflectionReturnInfo)

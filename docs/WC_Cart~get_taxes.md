@@ -13,3 +13,8 @@ public get_taxes (  ) : array
 ### Returns
 ___
 *(array)* merged taxes
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -18,3 +18,8 @@ ___
 > **Required.** *(string)* current page url, used for Secure and Domain properties
 #### timestamp
 > **Required.** *(int)* current time in Unix, used for Expires property
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)

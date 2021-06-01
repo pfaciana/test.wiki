@@ -20,3 +20,8 @@ ___
 ### Returns
 ___
 *(mixed)* The set value (with `$raw = FALSE`)
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

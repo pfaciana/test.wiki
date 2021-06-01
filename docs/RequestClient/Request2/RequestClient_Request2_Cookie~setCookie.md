@@ -36,3 +36,8 @@ ___
 ### Returns
 ___
 *(bool)* `TRUE` on success and `FALSE` on failure
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

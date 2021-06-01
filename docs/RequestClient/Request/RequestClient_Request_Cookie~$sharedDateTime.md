@@ -9,3 +9,8 @@ ___
 ```php
 public \DateTime $sharedDateTime ;
 ```
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)

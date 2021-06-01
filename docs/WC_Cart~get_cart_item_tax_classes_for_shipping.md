@@ -13,3 +13,8 @@ public get_cart_item_tax_classes_for_shipping (  ) : array
 ### Returns
 ___
 *(array)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

@@ -24,3 +24,8 @@ ___
 ### Returns
 ___
 *(bool)* True if log was added, otherwise false.
+
+
+___
+
+[Go back to WC_Logger_Interface](WC_Logger_Interface)

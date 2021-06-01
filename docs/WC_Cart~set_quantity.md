@@ -22,3 +22,8 @@ ___
 ### Returns
 ___
 *(bool)*
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

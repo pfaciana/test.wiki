@@ -24,3 +24,8 @@ ___
 ### Returns
 ___
 *(string)* cart item key
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

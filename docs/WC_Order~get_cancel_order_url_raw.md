@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(string)* The unescaped cancel-order URL.
+
+
+___
+
+[Go back to WC_Order](WC_Order)

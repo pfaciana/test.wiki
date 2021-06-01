@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

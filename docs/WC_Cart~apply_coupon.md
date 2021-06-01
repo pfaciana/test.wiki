@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(bool)* True if the coupon is applied, false if it does not exist or cannot be applied.
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

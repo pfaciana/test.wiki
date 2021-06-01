@@ -13,3 +13,8 @@ public is_download_permitted (  ) : bool
 ### Returns
 ___
 *(bool)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

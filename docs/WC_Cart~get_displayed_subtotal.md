@@ -24,3 +24,9 @@ ___
 |Version|Description|
 |---|---|
 |2.6.0|@since|
+
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

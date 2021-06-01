@@ -13,3 +13,8 @@ public has_downloadable_item (  ) : bool
 ### Returns
 ___
 *(bool)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

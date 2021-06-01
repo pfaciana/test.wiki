@@ -13,3 +13,8 @@ public get_formatted_shipping_full_name (  ) : string
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

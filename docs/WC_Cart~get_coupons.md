@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(array)* of applied coupons
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

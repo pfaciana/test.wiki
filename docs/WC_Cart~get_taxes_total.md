@@ -20,3 +20,8 @@ ___
 ### Returns
 ___
 *(float)* price
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

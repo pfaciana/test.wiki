@@ -13,3 +13,8 @@ public get_customer_order_notes (  ) : array
 ### Returns
 ___
 *(array)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

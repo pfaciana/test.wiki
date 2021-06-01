@@ -32,3 +32,9 @@ ___
 |4.6.0|Added support for the 'utf8mb4_520' feature.|
 |4.1.0|Added support for the 'utf8mb4' feature.|
 |2.7.0|@since|
+
+
+
+___
+
+[Go back to wpdb](wpdb)

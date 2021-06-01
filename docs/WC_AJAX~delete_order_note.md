@@ -9,3 +9,8 @@ ___
 ```php
 public delete_order_note (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

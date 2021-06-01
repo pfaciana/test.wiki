@@ -13,3 +13,8 @@ public get_checkout_order_received_url (  ) : string
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

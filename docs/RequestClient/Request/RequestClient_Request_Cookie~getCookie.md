@@ -13,3 +13,8 @@ public getCookie (  ) : mixed
 ### Returns
 ___
 *(mixed)* The value of the key, or `NULL` if undefined
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)

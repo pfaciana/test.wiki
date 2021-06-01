@@ -34,3 +34,9 @@ ___
 * [WC_AJAX::variation_bulk_action_toggle_virtual](false)
 * [WC_AJAX::variation_bulk_action_toggle_downloadable](false)
 * [WC_AJAX::variation_bulk_action_toggle_enabled](false)
+
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

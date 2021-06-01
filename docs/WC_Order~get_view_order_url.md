@@ -13,3 +13,8 @@ public get_view_order_url (  ) : string
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to WC_Order](WC_Order)

@@ -9,3 +9,8 @@ ___
 ```php
 public add_ajax_events (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

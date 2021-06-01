@@ -32,3 +32,9 @@ ___
 <dl>
 <dt>Exception</dt><dd>Plugins can throw an exception to prevent adding to cart.</dd>
 </dl>
+
+
+
+___
+
+[Go back to WC_Cart](WC_Cart)

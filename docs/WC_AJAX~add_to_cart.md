@@ -9,3 +9,8 @@ ___
 ```php
 public add_to_cart (  )
 ```
+
+
+___
+
+[Go back to WC_AJAX](WC_AJAX)

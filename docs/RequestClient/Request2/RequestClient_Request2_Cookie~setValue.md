@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(void)*
+
+
+___
+
+[Go back to \RequestClient\Request2\Cookie](RequestClient_Request2_Cookie)

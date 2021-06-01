@@ -9,3 +9,8 @@ ___
 ```php
 public object $data ;
 ```
+
+
+___
+
+[Go back to \RequestClient\Request\Cookie](RequestClient_Request_Cookie)
