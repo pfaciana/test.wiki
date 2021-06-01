@@ -14,13 +14,11 @@ ___
 ```php
 class WC_Order extends WC_Abstract_Order {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
-  None.
+  /* No Public Properties */
 
-  /* Methods */
+  /* Public Methods */
   public add_order_note ( string $note, int $is_customer_note = 0, bool $added_by_user = FALSE ) : int { }
   public get_address ( string $type = 'billing' ) : array { }
   public get_billing_address_1 ( string $context = 'view' ) : string { }

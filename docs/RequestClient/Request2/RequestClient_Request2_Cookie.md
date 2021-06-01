@@ -13,17 +13,16 @@ abstract class Cookie extends CookieHeaders {
   /* Traits */
   use CurlProxyTrait, CurlProxyTrait2;
 
-  /* Constants */
+  /* Public Constants */
   public array CONSTANT4 = 'constant value 4';
   public array CONSTANT5 = 'constant value 5';
   public CONSTANT6 = 'constant value 6';
   public CONSTANT7 = 'constant value 7';
   public CONSTANT8 = 'constant value 8';
 
-  /* Properties */
-  None.
+  /* No Public Properties */
 
-  /* Methods */
+  /* Public Methods */
   public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL ) { }
   public getCookie (  ) : mixed { }
   public getFullCookie ( string $join = '; ', array $keys = ['a', 1, TRUE, NULL,] ) : string { }

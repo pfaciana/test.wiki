@@ -10,16 +10,15 @@ ___
 ```php
 class WC_Cart extends WC_Legacy_Cart {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
+  /* Public Properties */
   public array $applied_coupons = [];
   public array $cart_contents = [];
   public array $removed_cart_contents = [];
   public string $tax_display_cart = 'incl';
 
-  /* Methods */
+  /* Public Methods */
   public __clone (  ) { }
   public __construct (  ) { }
   public add_fee ( string $name, float $amount, bool $taxable = FALSE, string $tax_class = '' ) { }

@@ -14,10 +14,9 @@ ___
 ```php
 class wpdb {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
+  /* Public Properties */
   public string $base_prefix ;
   public string $blog_versions ;
   public int $blogid = 0;
@@ -63,7 +62,7 @@ class wpdb {
   public string $usermeta ;
   public string $users ;
 
-  /* Methods */
+  /* Public Methods */
   public __construct ( string $dbuser, string $dbpassword, string $dbname, string $dbhost ) { }
   public __destruct (  ) : true { }
   public __get ( string $name ) : mixed { }

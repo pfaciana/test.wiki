@@ -14,13 +14,11 @@ ___
 ```php
 interface WC_Logger_Interface {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
-  None.
+  /* No Public Properties */
 
-  /* Methods */
+  /* Public Methods */
   public add ( string $handle, string $message = 'CONSTANT1', string $level = 'WC_Log_Levels::NOTICE' ) : bool { }
   public alert ( string $message, array $context = [] ) { }
   public critical ( string $message, array $context = [] ) { }

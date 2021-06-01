@@ -10,13 +10,11 @@ ___
 ```php
 class WC_AJAX {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
-  None.
+  /* No Public Properties */
 
-  /* Methods */
+  /* Public Methods */
   public add_ajax_events (  ) { }
   public add_attribute (  ) { }
   public add_coupon_discount (  ) { }

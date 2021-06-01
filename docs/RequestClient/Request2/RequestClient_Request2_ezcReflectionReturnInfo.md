@@ -17,13 +17,11 @@ trait ezcReflectionReturnInfo {
     talk from B::bigTalk;
   };
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
-  None.
+  /* No Public Properties */
 
-  /* Methods */
+  /* Public Methods */
   public getReturnDescription (  ) { }
   public getReturnType ( string $name = NULL, $value = NULL, $expires = 1, $path = '', $domain = '', $secure = FALSE, $httponly = FALSE, $samesite = NULL, $maxage = NULL, string $post_status = NULL, array|string $args = NULL ) : object { }
 

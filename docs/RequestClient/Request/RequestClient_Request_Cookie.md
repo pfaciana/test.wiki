@@ -10,10 +10,9 @@ ___
 ```php
 class Cookie {
 
-  /* Constants */
-  None.
+  /* No Public Constants */
 
-  /* Properties */
+  /* Public Properties */
   public object $data ;
   public float $frameRate ;
   public string $iuserinfo ;
@@ -21,7 +20,7 @@ class Cookie {
   public DateTimeZone[] $timezones ;
   public string $uri ;
 
-  /* Methods */
+  /* Public Methods */
   public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL ) { }
   public creditCardNumber ( $type = NULL, $formatted = FALSE, $separator = '-' ) : string { }
   public dateTimeBetween ( $startDate = '-30 years', $endDate = 'now', $timezone = NULL ) : \DateTime { }
