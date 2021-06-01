@@ -13,4 +13,4 @@ flush_rewrite_rules_on_shop_page_save (  )
 
 ___
 
-[Go back to the Home](Home)
+[Go back to Table of Contents](Home)

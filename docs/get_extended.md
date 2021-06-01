@@ -40,4 +40,4 @@ ___
 
 ___
 
-[Go back to the Home](Home)
+[Go back to Table of Contents](Home)

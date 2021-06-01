@@ -13,4 +13,4 @@ wc_template_redirect (  )
 
 ___
 
-[Go back to the Home](Home)
+[Go back to Table of Contents](Home)
