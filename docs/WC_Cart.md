@@ -20,109 +20,109 @@ class WC_Cart extends WC_Legacy_Cart {
   public string $tax_display_cart = 'incl';
 
   /* Methods */
-  public __clone (  )
-  public __construct (  )
-  public add_fee ( string $name, float $amount, bool $taxable = FALSE, string $tax_class = '' )
-  public add_to_cart ( int $product_id = 0, int $quantity = 1, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string|bool
-  public apply_coupon ( string $coupon_code ) : bool
-  public calculate_fees (  )
-  public calculate_shipping (  )
-  public calculate_totals (  )
-  public check_cart_coupons (  )
-  public check_cart_item_stock (  ) : bool|WP_Error
-  public check_cart_item_validity (  ) : bool|WP_Error
-  public check_cart_items (  )
-  public check_customer_coupons ( array $posted )
-  public display_prices_including_tax (  ) : bool
-  public empty_cart ( bool $clear_persistent_cart = TRUE )
-  public fees_api (  ) : WC_Cart_Fees
-  public find_product_in_cart ( mixed $cart_id = FALSE ) : string
-  public generate_cart_id ( int $product_id, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string
-  public get_applied_coupons (  ) : array
-  public get_cart (  ) : array
-  public get_cart_contents (  ) : array
-  public get_cart_contents_count (  ) : int
-  public get_cart_contents_tax (  ) : float
-  public get_cart_contents_taxes (  )
-  public get_cart_contents_total (  ) : float
-  public get_cart_contents_weight (  ) : int
-  public get_cart_item ( string $item_key ) : array
-  public get_cart_item_quantities (  ) : array
-  public get_cart_item_tax_classes (  ) : array
-  public get_cart_item_tax_classes_for_shipping (  ) : array
-  public get_cart_shipping_total (  ) : string
-  public get_cart_subtotal ( bool $compound = FALSE ) : string
-  public get_cart_tax (  ) : string
-  public get_cart_total (  ) : string
-  public get_coupon_discount_amount ( string $code, bool $ex_tax = TRUE ) : float
-  public get_coupon_discount_tax_amount ( string $code ) : float
-  public get_coupon_discount_tax_totals (  ) : array
-  public get_coupon_discount_totals (  ) : array
-  public get_coupons ( null $deprecated = NULL ) : array
-  public get_cross_sells (  ) : array
-  public get_customer (  ) : WC_Customer
-  public get_discount_tax (  ) : float
-  public get_discount_total (  ) : float
-  public get_displayed_subtotal (  ) : string
-  public get_fee_tax (  ) : float
-  public get_fee_taxes (  )
-  public get_fee_total (  ) : float
-  public get_fees (  ) : array
-  public get_item_data ( array $cart_item, bool $flat = FALSE ) : string
-  public get_product_price ( WC_Product $product ) : string
-  public get_product_subtotal ( WC_Product $product, int $quantity ) : string
-  public get_remove_url ( string $cart_item_key ) : string
-  public get_removed_cart_contents (  ) : array
-  public get_shipping_packages (  ) : array
-  public get_shipping_tax (  ) : float
-  public get_shipping_tax_amount ( string $tax_rate_id ) : float
-  public get_shipping_taxes (  )
-  public get_shipping_total (  ) : float
-  public get_subtotal (  ) : float
-  public get_subtotal_tax (  ) : float
-  public get_tax_amount ( string $tax_rate_id ) : float
-  public get_tax_totals (  ) : array
-  public get_taxes (  ) : array
-  public get_taxes_total ( bool $compound = TRUE, bool $display = TRUE ) : float
-  public get_total ( string $context = 'view' ) : float
-  public get_total_discount (  ) : mixed
-  public get_total_ex_tax (  ) : string
-  public get_total_tax (  ) : float
-  public get_totals (  ) : array
-  public get_undo_url ( string $cart_item_key ) : string
-  public has_discount ( string $coupon_code = '' ) : bool
-  public is_coupon_emails_allowed ( array $check_emails, array $restrictions ) : bool
-  public is_empty (  ) : bool
-  public needs_payment (  ) : bool
-  public needs_shipping (  ) : bool
-  public needs_shipping_address (  ) : bool
-  public remove_cart_item ( string $cart_item_key ) : bool
-  public remove_coupon ( string $coupon_code ) : bool
-  public remove_coupons ( null $deprecated = NULL )
-  public restore_cart_item ( string $cart_item_key ) : bool
-  public set_applied_coupons ( array $value = [] )
-  public set_cart_contents ( array $value )
-  public set_cart_contents_tax ( string $value )
-  public set_cart_contents_taxes ( array $value )
-  public set_cart_contents_total ( string $value )
-  public set_coupon_discount_tax_totals ( array $value = [] )
-  public set_coupon_discount_totals ( array $value = [] )
-  public set_discount_tax ( string $value )
-  public set_discount_total ( string $value )
-  public set_fee_tax ( string $value )
-  public set_fee_taxes ( array $value )
-  public set_fee_total ( string $value )
-  public set_quantity ( string $cart_item_key, int $quantity = 1, bool $refresh_totals = TRUE ) : bool
-  public set_removed_cart_contents ( array $value = [] )
-  public set_shipping_tax ( string $value )
-  public set_shipping_taxes ( array $value )
-  public set_shipping_total ( string $value )
-  public set_subtotal ( string $value )
-  public set_subtotal_tax ( string $value )
-  public set_total ( string $value )
-  public set_total_tax ( string $value )
-  public set_totals ( array $value = [] )
-  public show_shipping (  ) : bool
+  public __clone (  ) { }
+  public __construct (  ) { }
+  public add_fee ( string $name, float $amount, bool $taxable = FALSE, string $tax_class = '' ) { }
+  public add_to_cart ( int $product_id = 0, int $quantity = 1, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string|bool { }
+  public apply_coupon ( string $coupon_code ) : bool { }
+  public calculate_fees (  ) { }
+  public calculate_shipping (  ) { }
+  public calculate_totals (  ) { }
+  public check_cart_coupons (  ) { }
+  public check_cart_item_stock (  ) : bool|WP_Error { }
+  public check_cart_item_validity (  ) : bool|WP_Error { }
+  public check_cart_items (  ) { }
+  public check_customer_coupons ( array $posted ) { }
+  public display_prices_including_tax (  ) : bool { }
+  public empty_cart ( bool $clear_persistent_cart = TRUE ) { }
+  public fees_api (  ) : WC_Cart_Fees { }
+  public find_product_in_cart ( mixed $cart_id = FALSE ) : string { }
+  public generate_cart_id ( int $product_id, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string { }
+  public get_applied_coupons (  ) : array { }
+  public get_cart (  ) : array { }
+  public get_cart_contents (  ) : array { }
+  public get_cart_contents_count (  ) : int { }
+  public get_cart_contents_tax (  ) : float { }
+  public get_cart_contents_taxes (  ) { }
+  public get_cart_contents_total (  ) : float { }
+  public get_cart_contents_weight (  ) : int { }
+  public get_cart_item ( string $item_key ) : array { }
+  public get_cart_item_quantities (  ) : array { }
+  public get_cart_item_tax_classes (  ) : array { }
+  public get_cart_item_tax_classes_for_shipping (  ) : array { }
+  public get_cart_shipping_total (  ) : string { }
+  public get_cart_subtotal ( bool $compound = FALSE ) : string { }
+  public get_cart_tax (  ) : string { }
+  public get_cart_total (  ) : string { }
+  public get_coupon_discount_amount ( string $code, bool $ex_tax = TRUE ) : float { }
+  public get_coupon_discount_tax_amount ( string $code ) : float { }
+  public get_coupon_discount_tax_totals (  ) : array { }
+  public get_coupon_discount_totals (  ) : array { }
+  public get_coupons ( null $deprecated = NULL ) : array { }
+  public get_cross_sells (  ) : array { }
+  public get_customer (  ) : WC_Customer { }
+  public get_discount_tax (  ) : float { }
+  public get_discount_total (  ) : float { }
+  public get_displayed_subtotal (  ) : string { }
+  public get_fee_tax (  ) : float { }
+  public get_fee_taxes (  ) { }
+  public get_fee_total (  ) : float { }
+  public get_fees (  ) : array { }
+  public get_item_data ( array $cart_item, bool $flat = FALSE ) : string { }
+  public get_product_price ( WC_Product $product ) : string { }
+  public get_product_subtotal ( WC_Product $product, int $quantity ) : string { }
+  public get_remove_url ( string $cart_item_key ) : string { }
+  public get_removed_cart_contents (  ) : array { }
+  public get_shipping_packages (  ) : array { }
+  public get_shipping_tax (  ) : float { }
+  public get_shipping_tax_amount ( string $tax_rate_id ) : float { }
+  public get_shipping_taxes (  ) { }
+  public get_shipping_total (  ) : float { }
+  public get_subtotal (  ) : float { }
+  public get_subtotal_tax (  ) : float { }
+  public get_tax_amount ( string $tax_rate_id ) : float { }
+  public get_tax_totals (  ) : array { }
+  public get_taxes (  ) : array { }
+  public get_taxes_total ( bool $compound = TRUE, bool $display = TRUE ) : float { }
+  public get_total ( string $context = 'view' ) : float { }
+  public get_total_discount (  ) : mixed { }
+  public get_total_ex_tax (  ) : string { }
+  public get_total_tax (  ) : float { }
+  public get_totals (  ) : array { }
+  public get_undo_url ( string $cart_item_key ) : string { }
+  public has_discount ( string $coupon_code = '' ) : bool { }
+  public is_coupon_emails_allowed ( array $check_emails, array $restrictions ) : bool { }
+  public is_empty (  ) : bool { }
+  public needs_payment (  ) : bool { }
+  public needs_shipping (  ) : bool { }
+  public needs_shipping_address (  ) : bool { }
+  public remove_cart_item ( string $cart_item_key ) : bool { }
+  public remove_coupon ( string $coupon_code ) : bool { }
+  public remove_coupons ( null $deprecated = NULL ) { }
+  public restore_cart_item ( string $cart_item_key ) : bool { }
+  public set_applied_coupons ( array $value = [] ) { }
+  public set_cart_contents ( array $value ) { }
+  public set_cart_contents_tax ( string $value ) { }
+  public set_cart_contents_taxes ( array $value ) { }
+  public set_cart_contents_total ( string $value ) { }
+  public set_coupon_discount_tax_totals ( array $value = [] ) { }
+  public set_coupon_discount_totals ( array $value = [] ) { }
+  public set_discount_tax ( string $value ) { }
+  public set_discount_total ( string $value ) { }
+  public set_fee_tax ( string $value ) { }
+  public set_fee_taxes ( array $value ) { }
+  public set_fee_total ( string $value ) { }
+  public set_quantity ( string $cart_item_key, int $quantity = 1, bool $refresh_totals = TRUE ) : bool { }
+  public set_removed_cart_contents ( array $value = [] ) { }
+  public set_shipping_tax ( string $value ) { }
+  public set_shipping_taxes ( array $value ) { }
+  public set_shipping_total ( string $value ) { }
+  public set_subtotal ( string $value ) { }
+  public set_subtotal_tax ( string $value ) { }
+  public set_total ( string $value ) { }
+  public set_total_tax ( string $value ) { }
+  public set_totals ( array $value = [] ) { }
+  public show_shipping (  ) : bool { }
 
 }  
 ```

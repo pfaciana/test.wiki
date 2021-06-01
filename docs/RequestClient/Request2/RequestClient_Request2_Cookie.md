@@ -24,17 +24,17 @@ abstract class Cookie extends CookieHeaders {
   None.
 
   /* Methods */
-  public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL )
-  public getCookie (  ) : mixed
-  public getFullCookie ( string $join = '; ', array $keys = ['a', 1, TRUE, NULL,] ) : string
-  public getKey (  ) : mixed
-  public getParam ( string $key, bool $raw = FALSE ) : mixed
-  public getValue (  ) : mixed
-  public isExpired (  ) : bool
-  public setCookie ( string $name = NULL, string $value = NULL, mixed $expires = 1, string $path = '', string $domain = '', bool $secure = FALSE, bool $httponly = FALSE, string $samesite = NULL, int $maxage = NULL ) : bool
-  public setKey ( string $key ) : mixed
-  public setParam ( string $key, mixed $value = TRUE ) : mixed
-  public setValue ( mixed $value ) : void
+  public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL ) { }
+  public getCookie (  ) : mixed { }
+  public getFullCookie ( string $join = '; ', array $keys = ['a', 1, TRUE, NULL,] ) : string { }
+  public getKey (  ) : mixed { }
+  public getParam ( string $key, bool $raw = FALSE ) : mixed { }
+  public getValue (  ) : mixed { }
+  public isExpired (  ) : bool { }
+  public setCookie ( string $name = NULL, string $value = NULL, mixed $expires = 1, string $path = '', string $domain = '', bool $secure = FALSE, bool $httponly = FALSE, string $samesite = NULL, int $maxage = NULL ) : bool { }
+  public setKey ( string $key ) : mixed { }
+  public setParam ( string $key, mixed $value = TRUE ) : mixed { }
+  public setValue ( mixed $value ) : void { }
 
 }  
 ```

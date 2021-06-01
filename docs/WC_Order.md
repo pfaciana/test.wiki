@@ -21,121 +21,121 @@ class WC_Order extends WC_Abstract_Order {
   None.
 
   /* Methods */
-  public add_order_note ( string $note, int $is_customer_note = 0, bool $added_by_user = FALSE ) : int
-  public get_address ( string $type = 'billing' ) : array
-  public get_billing_address_1 ( string $context = 'view' ) : string
-  public get_billing_address_2 ( string $context = 'view' ) : string
-  public get_billing_city ( string $context = 'view' ) : string
-  public get_billing_company ( string $context = 'view' ) : string
-  public get_billing_country ( string $context = 'view' ) : string
-  public get_billing_email ( string $context = 'view' ) : string
-  public get_billing_first_name ( string $context = 'view' ) : string
-  public get_billing_last_name ( string $context = 'view' ) : string
-  public get_billing_phone ( string $context = 'view' ) : string
-  public get_billing_postcode ( string $context = 'view' ) : string
-  public get_billing_state ( string $context = 'view' ) : string
-  public get_cancel_endpoint (  ) : string
-  public get_cancel_order_url ( string $redirect = '' ) : string
-  public get_cancel_order_url_raw ( string $redirect = '' ) : string
-  public get_cart_hash ( string $context = 'view' ) : string
-  public get_changes (  )
-  public get_checkout_order_received_url (  ) : string
-  public get_checkout_payment_url ( bool $on_checkout = FALSE ) : string
-  public get_created_via ( string $context = 'view' ) : string
-  public get_customer_id ( string $context = 'view' ) : int
-  public get_customer_ip_address ( string $context = 'view' ) : string
-  public get_customer_note ( string $context = 'view' ) : string
-  public get_customer_order_notes (  ) : array
-  public get_customer_user_agent ( string $context = 'view' ) : string
-  public get_data (  ) : array
-  public get_date_completed ( string $context = 'view' ) : WC_DateTime|NULL
-  public get_date_paid ( string $context = 'view' ) : WC_DateTime|NULL
-  public get_downloadable_items (  ) : array
-  public get_edit_order_url (  ) : string
-  public get_formatted_billing_address ( string $empty_content = '' ) : string
-  public get_formatted_billing_full_name (  ) : string
-  public get_formatted_order_total ( string $tax_display = '', bool $display_refunded = TRUE ) : string
-  public get_formatted_shipping_address ( string $empty_content = '' ) : string
-  public get_formatted_shipping_full_name (  ) : string
-  public get_item_count_refunded ( string $item_type = '' ) : string
-  public get_order_item_totals ( string $tax_display = '' ) : array
-  public get_order_key ( string $context = 'view' ) : string
-  public get_order_number (  ) : string
-  public get_payment_method ( string $context = 'view' ) : string
-  public get_payment_method_title ( string $context = 'view' ) : string
-  public get_qty_refunded_for_item ( int $item_id, string $item_type = 'line_item' ) : int
-  public get_refunds (  ) : array
-  public get_remaining_refund_amount (  ) : string
-  public get_remaining_refund_items (  ) : int
-  public get_shipping_address_1 ( string $context = 'view' ) : string
-  public get_shipping_address_2 ( string $context = 'view' ) : string
-  public get_shipping_address_map_url (  ) : string
-  public get_shipping_city ( string $context = 'view' ) : string
-  public get_shipping_company ( string $context = 'view' ) : string
-  public get_shipping_country ( string $context = 'view' ) : string
-  public get_shipping_first_name ( string $context = 'view' ) : string
-  public get_shipping_last_name ( string $context = 'view' ) : string
-  public get_shipping_postcode ( string $context = 'view' ) : string
-  public get_shipping_state ( string $context = 'view' ) : string
-  public get_tax_refunded_for_item ( int $item_id, int $tax_id, string $item_type = 'line_item' ) : double
-  public get_total_qty_refunded ( string $item_type = 'line_item' ) : int
-  public get_total_refunded (  ) : string
-  public get_total_refunded_for_item ( int $item_id, string $item_type = 'line_item' ) : int
-  public get_total_shipping_refunded (  ) : float
-  public get_total_tax_refunded (  ) : float
-  public get_total_tax_refunded_by_rate_id ( int $rate_id ) : float
-  public get_transaction_id ( string $context = 'view' ) : string
-  public get_user (  ) : WP_User|false
-  public get_user_id ( string $context = 'view' ) : int
-  public get_view_order_url (  ) : string
-  public has_billing_address (  ) : boolean
-  public has_cart_hash ( string $cart_hash = '' ) : bool
-  public has_downloadable_item (  ) : bool
-  public has_shipping_address (  ) : boolean
-  public is_download_permitted (  ) : bool
-  public is_editable (  ) : bool
-  public is_paid (  ) : bool
-  public key_is_valid ( string $key ) : bool
-  public maybe_set_date_paid (  )
-  public needs_payment (  ) : bool
-  public needs_processing (  ) : bool
-  public needs_shipping_address (  ) : bool
-  public payment_complete ( string $transaction_id = '' ) : bool
-  public save (  ) : int
-  public set_billing_address_1 ( string $value )
-  public set_billing_address_2 ( string $value )
-  public set_billing_city ( string $value )
-  public set_billing_company ( string $value )
-  public set_billing_country ( string $value )
-  public set_billing_email ( string $value )
-  public set_billing_first_name ( string $value )
-  public set_billing_last_name ( string $value )
-  public set_billing_phone ( string $value )
-  public set_billing_postcode ( string $value )
-  public set_billing_state ( string $value )
-  public set_cart_hash ( string $value )
-  public set_created_via ( string $value )
-  public set_customer_id ( int $value )
-  public set_customer_ip_address ( string $value )
-  public set_customer_note ( string $value )
-  public set_customer_user_agent ( string $value )
-  public set_date_completed ( string|integer|null $date = NULL )
-  public set_date_paid ( string|integer|null $date = NULL )
-  public set_order_key ( string $value )
-  public set_payment_method ( string $payment_method = '' )
-  public set_payment_method_title ( string $value )
-  public set_shipping_address_1 ( string $value )
-  public set_shipping_address_2 ( string $value )
-  public set_shipping_city ( string $value )
-  public set_shipping_company ( string $value )
-  public set_shipping_country ( string $value )
-  public set_shipping_first_name ( string $value )
-  public set_shipping_last_name ( string $value )
-  public set_shipping_postcode ( string $value )
-  public set_shipping_state ( string $value )
-  public set_status ( string $new_status, string $note = '', bool $manual_update = FALSE ) : array
-  public set_transaction_id ( string $value )
-  public update_status ( string $new_status, string $note = '', bool $manual = FALSE ) : bool
+  public add_order_note ( string $note, int $is_customer_note = 0, bool $added_by_user = FALSE ) : int { }
+  public get_address ( string $type = 'billing' ) : array { }
+  public get_billing_address_1 ( string $context = 'view' ) : string { }
+  public get_billing_address_2 ( string $context = 'view' ) : string { }
+  public get_billing_city ( string $context = 'view' ) : string { }
+  public get_billing_company ( string $context = 'view' ) : string { }
+  public get_billing_country ( string $context = 'view' ) : string { }
+  public get_billing_email ( string $context = 'view' ) : string { }
+  public get_billing_first_name ( string $context = 'view' ) : string { }
+  public get_billing_last_name ( string $context = 'view' ) : string { }
+  public get_billing_phone ( string $context = 'view' ) : string { }
+  public get_billing_postcode ( string $context = 'view' ) : string { }
+  public get_billing_state ( string $context = 'view' ) : string { }
+  public get_cancel_endpoint (  ) : string { }
+  public get_cancel_order_url ( string $redirect = '' ) : string { }
+  public get_cancel_order_url_raw ( string $redirect = '' ) : string { }
+  public get_cart_hash ( string $context = 'view' ) : string { }
+  public get_changes (  ) { }
+  public get_checkout_order_received_url (  ) : string { }
+  public get_checkout_payment_url ( bool $on_checkout = FALSE ) : string { }
+  public get_created_via ( string $context = 'view' ) : string { }
+  public get_customer_id ( string $context = 'view' ) : int { }
+  public get_customer_ip_address ( string $context = 'view' ) : string { }
+  public get_customer_note ( string $context = 'view' ) : string { }
+  public get_customer_order_notes (  ) : array { }
+  public get_customer_user_agent ( string $context = 'view' ) : string { }
+  public get_data (  ) : array { }
+  public get_date_completed ( string $context = 'view' ) : WC_DateTime|NULL { }
+  public get_date_paid ( string $context = 'view' ) : WC_DateTime|NULL { }
+  public get_downloadable_items (  ) : array { }
+  public get_edit_order_url (  ) : string { }
+  public get_formatted_billing_address ( string $empty_content = '' ) : string { }
+  public get_formatted_billing_full_name (  ) : string { }
+  public get_formatted_order_total ( string $tax_display = '', bool $display_refunded = TRUE ) : string { }
+  public get_formatted_shipping_address ( string $empty_content = '' ) : string { }
+  public get_formatted_shipping_full_name (  ) : string { }
+  public get_item_count_refunded ( string $item_type = '' ) : string { }
+  public get_order_item_totals ( string $tax_display = '' ) : array { }
+  public get_order_key ( string $context = 'view' ) : string { }
+  public get_order_number (  ) : string { }
+  public get_payment_method ( string $context = 'view' ) : string { }
+  public get_payment_method_title ( string $context = 'view' ) : string { }
+  public get_qty_refunded_for_item ( int $item_id, string $item_type = 'line_item' ) : int { }
+  public get_refunds (  ) : array { }
+  public get_remaining_refund_amount (  ) : string { }
+  public get_remaining_refund_items (  ) : int { }
+  public get_shipping_address_1 ( string $context = 'view' ) : string { }
+  public get_shipping_address_2 ( string $context = 'view' ) : string { }
+  public get_shipping_address_map_url (  ) : string { }
+  public get_shipping_city ( string $context = 'view' ) : string { }
+  public get_shipping_company ( string $context = 'view' ) : string { }
+  public get_shipping_country ( string $context = 'view' ) : string { }
+  public get_shipping_first_name ( string $context = 'view' ) : string { }
+  public get_shipping_last_name ( string $context = 'view' ) : string { }
+  public get_shipping_postcode ( string $context = 'view' ) : string { }
+  public get_shipping_state ( string $context = 'view' ) : string { }
+  public get_tax_refunded_for_item ( int $item_id, int $tax_id, string $item_type = 'line_item' ) : double { }
+  public get_total_qty_refunded ( string $item_type = 'line_item' ) : int { }
+  public get_total_refunded (  ) : string { }
+  public get_total_refunded_for_item ( int $item_id, string $item_type = 'line_item' ) : int { }
+  public get_total_shipping_refunded (  ) : float { }
+  public get_total_tax_refunded (  ) : float { }
+  public get_total_tax_refunded_by_rate_id ( int $rate_id ) : float { }
+  public get_transaction_id ( string $context = 'view' ) : string { }
+  public get_user (  ) : WP_User|false { }
+  public get_user_id ( string $context = 'view' ) : int { }
+  public get_view_order_url (  ) : string { }
+  public has_billing_address (  ) : boolean { }
+  public has_cart_hash ( string $cart_hash = '' ) : bool { }
+  public has_downloadable_item (  ) : bool { }
+  public has_shipping_address (  ) : boolean { }
+  public is_download_permitted (  ) : bool { }
+  public is_editable (  ) : bool { }
+  public is_paid (  ) : bool { }
+  public key_is_valid ( string $key ) : bool { }
+  public maybe_set_date_paid (  ) { }
+  public needs_payment (  ) : bool { }
+  public needs_processing (  ) : bool { }
+  public needs_shipping_address (  ) : bool { }
+  public payment_complete ( string $transaction_id = '' ) : bool { }
+  public save (  ) : int { }
+  public set_billing_address_1 ( string $value ) { }
+  public set_billing_address_2 ( string $value ) { }
+  public set_billing_city ( string $value ) { }
+  public set_billing_company ( string $value ) { }
+  public set_billing_country ( string $value ) { }
+  public set_billing_email ( string $value ) { }
+  public set_billing_first_name ( string $value ) { }
+  public set_billing_last_name ( string $value ) { }
+  public set_billing_phone ( string $value ) { }
+  public set_billing_postcode ( string $value ) { }
+  public set_billing_state ( string $value ) { }
+  public set_cart_hash ( string $value ) { }
+  public set_created_via ( string $value ) { }
+  public set_customer_id ( int $value ) { }
+  public set_customer_ip_address ( string $value ) { }
+  public set_customer_note ( string $value ) { }
+  public set_customer_user_agent ( string $value ) { }
+  public set_date_completed ( string|integer|null $date = NULL ) { }
+  public set_date_paid ( string|integer|null $date = NULL ) { }
+  public set_order_key ( string $value ) { }
+  public set_payment_method ( string $payment_method = '' ) { }
+  public set_payment_method_title ( string $value ) { }
+  public set_shipping_address_1 ( string $value ) { }
+  public set_shipping_address_2 ( string $value ) { }
+  public set_shipping_city ( string $value ) { }
+  public set_shipping_company ( string $value ) { }
+  public set_shipping_country ( string $value ) { }
+  public set_shipping_first_name ( string $value ) { }
+  public set_shipping_last_name ( string $value ) { }
+  public set_shipping_postcode ( string $value ) { }
+  public set_shipping_state ( string $value ) { }
+  public set_status ( string $new_status, string $note = '', bool $manual_update = FALSE ) : array { }
+  public set_transaction_id ( string $value ) { }
+  public update_status ( string $new_status, string $note = '', bool $manual = FALSE ) : bool { }
 
 }  
 ```

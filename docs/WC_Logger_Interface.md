@@ -21,16 +21,16 @@ interface WC_Logger_Interface {
   None.
 
   /* Methods */
-  public add ( string $handle, string $message = 'CONSTANT1', string $level = 'WC_Log_Levels::NOTICE' ) : bool
-  public alert ( string $message, array $context = [] )
-  public critical ( string $message, array $context = [] )
-  public debug ( string $message, array $context = [] )
-  public emergency ( string $message, array $context = [] )
-  public error ( string $message, array $context = [] )
-  public info ( string $message, array $context = [] )
-  public log ( string $level, string $message, array $context = [] )
-  public notice ( string $message, array $context = [] )
-  public warning ( string $message, array $context = [] )
+  public add ( string $handle, string $message = 'CONSTANT1', string $level = 'WC_Log_Levels::NOTICE' ) : bool { }
+  public alert ( string $message, array $context = [] ) { }
+  public critical ( string $message, array $context = [] ) { }
+  public debug ( string $message, array $context = [] ) { }
+  public emergency ( string $message, array $context = [] ) { }
+  public error ( string $message, array $context = [] ) { }
+  public info ( string $message, array $context = [] ) { }
+  public log ( string $level, string $message, array $context = [] ) { }
+  public notice ( string $message, array $context = [] ) { }
+  public warning ( string $message, array $context = [] ) { }
 
 }  
 ```

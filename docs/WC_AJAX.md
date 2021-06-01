@@ -17,68 +17,68 @@ class WC_AJAX {
   None.
 
   /* Methods */
-  public add_ajax_events (  )
-  public add_attribute (  )
-  public add_coupon_discount (  )
-  public add_new_attribute (  )
-  public add_order_fee (  )
-  public add_order_item (  )
-  public add_order_note (  )
-  public add_order_shipping (  )
-  public add_order_tax (  )
-  public add_to_cart (  )
-  public add_variation (  )
-  public apply_coupon (  )
-  public bulk_edit_variations (  )
-  public calc_line_taxes (  )
-  public checkout (  )
-  public define_ajax (  )
-  public delete_order_note (  )
-  public delete_refund (  )
-  public do_wc_ajax (  )
-  public feature_product (  )
-  public get_cart_totals (  )
-  public get_customer_details (  )
-  public get_customer_location (  )
-  public get_endpoint ( string $request = '' ) : string
-  public get_order_details (  )
-  public get_refreshed_fragments (  )
-  public get_variation (  )
-  public grant_access_to_download (  )
-  public init (  )
-  public json_search_categories (  )
-  public json_search_customers (  )
-  public json_search_downloadable_products_and_variations (  )
-  public json_search_products ( string $term = '', bool $include_variations = FALSE )
-  public json_search_products_and_variations (  )
-  public link_all_variations (  )
-  public load_order_items (  )
-  public load_variations (  )
-  public mark_order_status (  )
-  public product_ordering (  )
-  public rated (  )
-  public refund_line_items (  )
-  public remove_coupon (  )
-  public remove_from_cart (  )
-  public remove_order_coupon (  )
-  public remove_order_item (  )
-  public remove_order_tax (  )
-  public remove_variations (  )
-  public revoke_access_to_download (  )
-  public save_attributes (  )
-  public save_order_items (  )
-  public save_variations (  )
-  public shipping_classes_save_changes (  )
-  public shipping_zone_add_method (  )
-  public shipping_zone_methods_save_changes (  )
-  public shipping_zone_methods_save_settings (  )
-  public shipping_zones_save_changes (  )
-  public tax_rates_save_changes (  )
-  public term_ordering (  )
-  public toggle_gateway_enabled (  )
-  public update_api_key (  )
-  public update_order_review (  )
-  public update_shipping_method (  )
+  public add_ajax_events (  ) { }
+  public add_attribute (  ) { }
+  public add_coupon_discount (  ) { }
+  public add_new_attribute (  ) { }
+  public add_order_fee (  ) { }
+  public add_order_item (  ) { }
+  public add_order_note (  ) { }
+  public add_order_shipping (  ) { }
+  public add_order_tax (  ) { }
+  public add_to_cart (  ) { }
+  public add_variation (  ) { }
+  public apply_coupon (  ) { }
+  public bulk_edit_variations (  ) { }
+  public calc_line_taxes (  ) { }
+  public checkout (  ) { }
+  public define_ajax (  ) { }
+  public delete_order_note (  ) { }
+  public delete_refund (  ) { }
+  public do_wc_ajax (  ) { }
+  public feature_product (  ) { }
+  public get_cart_totals (  ) { }
+  public get_customer_details (  ) { }
+  public get_customer_location (  ) { }
+  public get_endpoint ( string $request = '' ) : string { }
+  public get_order_details (  ) { }
+  public get_refreshed_fragments (  ) { }
+  public get_variation (  ) { }
+  public grant_access_to_download (  ) { }
+  public init (  ) { }
+  public json_search_categories (  ) { }
+  public json_search_customers (  ) { }
+  public json_search_downloadable_products_and_variations (  ) { }
+  public json_search_products ( string $term = '', bool $include_variations = FALSE ) { }
+  public json_search_products_and_variations (  ) { }
+  public link_all_variations (  ) { }
+  public load_order_items (  ) { }
+  public load_variations (  ) { }
+  public mark_order_status (  ) { }
+  public product_ordering (  ) { }
+  public rated (  ) { }
+  public refund_line_items (  ) { }
+  public remove_coupon (  ) { }
+  public remove_from_cart (  ) { }
+  public remove_order_coupon (  ) { }
+  public remove_order_item (  ) { }
+  public remove_order_tax (  ) { }
+  public remove_variations (  ) { }
+  public revoke_access_to_download (  ) { }
+  public save_attributes (  ) { }
+  public save_order_items (  ) { }
+  public save_variations (  ) { }
+  public shipping_classes_save_changes (  ) { }
+  public shipping_zone_add_method (  ) { }
+  public shipping_zone_methods_save_changes (  ) { }
+  public shipping_zone_methods_save_settings (  ) { }
+  public shipping_zones_save_changes (  ) { }
+  public tax_rates_save_changes (  ) { }
+  public term_ordering (  ) { }
+  public toggle_gateway_enabled (  ) { }
+  public update_api_key (  ) { }
+  public update_order_review (  ) { }
+  public update_shipping_method (  ) { }
 
 }  
 ```

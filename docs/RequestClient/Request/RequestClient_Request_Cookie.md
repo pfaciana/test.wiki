@@ -22,22 +22,22 @@ class Cookie {
   public string $uri ;
 
   /* Methods */
-  public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL )
-  public creditCardNumber ( $type = NULL, $formatted = FALSE, $separator = '-' ) : string
-  public dateTimeBetween ( $startDate = '-30 years', $endDate = 'now', $timezone = NULL ) : \DateTime
-  public getCookie (  ) : mixed
-  public getFullCookie ( string $join = '; ', array $keys = [] ) : string
-  public getKey (  ) : mixed
-  public getParam ( string $key, bool $raw = FALSE ) : mixed
-  public getValue (  ) : mixed
-  public isExpired (  ) : bool
-  public randomElements ( array $array = ['a', 'b', 'c',], $count = 1, $allowDuplicates = FALSE ) : array
-  public randomKey ( array $array = [] ) : int|string|null
-  public setCookie ( string $name = NULL, string $value = NULL, mixed $expires = 0, string $path = '', string $domain = '', bool $secure = FALSE, bool $httponly = FALSE, string $samesite = NULL, int $maxage = NULL ) : bool
-  public setKey ( string $key ) : mixed
-  public setParam ( string $key, mixed $value = TRUE ) : mixed
-  public setValue ( mixed $value ) : mixed
-  public word (  ) : string
+  public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL ) { }
+  public creditCardNumber ( $type = NULL, $formatted = FALSE, $separator = '-' ) : string { }
+  public dateTimeBetween ( $startDate = '-30 years', $endDate = 'now', $timezone = NULL ) : \DateTime { }
+  public getCookie (  ) : mixed { }
+  public getFullCookie ( string $join = '; ', array $keys = [] ) : string { }
+  public getKey (  ) : mixed { }
+  public getParam ( string $key, bool $raw = FALSE ) : mixed { }
+  public getValue (  ) : mixed { }
+  public isExpired (  ) : bool { }
+  public randomElements ( array $array = ['a', 'b', 'c',], $count = 1, $allowDuplicates = FALSE ) : array { }
+  public randomKey ( array $array = [] ) : int|string|null { }
+  public setCookie ( string $name = NULL, string $value = NULL, mixed $expires = 0, string $path = '', string $domain = '', bool $secure = FALSE, bool $httponly = FALSE, string $samesite = NULL, int $maxage = NULL ) : bool { }
+  public setKey ( string $key ) : mixed { }
+  public setParam ( string $key, mixed $value = TRUE ) : mixed { }
+  public setValue ( mixed $value ) : mixed { }
+  public word (  ) : string { }
 
 }  
 ```

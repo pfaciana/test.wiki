@@ -64,63 +64,63 @@ class wpdb {
   public string $users ;
 
   /* Methods */
-  public __construct ( string $dbuser, string $dbpassword, string $dbname, string $dbhost )
-  public __destruct (  ) : true
-  public __get ( string $name ) : mixed
-  public __isset ( string $name ) : bool
-  public __set ( string $name, mixed $value )
-  public __unset ( string $name )
-  public _escape ( string|array $data ) : string|array
-  public _insert_replace_helper ( string $table, array $data, array|string $format = NULL, string $type = 'INSERT' ) : int|false
-  public _real_escape ( string $string ) : string
-  public _weak_escape ( string $string ) : string
-  public add_placeholder_escape ( string $query ) : string
-  public bail ( string $message, string $error_code = '500' ) : false|void
-  public check_connection ( bool $allow_bail = TRUE ) : bool|void
-  public check_database_version (  ) : WP_Error|void
-  public close (  ) : bool
-  public db_connect ( bool $allow_bail = TRUE ) : bool
-  public db_version (  ) : null|string
-  public delete ( string $table, array $where, array|string $where_format = NULL ) : int|false
-  public determine_charset ( string $charset, string $collate ) : array
-  public esc_like ( string $text ) : string
-  public escape ( mixed $data ) : mixed
-  public escape_by_ref ( string &$string )
-  public flush (  )
-  public get_blog_prefix ( int $blog_id = NULL ) : string
-  public get_caller (  ) : string
-  public get_charset_collate (  ) : string
-  public get_col ( string|null $query = NULL, int $x = 0 ) : array
-  public get_col_charset ( string $table, string $column ) : string|false|WP_Error
-  public get_col_info ( string $info_type = 'name', int $col_offset = -1 ) : mixed
-  public get_col_length ( string $table, string $column ) : array|false|WP_Error
-  public get_results ( string $query = NULL, string $output = 'OBJECT' ) : array|object|null
-  public get_row ( string|null $query = NULL, string $output = 'OBJECT', int $y = 0 ) : array|object|null|void
-  public get_var ( string|null $query = NULL, int $x = 0, int $y = 0 ) : string|null
-  public has_cap ( string $db_cap ) : int|false
-  public hide_errors (  ) : bool
-  public init_charset (  )
-  public insert ( string $table, array $data, array|string $format = NULL ) : int|false
-  public parse_db_host ( string $host ) : array|bool
-  public placeholder_escape (  ) : string
-  public prepare ( string $query, array|mixed $args, mixed $args,... ) : string|void
-  public print_error ( string $str = '' ) : false|void
-  public query ( string $query ) : int|bool
-  public remove_placeholder_escape ( string $query ) : string
-  public replace ( string $table, array $data, array|string $format = NULL ) : int|false
-  public select ( string $db, resource|null $dbh = NULL )
-  public set_blog_id ( int $blog_id, int $network_id = 0 ) : int
-  public set_charset ( resource $dbh, string $charset = NULL, string $collate = NULL )
-  public set_prefix ( string $prefix, bool $set_table_names = TRUE ) : string|WP_Error
-  public set_sql_mode ( array $modes = [] )
-  public show_errors ( bool $show = TRUE ) : bool
-  public strip_invalid_text_for_column ( string $table, string $column, string $value ) : string|WP_Error
-  public supports_collation (  ) : bool
-  public suppress_errors ( bool $suppress = TRUE ) : bool
-  public tables ( string $scope = 'all', bool $prefix = TRUE, int $blog_id = 0 ) : array
-  public timer_start (  ) : true
-  public timer_stop (  ) : float
-  public update ( string $table, array $data, array $where, array|string $format = NULL, array|string $where_format = NULL ) : int|false
+  public __construct ( string $dbuser, string $dbpassword, string $dbname, string $dbhost ) { }
+  public __destruct (  ) : true { }
+  public __get ( string $name ) : mixed { }
+  public __isset ( string $name ) : bool { }
+  public __set ( string $name, mixed $value ) { }
+  public __unset ( string $name ) { }
+  public _escape ( string|array $data ) : string|array { }
+  public _insert_replace_helper ( string $table, array $data, array|string $format = NULL, string $type = 'INSERT' ) : int|false { }
+  public _real_escape ( string $string ) : string { }
+  public _weak_escape ( string $string ) : string { }
+  public add_placeholder_escape ( string $query ) : string { }
+  public bail ( string $message, string $error_code = '500' ) : false|void { }
+  public check_connection ( bool $allow_bail = TRUE ) : bool|void { }
+  public check_database_version (  ) : WP_Error|void { }
+  public close (  ) : bool { }
+  public db_connect ( bool $allow_bail = TRUE ) : bool { }
+  public db_version (  ) : null|string { }
+  public delete ( string $table, array $where, array|string $where_format = NULL ) : int|false { }
+  public determine_charset ( string $charset, string $collate ) : array { }
+  public esc_like ( string $text ) : string { }
+  public escape ( mixed $data ) : mixed { }
+  public escape_by_ref ( string &$string ) { }
+  public flush (  ) { }
+  public get_blog_prefix ( int $blog_id = NULL ) : string { }
+  public get_caller (  ) : string { }
+  public get_charset_collate (  ) : string { }
+  public get_col ( string|null $query = NULL, int $x = 0 ) : array { }
+  public get_col_charset ( string $table, string $column ) : string|false|WP_Error { }
+  public get_col_info ( string $info_type = 'name', int $col_offset = -1 ) : mixed { }
+  public get_col_length ( string $table, string $column ) : array|false|WP_Error { }
+  public get_results ( string $query = NULL, string $output = 'OBJECT' ) : array|object|null { }
+  public get_row ( string|null $query = NULL, string $output = 'OBJECT', int $y = 0 ) : array|object|null|void { }
+  public get_var ( string|null $query = NULL, int $x = 0, int $y = 0 ) : string|null { }
+  public has_cap ( string $db_cap ) : int|false { }
+  public hide_errors (  ) : bool { }
+  public init_charset (  ) { }
+  public insert ( string $table, array $data, array|string $format = NULL ) : int|false { }
+  public parse_db_host ( string $host ) : array|bool { }
+  public placeholder_escape (  ) : string { }
+  public prepare ( string $query, array|mixed $args, mixed $args,... ) : string|void { }
+  public print_error ( string $str = '' ) : false|void { }
+  public query ( string $query ) : int|bool { }
+  public remove_placeholder_escape ( string $query ) : string { }
+  public replace ( string $table, array $data, array|string $format = NULL ) : int|false { }
+  public select ( string $db, resource|null $dbh = NULL ) { }
+  public set_blog_id ( int $blog_id, int $network_id = 0 ) : int { }
+  public set_charset ( resource $dbh, string $charset = NULL, string $collate = NULL ) { }
+  public set_prefix ( string $prefix, bool $set_table_names = TRUE ) : string|WP_Error { }
+  public set_sql_mode ( array $modes = [] ) { }
+  public show_errors ( bool $show = TRUE ) : bool { }
+  public strip_invalid_text_for_column ( string $table, string $column, string $value ) : string|WP_Error { }
+  public supports_collation (  ) : bool { }
+  public suppress_errors ( bool $suppress = TRUE ) : bool { }
+  public tables ( string $scope = 'all', bool $prefix = TRUE, int $blog_id = 0 ) : array { }
+  public timer_start (  ) : true { }
+  public timer_stop (  ) : float { }
+  public update ( string $table, array $data, array $where, array|string $format = NULL, array|string $where_format = NULL ) : int|false { }
 
 }  
 ```
