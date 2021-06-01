@@ -24,8 +24,7 @@ ___
 ### See Also
 ___
 * [_http_build_query](_http_build_query) - Used to build the query
-* [for more on what
-http_build_query() does.](https://secure.php.net/manual/en/function.http-build-query.php)
+* [for more on what http_build_query() does.](https://secure.php.net/manual/en/function.http-build-query.php)
 
 
 ### Changelog

@@ -23,8 +23,8 @@ ___
 > 
 > |Name|Type|Description|
 > |---|---|---|
-> |**label**|*(bool|string)*|A descriptive name for the post status marked for translation. **Default: 'value of $post_status'**|
-> |**label_count**|*(bool|array)*|Descriptive text to use for nooped plurals. **Default: 'array of $label, twice'**|
+> |**label**|*(bool,string)*|A descriptive name for the post status marked for translation. **Default: 'value of $post_status'**|
+> |**label_count**|*(bool,array)*|Descriptive text to use for nooped plurals. **Default: 'array of $label, twice'**|
 > |**exclude_from_search**|*(bool)*|Whether to exclude posts with this post status from search results. **Default: 'value of $internal'**|
 > |**_builtin**|*(bool)*|Whether the status is built-in. Core-use only. **Default: FALSE**|
 > |**public**|*(bool)*|Whether posts of this status should be shown in the front end of the site. **Default: FALSE**|

@@ -27,11 +27,11 @@ ___
 > |**meta_value**|*(string)*|Only include pages with this meta value. Requires `$meta_key`. **Default: ''**|
 > |**authors**|*(string)*|A comma-separated list of author IDs. **Default: ''**|
 > |**parent**|*(int)*|Page ID to return direct children of. **Default: '-1, or no restriction'**|
-> |**exclude_tree**|*(string|array)*|Comma-separated string or array of page IDs to exclude. **Default: []**|
+> |**exclude_tree**|*(string,array)*|Comma-separated string or array of page IDs to exclude. **Default: []**|
 > |**number**|*(int)*|The number of pages to return. **Default: '0, or all pages'**|
 > |**offset**|*(int)*|The number of pages to skip before returning. Requires `$number`. **Default: 0**|
 > |**post_type**|*(string)*|The post type to query. **Default: 'page'**|
-> |**post_status**|*(string|array)*|A comma-separated list or array of post statuses to include. **Default: 'publish'**|
+> |**post_status**|*(string,array)*|A comma-separated list or array of post statuses to include. **Default: 'publish'**|
 
 ### Returns
 ___
