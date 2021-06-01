@@ -9,3 +9,8 @@ ___
 ```php
 flush_rewrite_rules_on_shop_page_save (  )
 ```
+
+
+___
+
+[Go back to Home](Home)

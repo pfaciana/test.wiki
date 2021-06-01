@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(array|bool)* a 1/2 would be [1, 2] array (this can be imploded with '/' to form a string).
+
+
+___
+
+[Go back to Home](Home)

@@ -21,3 +21,9 @@ ___
 |---|---|
 |4.2.0|Support was added for GIMP (xcf) files.|
 |3.5.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

@@ -9,3 +9,8 @@ ___
 ```php
 wc_template_redirect (  )
 ```
+
+
+___
+
+[Go back to Home](Home)

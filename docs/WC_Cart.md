@@ -242,3 +242,9 @@ ___
 * [set_total_tax](WC_Cart~set_total_tax) - Set total tax amount.
 * [set_totals](WC_Cart~set_totals) - Set all calculated totals.
 * [show_shipping](WC_Cart~show_shipping) - Sees if the customer has entered enough data to calc the shipping yet.
+
+
+
+___
+
+[Go back to Home](Home)

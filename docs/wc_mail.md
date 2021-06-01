@@ -22,3 +22,8 @@ ___
 > **Optional.** *(string)* Headers.  **Default: 'Content-Type: text/html\r'**
 #### attachments
 > **Optional.** *(string)* Attachments.  **Default: ''**
+
+
+___
+
+[Go back to Home](Home)

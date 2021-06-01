@@ -20,3 +20,8 @@ ___
 > **Optional.** *(integer)* Expiry of the cookie.  **Default: 0**
 #### secure
 > **Optional.** *(bool)* Whether the cookie should be served only over https.  **Default: FALSE**
+
+
+___
+
+[Go back to Home](Home)

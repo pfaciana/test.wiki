@@ -77,3 +77,9 @@ ___
 |4.2.0|Support was added for encoding emoji in the post title, content, and excerpt.|
 |2.6.0|Added the `$wp_error` parameter to allow a WP_Error to be returned on failure.|
 |1.0.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

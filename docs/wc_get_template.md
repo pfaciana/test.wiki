@@ -20,3 +20,8 @@ ___
 > **Optional.** *(string)* Template path.  **Default: ''**
 #### default_path
 > **Optional.** *(string)* (default: '').  **Default: 'path'**
+
+
+___
+
+[Go back to Home](Home)

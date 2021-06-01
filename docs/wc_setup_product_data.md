@@ -18,3 +18,8 @@ ___
 ### Returns
 ___
 *(WC_Product)*
+
+
+___
+
+[Go back to Home](Home)

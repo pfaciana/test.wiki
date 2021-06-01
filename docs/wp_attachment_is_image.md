@@ -28,3 +28,9 @@ ___
 |---|---|
 |4.2.0|Modified into wrapper for wp_attachment_is() and allowed WP_Post object to be passed.|
 |2.1.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

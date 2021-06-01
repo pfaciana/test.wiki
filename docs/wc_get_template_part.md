@@ -18,3 +18,8 @@ ___
 > **Required.** *(mixed)* Template slug.
 #### name
 > **Optional.** *(string)* Template name  **Default: ''**
+
+
+___
+
+[Go back to Home](Home)

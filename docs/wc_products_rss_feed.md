@@ -13,3 +13,9 @@ wc_products_rss_feed (  )
 ### Deprecated
 ___
 > Deprecated since version 2.6
+
+
+
+___
+
+[Go back to Home](Home)

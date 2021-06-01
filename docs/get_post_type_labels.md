@@ -34,3 +34,9 @@ ___
 |4.4.0|Added the `archives`, `insert_into_item`, `uploaded_to_this_item`, `filter_items_list`, `items_list_navigation`, and `items_list` labels.|
 |4.3.0|Added the `featured_image`, `set_featured_image`, `remove_featured_image`, and `use_featured_image` labels.|
 |3.0.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

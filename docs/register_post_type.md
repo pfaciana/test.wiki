@@ -77,3 +77,9 @@ ___
 |4.4.0|The `show_ui` argument is now enforced on the post type listing screen and post editing screen.|
 |3.0.0|The `show_ui` argument is now enforced on the new post screen.|
 |2.9.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

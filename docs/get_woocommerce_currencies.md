@@ -13,3 +13,8 @@ get_woocommerce_currencies (  ) : array
 ### Returns
 ___
 *(array)*
+
+
+___
+
+[Go back to Home](Home)

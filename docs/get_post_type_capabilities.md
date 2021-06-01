@@ -48,3 +48,9 @@ ___
 |---|---|
 |5.4.0|'delete_posts' is included in default capabilities.|
 |3.0.0|@since|
+
+
+
+___
+
+[Go back to Home](Home)

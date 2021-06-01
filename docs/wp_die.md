@@ -41,3 +41,9 @@ ___
 |5.1.0|The `$link_url`, `$link_text`, and `$exit` arguments were added.|
 |4.1.0|The `$title` and `$args` parameters were changed to optionally accept an integer to be used as the response code.|
 |2.0.4|@since|
+
+
+
+___
+
+[Go back to Home](Home)

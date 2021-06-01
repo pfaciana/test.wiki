@@ -149,3 +149,9 @@ ___
 * [update_api_key](WC_AJAX~update_api_key) - Create/Update API key.
 * [update_order_review](WC_AJAX~update_order_review) - AJAX update order review on checkout.
 * [update_shipping_method](WC_AJAX~update_shipping_method) - AJAX update shipping method on cart page.
+
+
+
+___
+
+[Go back to Home](Home)

@@ -13,3 +13,8 @@ get_woocommerce_currency (  ) : string
 ### Returns
 ___
 *(string)*
+
+
+___
+
+[Go back to Home](Home)

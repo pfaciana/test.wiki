@@ -14,3 +14,8 @@ wc_enqueue_js ( string $code )
 ___
 #### code
 > **Required.** *(string)* Code.
+
+
+___
+
+[Go back to Home](Home)

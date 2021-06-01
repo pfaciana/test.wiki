@@ -22,3 +22,8 @@ ___
 ### Returns
 ___
 *(array)* Array of dimensions including width, height, and cropping mode. Cropping mode is 0 for no crop, and 1 for hard crop.
+
+
+___
+
+[Go back to Home](Home)

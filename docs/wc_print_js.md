@@ -9,3 +9,8 @@ ___
 ```php
 wc_print_js (  )
 ```
+
+
+___
+
+[Go back to Home](Home)
