@@ -44,4 +44,4 @@ ___
 
 ___
 
-[Go back to the Home page](Home)
+[Go back to the Table of Contents](Home)
