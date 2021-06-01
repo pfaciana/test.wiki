@@ -7,5 +7,5 @@ Add variation via ajax function.
 ___
 
 ```php
-public WC_AJAX,add_variation (  )
+public add_variation (  )
 ```

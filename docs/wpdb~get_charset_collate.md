@@ -7,7 +7,7 @@ The database character collate.
 ___
 
 ```php
-public wpdb,get_charset_collate (  ) : string
+public get_charset_collate (  ) : string
 ```
 
 ### Returns

@@ -7,18 +7,14 @@ Checks if the given email address(es) matches the ones specified on the coupon.
 ___
 
 ```php
-public WC_Cart,is_coupon_emails_allowed ( $check_emails, $restrictions, array $undefined, array $undefined ) : bool
+public is_coupon_emails_allowed ( array $check_emails, array $restrictions ) : bool
 ```
 
 ### Parameters
 ___
 #### check_emails
-> **Required.**
-#### restrictions
-> **Required.**
-#### undefined
 > **Required.** *(array)* Array of customer email addresses.
-#### undefined
+#### restrictions
 > **Required.** *(array)* Array of allowed email addresses.
 
 ### Returns

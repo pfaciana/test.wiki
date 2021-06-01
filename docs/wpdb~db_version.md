@@ -7,7 +7,7 @@ Retrieves the MySQL server version.
 ___
 
 ```php
-public wpdb,db_version (  ) : null|string
+public db_version (  ) : null|string
 ```
 
 ### Returns

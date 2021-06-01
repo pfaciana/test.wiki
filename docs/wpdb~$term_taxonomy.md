@@ -7,7 +7,7 @@ WordPress Term Taxonomy table
 ___
 
 ```php
-public string $wpdb,term_taxonomy ;
+public string $term_taxonomy ;
 ```
 
 ### Changelog

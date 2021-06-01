@@ -7,5 +7,5 @@ AJAX remove from cart.
 ___
 
 ```php
-public WC_AJAX,remove_from_cart (  )
+public remove_from_cart (  )
 ```

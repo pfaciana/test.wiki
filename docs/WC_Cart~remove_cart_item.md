@@ -7,14 +7,12 @@ Remove a cart item.
 ___
 
 ```php
-public WC_Cart,remove_cart_item ( $cart_item_key, string $undefined ) : bool
+public remove_cart_item ( string $cart_item_key ) : bool
 ```
 
 ### Parameters
 ___
 #### cart_item_key
-> **Required.**
-#### undefined
 > **Required.** *(string)* Cart item key to remove from the cart.
 
 ### Returns

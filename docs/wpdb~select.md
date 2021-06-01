@@ -7,7 +7,7 @@ Selects a database using the current database connection.
 ___
 
 ```php
-public wpdb,select ( $db, $dbh = NULL, string $undefined = NULL, resource|null $undefined = NULL )
+public select ( string $db, resource|null $dbh = NULL )
 ```
 
 The database name will be changed based on the current database connection. On failure, the execution will bail and display an DB error.
@@ -15,12 +15,8 @@ The database name will be changed based on the current database connection. On f
 ### Parameters
 ___
 #### db
-> **Required.**
-#### dbh
-> **Required.**
-#### undefined
 > **Required.** *(string)* MySQL database name
-#### undefined
+#### dbh
 > **Required.** *(resource|null)* Optional link identifier.
 
 ### Changelog

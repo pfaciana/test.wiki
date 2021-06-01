@@ -7,7 +7,7 @@ WordPress Options table
 ___
 
 ```php
-public string $wpdb,options ;
+public string $options ;
 ```
 
 ### Changelog

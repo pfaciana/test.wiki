@@ -7,5 +7,5 @@ Delete download permissions via ajax function.
 ___
 
 ```php
-public WC_AJAX,revoke_access_to_download (  )
+public revoke_access_to_download (  )
 ```

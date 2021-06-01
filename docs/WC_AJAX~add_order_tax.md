@@ -7,5 +7,5 @@ Add order tax column via ajax.
 ___
 
 ```php
-public WC_AJAX,add_order_tax (  )
+public add_order_tax (  )
 ```

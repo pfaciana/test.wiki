@@ -7,7 +7,7 @@ Save data to the database.
 ___
 
 ```php
-public WC_Order,save (  ) : int
+public save (  ) : int
 ```
 
 ### Returns

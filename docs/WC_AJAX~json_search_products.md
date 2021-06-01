@@ -7,16 +7,12 @@ Search for products and echo json.
 ___
 
 ```php
-public WC_AJAX,json_search_products ( $term = '', $include_variations = FALSE, string $undefined = NULL, bool $undefined = NULL )
+public json_search_products ( string $term = '', bool $include_variations = FALSE )
 ```
 
 ### Parameters
 ___
 #### term
-> **Optional.**   **Default: ''**
+> **Optional.** *(string)*  **Default: ''**
 #### include_variations
-> **Optional.**   **Default: FALSE**
-#### undefined
-> **Required.** *(string)*  **Default: ''**
-#### undefined
-> **Required.** *(bool)* in search or not
+> **Optional.** *(bool)* in search or not  **Default: FALSE**

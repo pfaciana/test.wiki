@@ -7,7 +7,7 @@ WordPress Terms table
 ___
 
 ```php
-public string $wpdb,terms ;
+public string $terms ;
 ```
 
 ### Changelog

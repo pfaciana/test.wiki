@@ -7,14 +7,12 @@ Set shipping company.
 ___
 
 ```php
-public WC_Order,set_shipping_company ( $value, string $undefined )
+public set_shipping_company ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping company.
 
 ### Throws

@@ -7,5 +7,5 @@ Check all cart items for errors.
 ___
 
 ```php
-public WC_Cart,check_cart_items (  )
+public check_cart_items (  )
 ```

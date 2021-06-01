@@ -7,7 +7,7 @@ Adds an error level message.
 ___
 
 ```php
-public WC_Logger_Interface,error ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public error ( string $message, array $context = [] )
 ```
 
 Runtime errors that do not require immediate action but should typically be logged and monitored.
@@ -15,10 +15,6 @@ Runtime errors that do not require immediate action but should typically be logg
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

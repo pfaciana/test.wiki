@@ -7,7 +7,7 @@ WordPress table prefix
 ___
 
 ```php
-public string $wpdb,prefix = '';
+public string $prefix = '';
 ```
 
 You can set this to have multiple WordPress installations in a single database. The second reason is for possible security precautions.

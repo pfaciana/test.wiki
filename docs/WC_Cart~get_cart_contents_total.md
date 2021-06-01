@@ -7,7 +7,7 @@ Gets cart total. This is the total of items in the cart, but after discounts. Su
 ___
 
 ```php
-public WC_Cart,get_cart_contents_total (  ) : float
+public get_cart_contents_total (  ) : float
 ```
 
 ### Returns

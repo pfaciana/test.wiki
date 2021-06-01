@@ -7,5 +7,5 @@ Load order items via ajax.
 ___
 
 ```php
-public WC_AJAX,load_order_items (  )
+public load_order_items (  )
 ```

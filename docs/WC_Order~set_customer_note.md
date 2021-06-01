@@ -7,14 +7,12 @@ Set customer note.
 ___
 
 ```php
-public WC_Order,set_customer_note ( $value, string $undefined )
+public set_customer_note ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Customer note.
 
 ### Throws

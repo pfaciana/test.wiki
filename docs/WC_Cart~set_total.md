@@ -7,14 +7,12 @@ Set cart total.
 ___
 
 ```php
-public WC_Cart,set_total ( $value, string $undefined )
+public set_total ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

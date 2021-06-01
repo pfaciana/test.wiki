@@ -7,14 +7,12 @@ Real escape, using mysqli_real_escape_string() or mysql_real_escape_string()
 ___
 
 ```php
-public wpdb,_real_escape ( $string, string $undefined ) : string
+public _real_escape ( string $string ) : string
 ```
 
 ### Parameters
 ___
 #### string
-> **Required.**
-#### undefined
 > **Required.** *(string)* to escape
 
 ### Returns

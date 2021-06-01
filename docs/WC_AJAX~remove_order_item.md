@@ -7,5 +7,5 @@ Remove an order item.
 ___
 
 ```php
-public WC_AJAX,remove_order_item (  )
+public remove_order_item (  )
 ```

@@ -7,7 +7,7 @@ Checks if the cart is empty.
 ___
 
 ```php
-public WC_Cart,is_empty (  ) : bool
+public is_empty (  ) : bool
 ```
 
 ### Returns

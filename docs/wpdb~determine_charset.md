@@ -7,7 +7,7 @@ Determines the best charset and collation to use given a charset and collation.
 ___
 
 ```php
-public wpdb,determine_charset ( $charset, $collate, string $undefined, string $undefined ) : array
+public determine_charset ( string $charset, string $collate ) : array
 ```
 
 For example, when able, utf8mb4 should be used instead of utf8.
@@ -15,12 +15,8 @@ For example, when able, utf8mb4 should be used instead of utf8.
 ### Parameters
 ___
 #### charset
-> **Required.**
-#### collate
-> **Required.**
-#### undefined
 > **Required.** *(string)* The character set to check.
-#### undefined
+#### collate
 > **Required.** *(string)* The collation to check.
 
 ### Returns

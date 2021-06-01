@@ -7,14 +7,12 @@ Set the value for the cookie. No normalizing is done at this stage.
 ___
 
 ```php
-public Cookie,setValue ( $value, mixed $undefined ) : void
+public setValue ( mixed $value ) : void
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(mixed)* The value to be set
 
 ### Returns

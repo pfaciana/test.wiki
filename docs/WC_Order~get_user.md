@@ -7,7 +7,7 @@ Get the user associated with the order. False for guests.
 ___
 
 ```php
-public WC_Order,get_user (  ) : WP_User|false
+public get_user (  ) : WP_User|false
 ```
 
 ### Returns

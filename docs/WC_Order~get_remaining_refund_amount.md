@@ -7,7 +7,7 @@ How much money is left to refund?
 ___
 
 ```php
-public WC_Order,get_remaining_refund_amount (  ) : string
+public get_remaining_refund_amount (  ) : string
 ```
 
 ### Returns

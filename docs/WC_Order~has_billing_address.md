@@ -7,7 +7,7 @@ Returns true if the order has a billing address.
 ___
 
 ```php
-public WC_Order,has_billing_address (  ) : boolean
+public has_billing_address (  ) : boolean
 ```
 
 ### Returns

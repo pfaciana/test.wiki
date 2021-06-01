@@ -7,7 +7,7 @@ Blog ID.
 ___
 
 ```php
-public int $wpdb,blogid = 0;
+public int $blogid = 0;
 ```
 
 ### Changelog

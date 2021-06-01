@@ -7,19 +7,15 @@ Get tax row amounts with or without compound taxes includes.
 ___
 
 ```php
-public WC_Cart,get_taxes_total ( $compound = TRUE, $display = TRUE, bool $undefined = NULL, bool $undefined = NULL ) : float
+public get_taxes_total ( bool $compound = TRUE, bool $display = TRUE ) : float
 ```
 
 ### Parameters
 ___
 #### compound
-> **Optional.**   **Default: TRUE**
+> **Optional.** *(bool)* True if getting compound taxes.  **Default: TRUE**
 #### display
-> **Optional.**   **Default: TRUE**
-#### undefined
-> **Required.** *(bool)* True if getting compound taxes.
-#### undefined
-> **Required.** *(bool)* True if getting total to display.
+> **Optional.** *(bool)* True if getting total to display.  **Default: TRUE**
 
 ### Returns
 ___

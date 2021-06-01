@@ -7,7 +7,7 @@ WordPress User Metadata table
 ___
 
 ```php
-public string $wpdb,usermeta ;
+public string $usermeta ;
 ```
 
 ### Changelog

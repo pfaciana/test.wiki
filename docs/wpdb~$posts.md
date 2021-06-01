@@ -7,7 +7,7 @@ WordPress Posts table
 ___
 
 ```php
-public string $wpdb,posts ;
+public string $posts ;
 ```
 
 ### Changelog

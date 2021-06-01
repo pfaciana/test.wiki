@@ -7,14 +7,12 @@ Escape data. Works on arrays.
 ___
 
 ```php
-public wpdb,_escape ( $data, string|array $undefined ) : string|array
+public _escape ( string|array $data ) : string|array
 ```
 
 ### Parameters
 ___
 #### data
-> **Required.**
-#### undefined
 > **Required.** *(string|array)*
 
 ### Returns

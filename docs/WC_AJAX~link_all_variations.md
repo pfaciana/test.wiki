@@ -7,5 +7,5 @@ Link all variations via ajax function.
 ___
 
 ```php
-public WC_AJAX,link_all_variations (  )
+public link_all_variations (  )
 ```

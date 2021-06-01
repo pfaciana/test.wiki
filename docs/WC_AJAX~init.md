@@ -7,5 +7,5 @@ Hook in ajax handlers.
 ___
 
 ```php
-public WC_AJAX,init (  )
+public init (  )
 ```

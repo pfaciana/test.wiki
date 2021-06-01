@@ -7,5 +7,5 @@ Delete a refund.
 ___
 
 ```php
-public WC_AJAX,delete_refund (  )
+public delete_refund (  )
 ```

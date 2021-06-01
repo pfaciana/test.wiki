@@ -7,7 +7,7 @@ Get the total tax refunded.
 ___
 
 ```php
-public WC_Order,get_total_tax_refunded (  ) : float
+public get_total_tax_refunded (  ) : float
 ```
 
 ### Returns

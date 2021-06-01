@@ -7,7 +7,7 @@ Sees if the customer has entered enough data to calc the shipping yet.
 ___
 
 ```php
-public WC_Cart,show_shipping (  ) : bool
+public show_shipping (  ) : bool
 ```
 
 ### Returns

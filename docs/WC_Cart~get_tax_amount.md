@@ -7,14 +7,12 @@ Get a tax amount.
 ___
 
 ```php
-public WC_Cart,get_tax_amount ( $tax_rate_id, string $undefined ) : float
+public get_tax_amount ( string $tax_rate_id ) : float
 ```
 
 ### Parameters
 ___
 #### tax_rate_id
-> **Required.**
-#### undefined
 > **Required.** *(string)* ID of the tax rate to get taxes for.
 
 ### Returns

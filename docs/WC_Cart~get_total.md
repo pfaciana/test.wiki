@@ -7,15 +7,13 @@ Gets cart total after calculation.
 ___
 
 ```php
-public WC_Cart,get_total ( $context = 'view', string $undefined = NULL ) : float
+public get_total ( string $context = 'view' ) : float
 ```
 
 ### Parameters
 ___
 #### context
-> **Optional.**   **Default: 'view'**
-#### undefined
-> **Required.** *(string)* If the context is view, the value will be formatted for display. This keeps it compatible with pre-3.2 versions.
+> **Optional.** *(string)* If the context is view, the value will be formatted for display. This keeps it compatible with pre-3.2 versions.  **Default: 'view'**
 
 ### Returns
 ___

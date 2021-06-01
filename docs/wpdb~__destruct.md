@@ -7,7 +7,7 @@ PHP5 style destructor and will run when database object is destroyed.
 ___
 
 ```php
-public wpdb,__destruct (  ) : true
+public __destruct (  ) : true
 ```
 
 ### Returns

@@ -7,7 +7,7 @@ List of deprecated WordPress tables
 ___
 
 ```php
-public array $wpdb,old_tables = ['categories', 'post2cat', 'link2cat',];
+public array $old_tables = ['categories', 'post2cat', 'link2cat',];
 ```
 
 categories, post2cat, and link2cat were deprecated in 2.3.0, db version 5539

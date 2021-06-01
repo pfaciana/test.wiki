@@ -7,7 +7,7 @@ How many items are left to refund?
 ___
 
 ```php
-public WC_Order,get_remaining_refund_items (  ) : int
+public get_remaining_refund_items (  ) : int
 ```
 
 ### Returns

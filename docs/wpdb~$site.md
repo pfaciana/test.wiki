@@ -7,7 +7,7 @@ Multisite Sites table
 ___
 
 ```php
-public string $wpdb,site ;
+public string $site ;
 ```
 
 ### Changelog

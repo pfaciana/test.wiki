@@ -7,7 +7,7 @@ Get a cookie details by key
 ___
 
 ```php
-public Cookie,getParam ( $key, $raw = FALSE, string $undefined = NULL, bool $undefined = NULL ) : mixed
+public getParam ( string $key, bool $raw = FALSE ) : mixed
 ```
 
 Keys with empty values return TRUE !!ex: 'cookieKey=cookieValue;Secure' <-- Secure is TRUE
@@ -21,13 +21,9 @@ The 'Domain' key will override the current url inputted !!ex: 'cookieKey=cookieV
 ### Parameters
 ___
 #### key
-> **Required.**
-#### raw
-> **Optional.**   **Default: FALSE**
-#### undefined
 > **Required.** *(string)* Cookie key to retrieve
-#### undefined
-> **Required.** *(bool)* Preserves input type  **Default: '`FALSE`. Use `TRUE` when you want to return unix time for `Expires`'**
+#### raw
+> **Optional.** *(bool)* Preserves input type  **Default: '`FALSE`. Use `TRUE` when you want to return unix time for `Expires`'**
 
 ### Returns
 ___

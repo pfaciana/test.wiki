@@ -7,7 +7,7 @@ Looks through the cart to see if shipping is actually required.
 ___
 
 ```php
-public WC_Cart,needs_shipping (  ) : bool
+public needs_shipping (  ) : bool
 ```
 
 ### Returns

@@ -7,14 +7,12 @@ Set billing postcode.
 ___
 
 ```php
-public WC_Order,set_billing_postcode ( $value, string $undefined )
+public set_billing_postcode ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing postcode.
 
 ### Throws

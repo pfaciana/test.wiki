@@ -7,7 +7,7 @@ See if the order needs processing before it can be completed.
 ___
 
 ```php
-public WC_Order,needs_processing (  ) : bool
+public needs_processing (  ) : bool
 ```
 
 Orders which only contain virtual, downloadable items do not need admin intervention.

@@ -7,7 +7,7 @@ Calculate totals for the items in the cart.
 ___
 
 ```php
-public WC_Cart,calculate_totals (  )
+public calculate_totals (  )
 ```
 
 ### Usage

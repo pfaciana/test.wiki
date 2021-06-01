@@ -7,7 +7,7 @@ Get amount already refunded.
 ___
 
 ```php
-public WC_Order,get_total_refunded (  ) : string
+public get_total_refunded (  ) : string
 ```
 
 ### Returns

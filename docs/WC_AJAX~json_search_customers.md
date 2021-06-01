@@ -7,5 +7,5 @@ Search for customers and return json.
 ___
 
 ```php
-public WC_AJAX,json_search_customers (  )
+public json_search_customers (  )
 ```

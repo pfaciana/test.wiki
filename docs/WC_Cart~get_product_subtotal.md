@@ -7,7 +7,7 @@ Get the product row subtotal.
 ___
 
 ```php
-public WC_Cart,get_product_subtotal ( $product, $quantity, WC_Product $undefined, int $undefined ) : string
+public get_product_subtotal ( WC_Product $product, int $quantity ) : string
 ```
 
 Gets the tax etc to avoid rounding issues.
@@ -17,12 +17,8 @@ When on the checkout (review order), this will get the subtotal based on the cus
 ### Parameters
 ___
 #### product
-> **Required.**
-#### quantity
-> **Required.**
-#### undefined
 > **Required.** *(WC_Product)* Product object.
-#### undefined
+#### quantity
 > **Required.** *(int)* Quantity being purchased.
 
 ### Returns

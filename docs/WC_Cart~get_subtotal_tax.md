@@ -7,7 +7,7 @@ Get subtotal.
 ___
 
 ```php
-public WC_Cart,get_subtotal_tax (  ) : float
+public get_subtotal_tax (  ) : float
 ```
 
 ### Returns

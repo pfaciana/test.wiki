@@ -7,5 +7,5 @@ Add order item via ajax.
 ___
 
 ```php
-public WC_AJAX,add_order_item (  )
+public add_order_item (  )
 ```

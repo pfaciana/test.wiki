@@ -7,15 +7,13 @@ Generates a raw (unescaped) cancel-order URL for use by payment gateways.
 ___
 
 ```php
-public WC_Order,get_cancel_order_url_raw ( $redirect = '', string $undefined = NULL ) : string
+public get_cancel_order_url_raw ( string $redirect = '' ) : string
 ```
 
 ### Parameters
 ___
 #### redirect
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Redirect URL.
+> **Optional.** *(string)* Redirect URL.  **Default: ''**
 
 ### Returns
 ___

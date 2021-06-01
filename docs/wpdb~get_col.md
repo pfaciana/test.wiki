@@ -7,7 +7,7 @@ Retrieve one column from the database.
 ___
 
 ```php
-public wpdb,get_col ( $query = NULL, $x = 0, string|null $undefined = NULL, int $undefined = NULL ) : array
+public get_col ( string|null $query = NULL, int $x = 0 ) : array
 ```
 
 Executes a SQL query and returns the column from the SQL result. If the SQL result contains more than one column, this function returns the column specified. If $query is null, this function returns the specified column from the previous SQL result.
@@ -15,13 +15,9 @@ Executes a SQL query and returns the column from the SQL result. If the SQL resu
 ### Parameters
 ___
 #### query
-> **Required.**
-#### x
-> **Optional.**   **Default: 0**
-#### undefined
 > **Optional.** *(string|null)* SQL query.  **Default: 'previous query'**
-#### undefined
-> **Optional.** *(int)* Column to return. Indexed from 0.
+#### x
+> **Optional.** *(int)* Column to return. Indexed from 0.  **Default: 0**
 
 ### Returns
 ___

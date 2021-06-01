@@ -7,5 +7,5 @@ Save method settings
 ___
 
 ```php
-public WC_AJAX,shipping_zone_methods_save_settings (  )
+public shipping_zone_methods_save_settings (  )
 ```

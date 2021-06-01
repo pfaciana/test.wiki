@@ -7,15 +7,13 @@ Get totals for display on pages and in emails.
 ___
 
 ```php
-public WC_Order,get_order_item_totals ( $tax_display = '', string $undefined = NULL ) : array
+public get_order_item_totals ( string $tax_display = '' ) : array
 ```
 
 ### Parameters
 ___
 #### tax_display
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Tax to display.
+> **Optional.** *(string)* Tax to display.  **Default: ''**
 
 ### Returns
 ___

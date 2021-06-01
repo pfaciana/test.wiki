@@ -7,7 +7,7 @@ WordPress Links table
 ___
 
 ```php
-public string $wpdb,links ;
+public string $links ;
 ```
 
 ### Changelog

@@ -7,7 +7,7 @@ Returns the cart and shipping taxes, merged.
 ___
 
 ```php
-public WC_Cart,get_taxes (  ) : array
+public get_taxes (  ) : array
 ```
 
 ### Returns

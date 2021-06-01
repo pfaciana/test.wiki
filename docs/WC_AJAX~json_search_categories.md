@@ -7,5 +7,5 @@ Search for categories and return json.
 ___
 
 ```php
-public WC_AJAX,json_search_categories (  )
+public json_search_categories (  )
 ```

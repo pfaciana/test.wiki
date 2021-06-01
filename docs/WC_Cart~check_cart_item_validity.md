@@ -7,7 +7,7 @@ Looks through cart items and checks the posts are not trashed or deleted.
 ___
 
 ```php
-public WC_Cart,check_cart_item_validity (  ) : bool|WP_Error
+public check_cart_item_validity (  ) : bool|WP_Error
 ```
 
 ### Returns

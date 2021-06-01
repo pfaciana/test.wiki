@@ -7,5 +7,5 @@ AJAX receive updated cart_totals div.
 ___
 
 ```php
-public WC_AJAX,get_cart_totals (  )
+public get_cart_totals (  )
 ```

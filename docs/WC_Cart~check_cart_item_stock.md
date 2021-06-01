@@ -7,7 +7,7 @@ Looks through the cart to check each item is in stock. If not, add an error.
 ___
 
 ```php
-public WC_Cart,check_cart_item_stock (  ) : bool|WP_Error
+public check_cart_item_stock (  ) : bool|WP_Error
 ```
 
 ### Returns

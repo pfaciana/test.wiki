@@ -7,5 +7,5 @@ Create/Update API key.
 ___
 
 ```php
-public WC_AJAX,update_api_key (  )
+public update_api_key (  )
 ```

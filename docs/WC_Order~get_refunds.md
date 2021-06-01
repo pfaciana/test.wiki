@@ -7,7 +7,7 @@ Get order refunds.
 ___
 
 ```php
-public WC_Order,get_refunds (  ) : array
+public get_refunds (  ) : array
 ```
 
 ### Returns

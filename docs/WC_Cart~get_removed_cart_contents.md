@@ -7,7 +7,7 @@ Return items removed from the cart.
 ___
 
 ```php
-public WC_Cart,get_removed_cart_contents (  ) : array
+public get_removed_cart_contents (  ) : array
 ```
 
 ### Returns

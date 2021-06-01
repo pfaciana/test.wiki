@@ -7,7 +7,7 @@ Do not use, deprecated.
 ___
 
 ```php
-public wpdb,escape ( $data, mixed $undefined ) : mixed
+public escape ( mixed $data ) : mixed
 ```
 
 Use esc_sql() or wpdb::prepare() instead.
@@ -15,8 +15,6 @@ Use esc_sql() or wpdb::prepare() instead.
 ### Parameters
 ___
 #### data
-> **Required.**
-#### undefined
 > **Required.** *(mixed)*
 
 ### Returns

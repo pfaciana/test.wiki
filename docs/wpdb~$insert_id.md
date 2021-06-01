@@ -7,7 +7,7 @@ The ID generated for an AUTO_INCREMENT column by the previous query (usually INS
 ___
 
 ```php
-public int $wpdb,insert_id = 0;
+public int $insert_id = 0;
 ```
 
 ### Changelog

@@ -7,14 +7,12 @@ Set discount_total.
 ___
 
 ```php
-public WC_Cart,set_discount_total ( $value, string $undefined )
+public set_discount_total ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

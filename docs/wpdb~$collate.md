@@ -7,7 +7,7 @@ Database table columns collate
 ___
 
 ```php
-public string $wpdb,collate ;
+public string $collate ;
 ```
 
 ### Changelog

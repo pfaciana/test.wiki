@@ -7,7 +7,7 @@ Return whether or not the cart is displaying prices including tax, rather than e
 ___
 
 ```php
-public WC_Cart,display_prices_including_tax (  ) : bool
+public display_prices_including_tax (  ) : bool
 ```
 
 ### Returns

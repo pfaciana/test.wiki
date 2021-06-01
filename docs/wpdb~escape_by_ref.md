@@ -7,14 +7,12 @@ Escapes content by reference for insertion into the database, for security
 ___
 
 ```php
-public wpdb,escape_by_ref ( &$string, string $undefined )
+public escape_by_ref ( string &$string )
 ```
 
 ### Parameters
 ___
 #### &string
-> **Required.**
-#### undefined
 > **Required.** *(string)* to escape
 
 ### Usage

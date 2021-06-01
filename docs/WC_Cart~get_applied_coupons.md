@@ -7,7 +7,7 @@ Gets the array of applied coupon codes.
 ___
 
 ```php
-public WC_Cart,get_applied_coupons (  ) : array
+public get_applied_coupons (  ) : array
 ```
 
 ### Returns

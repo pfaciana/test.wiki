@@ -7,5 +7,5 @@ Hook in methods - uses WordPress ajax handlers (admin-ajax).
 ___
 
 ```php
-public WC_AJAX,add_ajax_events (  )
+public add_ajax_events (  )
 ```

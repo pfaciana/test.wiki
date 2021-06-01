@@ -7,7 +7,7 @@ Multisite Blog Metadata table
 ___
 
 ```php
-public string $wpdb,blogmeta ;
+public string $blogmeta ;
 ```
 
 ### Changelog

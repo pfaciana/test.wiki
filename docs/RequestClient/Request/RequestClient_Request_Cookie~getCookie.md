@@ -7,7 +7,7 @@ Get a url encoded key/value pair for the cookie
 ___
 
 ```php
-public Cookie,getCookie (  ) : mixed
+public getCookie (  ) : mixed
 ```
 
 ### Returns

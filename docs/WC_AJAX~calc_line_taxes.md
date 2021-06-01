@@ -7,5 +7,5 @@ Calc line tax.
 ___
 
 ```php
-public WC_AJAX,calc_line_taxes (  )
+public calc_line_taxes (  )
 ```

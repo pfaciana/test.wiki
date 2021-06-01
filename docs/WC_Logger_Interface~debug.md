@@ -7,7 +7,7 @@ Adds a debug level message.
 ___
 
 ```php
-public WC_Logger_Interface,debug ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public debug ( string $message, array $context = [] )
 ```
 
 Detailed debug information.
@@ -15,10 +15,6 @@ Detailed debug information.
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

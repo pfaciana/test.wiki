@@ -7,5 +7,5 @@ Remove an order tax.
 ___
 
 ```php
-public WC_AJAX,remove_order_tax (  )
+public remove_order_tax (  )
 ```

@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public \DateTime $Cookie,sharedDateTime ;
+public \DateTime $sharedDateTime ;
 ```

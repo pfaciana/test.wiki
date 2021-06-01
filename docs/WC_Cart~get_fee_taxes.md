@@ -7,7 +7,7 @@ Get taxes.
 ___
 
 ```php
-public WC_Cart,get_fee_taxes (  )
+public get_fee_taxes (  )
 ```
 
 ### Changelog

@@ -7,7 +7,7 @@ Determines the value that the customer spent and the subtotal displayed, used fo
 ___
 
 ```php
-public WC_Cart,get_displayed_subtotal (  ) : string
+public get_displayed_subtotal (  ) : string
 ```
 
 Since the coupon lines are displayed based on the TAX DISPLAY value of cart, this is used to determine the spend.

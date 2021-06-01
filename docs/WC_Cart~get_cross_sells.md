@@ -7,7 +7,7 @@ Gets cross sells based on the items in the cart.
 ___
 
 ```php
-public WC_Cart,get_cross_sells (  ) : array
+public get_cross_sells (  ) : array
 ```
 
 ### Returns

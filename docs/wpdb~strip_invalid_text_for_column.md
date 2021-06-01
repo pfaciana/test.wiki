@@ -7,22 +7,16 @@ Strips any invalid characters from the string for a given table and column.
 ___
 
 ```php
-public wpdb,strip_invalid_text_for_column ( $table, $column, $value, string $undefined, string $undefined, string $undefined ) : string|WP_Error
+public strip_invalid_text_for_column ( string $table, string $column, string $value ) : string|WP_Error
 ```
 
 ### Parameters
 ___
 #### table
-> **Required.**
-#### column
-> **Required.**
-#### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Table name.
-#### undefined
+#### column
 > **Required.** *(string)* Column name.
-#### undefined
+#### value
 > **Required.** *(string)* The text to check.
 
 ### Returns

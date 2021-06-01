@@ -7,7 +7,7 @@ Connects to the database server and selects a database
 ___
 
 ```php
-public wpdb,__construct ( $dbuser, $dbpassword, $dbname, $dbhost, string $undefined, string $undefined, string $undefined, string $undefined )
+public __construct ( string $dbuser, string $dbpassword, string $dbname, string $dbhost )
 ```
 
 PHP5 style constructor for compatibility with PHP5. Does the actual setting up of the class properties and connection to the database.
@@ -15,20 +15,12 @@ PHP5 style constructor for compatibility with PHP5. Does the actual setting up o
 ### Parameters
 ___
 #### dbuser
-> **Required.**
-#### dbpassword
-> **Required.**
-#### dbname
-> **Required.**
-#### dbhost
-> **Required.**
-#### undefined
 > **Required.** *(string)* MySQL database user
-#### undefined
+#### dbpassword
 > **Required.** *(string)* MySQL database password
-#### undefined
+#### dbname
 > **Required.** *(string)* MySQL database name
-#### undefined
+#### dbhost
 > **Required.** *(string)* MySQL database host
 
 ### Globals

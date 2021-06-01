@@ -7,7 +7,7 @@ Handle a refund via the edit order screen.
 ___
 
 ```php
-public WC_AJAX,refund_line_items (  )
+public refund_line_items (  )
 ```
 
 ### Throws

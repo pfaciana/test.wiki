@@ -7,5 +7,5 @@ AJAX update shipping method on cart page.
 ___
 
 ```php
-public WC_AJAX,update_shipping_method (  )
+public update_shipping_method (  )
 ```

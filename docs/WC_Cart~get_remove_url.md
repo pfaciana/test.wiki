@@ -7,14 +7,12 @@ Gets the url to remove an item from the cart.
 ___
 
 ```php
-public WC_Cart,get_remove_url ( $cart_item_key, string $undefined ) : string
+public get_remove_url ( string $cart_item_key ) : string
 ```
 
 ### Parameters
 ___
 #### cart_item_key
-> **Required.**
-#### undefined
 > **Required.** *(string)* contains the id of the cart item.
 
 ### Returns

@@ -7,14 +7,12 @@ Set billing first name.
 ___
 
 ```php
-public WC_Order,set_billing_first_name ( $value, string $undefined )
+public set_billing_first_name ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing first name.
 
 ### Throws

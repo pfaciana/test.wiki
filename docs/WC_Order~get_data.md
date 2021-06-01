@@ -7,7 +7,7 @@ Get all class data in array format.
 ___
 
 ```php
-public WC_Order,get_data (  ) : array
+public get_data (  ) : array
 ```
 
 ### Returns

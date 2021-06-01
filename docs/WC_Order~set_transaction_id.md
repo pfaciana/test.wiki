@@ -7,14 +7,12 @@ Set transaction id.
 ___
 
 ```php
-public WC_Order,set_transaction_id ( $value, string $undefined )
+public set_transaction_id ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Transaction id.
 
 ### Throws

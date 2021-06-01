@@ -7,5 +7,5 @@ Add order fee via ajax.
 ___
 
 ```php
-public WC_AJAX,add_order_fee (  )
+public add_order_fee (  )
 ```

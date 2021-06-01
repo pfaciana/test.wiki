@@ -7,5 +7,5 @@ Save order items via ajax.
 ___
 
 ```php
-public WC_AJAX,save_order_items (  )
+public save_order_items (  )
 ```

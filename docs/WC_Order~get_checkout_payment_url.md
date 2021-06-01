@@ -7,15 +7,13 @@ Generates a URL so that a customer can pay for their (unpaid - pending) order. P
 ___
 
 ```php
-public WC_Order,get_checkout_payment_url ( $on_checkout = FALSE, bool $undefined = NULL ) : string
+public get_checkout_payment_url ( bool $on_checkout = FALSE ) : string
 ```
 
 ### Parameters
 ___
 #### on_checkout
-> **Optional.**   **Default: FALSE**
-#### undefined
-> **Required.** *(bool)* If on checkout.
+> **Optional.** *(bool)* If on checkout.  **Default: FALSE**
 
 ### Returns
 ___

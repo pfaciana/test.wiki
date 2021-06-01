@@ -7,7 +7,7 @@ Get cart's owner.
 ___
 
 ```php
-public WC_Cart,get_customer (  ) : WC_Customer
+public get_customer (  ) : WC_Customer
 ```
 
 ### Returns

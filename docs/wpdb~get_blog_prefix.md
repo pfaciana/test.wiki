@@ -7,15 +7,13 @@ Gets blog prefix.
 ___
 
 ```php
-public wpdb,get_blog_prefix ( $blog_id = NULL, int $undefined = NULL ) : string
+public get_blog_prefix ( int $blog_id = NULL ) : string
 ```
 
 ### Parameters
 ___
 #### blog_id
-> **Required.**
-#### undefined
-> **Optional.** *(int)*
+> **Optional.** *(int)*  **Default: NULL**
 
 ### Returns
 ___

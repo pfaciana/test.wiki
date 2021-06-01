@@ -7,7 +7,7 @@ Adds an emergency level message.
 ___
 
 ```php
-public WC_Logger_Interface,emergency ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public emergency ( string $message, array $context = [] )
 ```
 
 System is unusable.
@@ -15,10 +15,6 @@ System is unusable.
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

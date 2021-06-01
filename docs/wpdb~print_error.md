@@ -7,15 +7,13 @@ Print SQL/DB error.
 ___
 
 ```php
-public wpdb,print_error ( $str = '', string $undefined = NULL ) : false|void
+public print_error ( string $str = '' ) : false|void
 ```
 
 ### Parameters
 ___
 #### str
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* The error to display
+> **Optional.** *(string)* The error to display  **Default: ''**
 
 ### Returns
 ___

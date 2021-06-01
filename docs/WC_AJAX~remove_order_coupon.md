@@ -7,5 +7,5 @@ Remove coupon from an order via ajax.
 ___
 
 ```php
-public WC_AJAX,remove_order_coupon (  )
+public remove_order_coupon (  )
 ```

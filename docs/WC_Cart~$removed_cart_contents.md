@@ -7,5 +7,5 @@ Contains an array of removed cart items so we can restore them if needed.
 ___
 
 ```php
-public array $WC_Cart,removed_cart_contents = [];
+public array $removed_cart_contents = [];
 ```

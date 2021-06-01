@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public ezcReflectionReturnInfo,getReturnDescription (  )
+public getReturnDescription (  )
 ```

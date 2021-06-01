@@ -7,15 +7,13 @@ Get shipping city.
 ___
 
 ```php
-public WC_Order,get_shipping_city ( $context = 'view', string $undefined = NULL ) : string
+public get_shipping_city ( string $context = 'view' ) : string
 ```
 
 ### Parameters
 ___
 #### context
-> **Optional.**   **Default: 'view'**
-#### undefined
-> **Required.** *(string)* What the value is for. Valid values are view and edit.
+> **Optional.** *(string)* What the value is for. Valid values are view and edit.  **Default: 'view'**
 
 ### Returns
 ___

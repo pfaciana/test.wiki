@@ -7,7 +7,7 @@ Whether the database supports collation.
 ___
 
 ```php
-public wpdb,supports_collation (  ) : bool
+public supports_collation (  ) : bool
 ```
 
 Called when WordPress is generating the table scheme.

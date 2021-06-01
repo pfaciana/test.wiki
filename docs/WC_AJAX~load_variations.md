@@ -7,5 +7,5 @@ Load variations via AJAX.
 ___
 
 ```php
-public WC_AJAX,load_variations (  )
+public load_variations (  )
 ```

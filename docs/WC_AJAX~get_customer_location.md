@@ -7,5 +7,5 @@ Locate user via AJAX.
 ___
 
 ```php
-public WC_AJAX,get_customer_location (  )
+public get_customer_location (  )
 ```

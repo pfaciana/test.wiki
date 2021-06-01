@@ -7,5 +7,5 @@ Add a new attribute via ajax function.
 ___
 
 ```php
-public WC_AJAX,add_new_attribute (  )
+public add_new_attribute (  )
 ```

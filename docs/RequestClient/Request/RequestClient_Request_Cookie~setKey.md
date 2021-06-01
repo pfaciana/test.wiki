@@ -7,14 +7,12 @@ Set the key for the cookie
 ___
 
 ```php
-public Cookie,setKey ( $key, string $undefined ) : mixed
+public setKey ( string $key ) : mixed
 ```
 
 ### Parameters
 ___
 #### key
-> **Required.**
-#### undefined
 > **Required.** *(string)* Name of the key
 
 ### Returns

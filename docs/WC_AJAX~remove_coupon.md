@@ -7,5 +7,5 @@ AJAX remove coupon on cart and checkout page.
 ___
 
 ```php
-public WC_AJAX,remove_coupon (  )
+public remove_coupon (  )
 ```

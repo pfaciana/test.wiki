@@ -7,7 +7,7 @@ Site ID.
 ___
 
 ```php
-public int $wpdb,siteid = 0;
+public int $siteid = 0;
 ```
 
 ### Changelog

@@ -7,5 +7,5 @@ Handle submissions from assets/js/wc-shipping-classes.js Backbone model.
 ___
 
 ```php
-public WC_AJAX,shipping_classes_save_changes (  )
+public shipping_classes_save_changes (  )
 ```

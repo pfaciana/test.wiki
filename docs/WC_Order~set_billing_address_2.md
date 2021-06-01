@@ -7,14 +7,12 @@ Set billing address line 2.
 ___
 
 ```php
-public WC_Order,set_billing_address_2 ( $value, string $undefined )
+public set_billing_address_2 ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing address line 2.
 
 ### Throws

@@ -7,7 +7,7 @@ Return all calculated totals.
 ___
 
 ```php
-public WC_Cart,get_totals (  ) : array
+public get_totals (  ) : array
 ```
 
 ### Returns

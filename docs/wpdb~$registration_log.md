@@ -7,7 +7,7 @@ Multisite Registration Log table
 ___
 
 ```php
-public string $wpdb,registration_log ;
+public string $registration_log ;
 ```
 
 ### Changelog

@@ -7,7 +7,7 @@ Whether MySQL is used as the database engine.
 ___
 
 ```php
-public bool $wpdb,is_mysql ;
+public bool $is_mysql ;
 ```
 
 Set in WPDB::db_connect() to true, by default. This is used when checking against the required MySQL version for WordPress. Normally, a replacement database drop-in (db.php) will skip these checks, but setting this to true will force the checks to occur.

@@ -7,7 +7,7 @@ List of WordPress global tables
 ___
 
 ```php
-public array $wpdb,global_tables = ['users', 'usermeta',];
+public array $global_tables = ['users', 'usermeta',];
 ```
 
 ### See Also

@@ -7,5 +7,5 @@ Triggered when clicking the rating footer.
 ___
 
 ```php
-public WC_AJAX,rated (  )
+public rated (  )
 ```

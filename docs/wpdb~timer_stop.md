@@ -7,7 +7,7 @@ Stops the debugging timer.
 ___
 
 ```php
-public wpdb,timer_stop (  ) : float
+public timer_stop (  ) : float
 ```
 
 ### Returns

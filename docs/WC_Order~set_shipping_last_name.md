@@ -7,14 +7,12 @@ Set shipping last name.
 ___
 
 ```php
-public WC_Order,set_shipping_last_name ( $value, string $undefined )
+public set_shipping_last_name ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping last name.
 
 ### Throws

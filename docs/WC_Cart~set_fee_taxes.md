@@ -7,14 +7,12 @@ Set taxes.
 ___
 
 ```php
-public WC_Cart,set_fee_taxes ( $value, array $undefined )
+public set_fee_taxes ( array $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(array)* Tax values.
 
 ### Changelog

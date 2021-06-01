@@ -7,31 +7,21 @@ Add a product to the cart.
 ___
 
 ```php
-public WC_Cart,add_to_cart ( $product_id = 0, $quantity = 1, $variation_id = 0, $variation = [], $cart_item_data = [], int $undefined = NULL, int $undefined = NULL, int $undefined = NULL, array $undefined = NULL, array $undefined = NULL ) : string|bool
+public add_to_cart ( int $product_id = 0, int $quantity = 1, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string|bool
 ```
 
 ### Parameters
 ___
 #### product_id
-> **Optional.**   **Default: 0**
+> **Optional.** *(int)* contains the id of the product to add to the cart.  **Default: 0**
 #### quantity
-> **Optional.**   **Default: 1**
+> **Optional.** *(int)* contains the quantity of the item to add.  **Default: 1**
 #### variation_id
-> **Optional.**   **Default: 0**
+> **Optional.** *(int)* ID of the variation being added to the cart.  **Default: 0**
 #### variation
-> **Optional.**   **Default: []**
+> **Optional.** *(array)* attribute values.  **Default: []**
 #### cart_item_data
-> **Optional.**   **Default: []**
-#### undefined
-> **Required.** *(int)* contains the id of the product to add to the cart.
-#### undefined
-> **Required.** *(int)* contains the quantity of the item to add.
-#### undefined
-> **Required.** *(int)* ID of the variation being added to the cart.
-#### undefined
-> **Required.** *(array)* attribute values.
-#### undefined
-> **Required.** *(array)* extra cart item data we want to pass into the item.
+> **Optional.** *(array)* extra cart item data we want to pass into the item.  **Default: []**
 
 ### Returns
 ___

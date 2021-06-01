@@ -7,7 +7,7 @@ ___
 ___
 
 ```php
-public Cookie,randomElements ( array $array = ['a', 'b', 'c',], $count = 1, $allowDuplicates = FALSE ) : array
+public randomElements ( array $array = ['a', 'b', 'c',], $count = 1, $allowDuplicates = FALSE ) : array
 ```
 
 ### Parameters

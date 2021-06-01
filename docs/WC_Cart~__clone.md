@@ -7,7 +7,7 @@ When cloning, ensure object properties are handled.
 ___
 
 ```php
-public WC_Cart,__clone (  )
+public __clone (  )
 ```
 
 These properties store a reference to the cart, so we use new instead of clone.

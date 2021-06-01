@@ -7,7 +7,7 @@ Multisite Blog Versions table
 ___
 
 ```php
-public string $wpdb,blog_versions ;
+public string $blog_versions ;
 ```
 
 ### Changelog

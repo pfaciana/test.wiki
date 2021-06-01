@@ -7,7 +7,7 @@ Database table columns charset
 ___
 
 ```php
-public string $wpdb,charset ;
+public string $charset ;
 ```
 
 ### Changelog

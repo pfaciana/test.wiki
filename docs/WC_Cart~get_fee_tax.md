@@ -7,7 +7,7 @@ Get total fee tax amount.
 ___
 
 ```php
-public WC_Cart,get_fee_tax (  ) : float
+public get_fee_tax (  ) : float
 ```
 
 ### Returns

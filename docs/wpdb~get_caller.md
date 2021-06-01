@@ -7,7 +7,7 @@ Retrieve the name of the function that called wpdb.
 ___
 
 ```php
-public wpdb,get_caller (  ) : string
+public get_caller (  ) : string
 ```
 
 Searches up the list of functions until it reaches the one that would most logically had called this method.

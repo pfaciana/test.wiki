@@ -7,7 +7,7 @@ ___
 ___
 
 ```php
-public Cookie,dateTimeBetween ( $startDate = '-30 years', $endDate = 'now', $timezone = NULL ) : \DateTime
+public dateTimeBetween ( $startDate = '-30 years', $endDate = 'now', $timezone = NULL ) : \DateTime
 ```
 
 ### Parameters

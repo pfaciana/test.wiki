@@ -7,15 +7,13 @@ Set the payment method.
 ___
 
 ```php
-public WC_Order,set_payment_method ( $payment_method = '', string $undefined = NULL )
+public set_payment_method ( string $payment_method = '' )
 ```
 
 ### Parameters
 ___
 #### payment_method
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Supports WC_Payment_Gateway for bw compatibility with < 3.0.
+> **Optional.** *(string)* Supports WC_Payment_Gateway for bw compatibility with < 3.0.  **Default: ''**
 
 ### Throws
 ___

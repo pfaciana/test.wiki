@@ -7,7 +7,7 @@ Get all tax classes for shipping based on the items in the cart.
 ___
 
 ```php
-public WC_Cart,get_cart_item_tax_classes_for_shipping (  ) : array
+public get_cart_item_tax_classes_for_shipping (  ) : array
 ```
 
 ### Returns

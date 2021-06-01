@@ -7,7 +7,7 @@ Helper method to return the cancel endpoint.
 ___
 
 ```php
-public WC_Order,get_cancel_endpoint (  ) : string
+public get_cancel_endpoint (  ) : string
 ```
 
 ### Returns

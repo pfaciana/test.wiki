@@ -7,7 +7,7 @@ The last error during query.
 ___
 
 ```php
-public string $wpdb,last_error = '';
+public string $last_error = '';
 ```
 
 ### Changelog

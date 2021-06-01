@@ -7,5 +7,5 @@ Process ajax checkout form.
 ___
 
 ```php
-public WC_AJAX,checkout (  )
+public checkout (  )
 ```

@@ -7,14 +7,12 @@ Set total tax amount.
 ___
 
 ```php
-public WC_Cart,set_total_tax ( $value, string $undefined )
+public set_total_tax ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

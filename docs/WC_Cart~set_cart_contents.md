@@ -7,12 +7,10 @@ Sets the contents of the cart.
 ___
 
 ```php
-public WC_Cart,set_cart_contents ( $value, array $undefined )
+public set_cart_contents ( array $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(array)* Cart array.

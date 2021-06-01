@@ -7,5 +7,5 @@ Add order note via ajax.
 ___
 
 ```php
-public WC_AJAX,add_order_note (  )
+public add_order_note (  )
 ```

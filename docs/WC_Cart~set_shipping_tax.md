@@ -7,14 +7,12 @@ Set shipping_tax.
 ___
 
 ```php
-public WC_Cart,set_shipping_tax ( $value, string $undefined )
+public set_shipping_tax ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

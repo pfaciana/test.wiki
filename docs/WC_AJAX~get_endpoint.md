@@ -7,14 +7,12 @@ Get WC Ajax Endpoint.
 ___
 
 ```php
-public WC_AJAX,get_endpoint ( $request = '', string $undefined = NULL ) : string
+public get_endpoint ( string $request = '' ) : string
 ```
 
 ### Parameters
 ___
 #### request
-> **Optional.**   **Default: ''**
-#### undefined
 > **Optional.** *(string)*  **Default: ''**
 
 ### Returns

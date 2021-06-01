@@ -7,7 +7,7 @@ WordPress Term Relationships table
 ___
 
 ```php
-public string $wpdb,term_relationships ;
+public string $term_relationships ;
 ```
 
 ### Changelog

@@ -7,14 +7,12 @@ Set shipping postcode.
 ___
 
 ```php
-public WC_Order,set_shipping_postcode ( $value, string $undefined )
+public set_shipping_postcode ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping postcode.
 
 ### Throws

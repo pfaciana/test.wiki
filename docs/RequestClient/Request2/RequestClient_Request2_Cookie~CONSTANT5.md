@@ -7,7 +7,7 @@ summary
 ___
 
 ```php
-public array Cookie,CONSTANT5 = 'constant value 5';
+public array CONSTANT5 = 'constant value 5';
 ```
 
 description

@@ -7,7 +7,7 @@ Looks at the totals to see if payment is actually required.
 ___
 
 ```php
-public WC_Cart,needs_payment (  ) : bool
+public needs_payment (  ) : bool
 ```
 
 ### Returns

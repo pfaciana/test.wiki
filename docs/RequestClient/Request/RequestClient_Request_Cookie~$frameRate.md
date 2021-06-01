@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public float $Cookie,frameRate ;
+public float $frameRate ;
 ```

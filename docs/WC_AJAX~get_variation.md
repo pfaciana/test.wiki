@@ -7,5 +7,5 @@ Get a matching variation based on posted attributes.
 ___
 
 ```php
-public WC_AJAX,get_variation (  )
+public get_variation (  )
 ```

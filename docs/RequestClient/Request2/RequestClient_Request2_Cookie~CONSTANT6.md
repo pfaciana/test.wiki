@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public Cookie,CONSTANT6 = 'constant value 6';
+public CONSTANT6 = 'constant value 6';
 ```

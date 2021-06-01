@@ -7,14 +7,12 @@ Adds a placeholder escape string, to escape anything that resembles a printf() p
 ___
 
 ```php
-public wpdb,add_placeholder_escape ( $query, string $undefined ) : string
+public add_placeholder_escape ( string $query ) : string
 ```
 
 ### Parameters
 ___
 #### query
-> **Required.**
-#### undefined
 > **Required.** *(string)* The query to escape.
 
 ### Returns

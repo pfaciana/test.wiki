@@ -7,7 +7,7 @@ Replace a row into a table.
 ___
 
 ```php
-public wpdb,replace ( $table, $data, $format = NULL, string $undefined = NULL, array $undefined = NULL, array|string $undefined = NULL ) : int|false
+public replace ( string $table, array $data, array|string $format = NULL ) : int|false
 ```
 
 wpdb::replace( 'table', array( 'column' => 'foo', 'field' => 'bar' ) ) wpdb::replace( 'table', array( 'column' => 'foo', 'field' => 1337 ), array( '%s', '%d' ) )
@@ -15,17 +15,11 @@ wpdb::replace( 'table', array( 'column' => 'foo', 'field' => 'bar' ) ) wpdb::rep
 ### Parameters
 ___
 #### table
-> **Required.**
-#### data
-> **Required.**
-#### format
-> **Required.**
-#### undefined
 > **Required.** *(string)* Table name
-#### undefined
+#### data
 > **Required.** *(array)* Data to insert (in column => value pairs). Both $data columns and $data values should be "raw" (neither should be SQL escaped). Sending a null value will cause the column to be set to NULL - the corresponding format is ignored in this case.
-#### undefined
-> **Optional.** *(array|string)* An array of formats to be mapped to each of the value in $data. If string, that format will be used for all of the values in $data. A format is one of '%d', '%f', '%s' (integer, float, string). If omitted, all values in $data will be treated as strings unless otherwise specified in wpdb::$field_types.  **Default: []**
+#### format
+> **Optional.** *(array|string)* An array of formats to be mapped to each of the value in $data. If string, that format will be used for all of the values in $data. A format is one of '%d', '%f', '%s' (integer, float, string). If omitted, all values in $data will be treated as strings unless otherwise specified in wpdb::$field_types.  **Default: NULL**
 
 ### Returns
 ___

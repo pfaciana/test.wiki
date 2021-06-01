@@ -7,7 +7,7 @@ Gets the order number for display (by default, order ID).
 ___
 
 ```php
-public WC_Order,get_order_number (  ) : string
+public get_order_number (  ) : string
 ```
 
 ### Returns

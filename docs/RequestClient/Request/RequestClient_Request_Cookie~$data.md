@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public object $Cookie,data ;
+public object $data ;
 ```

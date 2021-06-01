@@ -7,14 +7,12 @@ Set billing city.
 ___
 
 ```php
-public WC_Order,set_billing_city ( $value, string $undefined )
+public set_billing_city ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing city.
 
 ### Throws

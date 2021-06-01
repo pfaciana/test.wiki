@@ -7,7 +7,7 @@ Multisite Blogs table
 ___
 
 ```php
-public string $wpdb,blogs ;
+public string $blogs ;
 ```
 
 ### Changelog

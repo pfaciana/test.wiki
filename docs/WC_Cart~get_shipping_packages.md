@@ -7,7 +7,7 @@ Get packages to calculate shipping for.
 ___
 
 ```php
-public WC_Cart,get_shipping_packages (  ) : array
+public get_shipping_packages (  ) : array
 ```
 
 This lets us calculate costs for carts that are shipped to multiple locations.

@@ -7,7 +7,7 @@ Gets the cart contents total (after calculation).
 ___
 
 ```php
-public WC_Cart,get_cart_total (  ) : string
+public get_cart_total (  ) : string
 ```
 
 ### Returns

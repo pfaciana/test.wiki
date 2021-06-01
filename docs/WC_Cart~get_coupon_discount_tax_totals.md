@@ -7,7 +7,7 @@ Return all calculated coupon tax totals.
 ___
 
 ```php
-public WC_Cart,get_coupon_discount_tax_totals (  ) : array
+public get_coupon_discount_tax_totals (  ) : array
 ```
 
 ### Returns

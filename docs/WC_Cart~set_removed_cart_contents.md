@@ -7,15 +7,13 @@ Set items removed from the cart.
 ___
 
 ```php
-public WC_Cart,set_removed_cart_contents ( $value = [], array $undefined = NULL )
+public set_removed_cart_contents ( array $value = [] )
 ```
 
 ### Parameters
 ___
 #### value
-> **Optional.**   **Default: []**
-#### undefined
-> **Required.** *(array)* Item array.
+> **Optional.** *(array)* Item array.  **Default: []**
 
 ### Changelog
 ___

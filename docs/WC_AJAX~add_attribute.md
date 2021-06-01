@@ -7,5 +7,5 @@ Add an attribute row.
 ___
 
 ```php
-public WC_AJAX,add_attribute (  )
+public add_attribute (  )
 ```

@@ -7,7 +7,7 @@ WordPress Comment Metadata table
 ___
 
 ```php
-public string $wpdb,commentmeta ;
+public string $commentmeta ;
 ```
 
 ### Changelog

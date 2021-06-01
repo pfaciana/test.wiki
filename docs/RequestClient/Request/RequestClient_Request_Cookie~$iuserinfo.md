@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public string $Cookie,iuserinfo ;
+public string $iuserinfo ;
 ```

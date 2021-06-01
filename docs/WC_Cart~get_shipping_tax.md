@@ -7,7 +7,7 @@ Get shipping_tax.
 ___
 
 ```php
-public WC_Cart,get_shipping_tax (  ) : float
+public get_shipping_tax (  ) : float
 ```
 
 ### Returns

@@ -7,7 +7,7 @@ Adds a warning level message.
 ___
 
 ```php
-public WC_Logger_Interface,warning ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public warning ( string $message, array $context = [] )
 ```
 
 Exceptional occurrences that are not errors.
@@ -17,10 +17,6 @@ Example: Use of deprecated APIs, poor use of an API, undesirable things that are
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

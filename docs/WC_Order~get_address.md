@@ -7,15 +7,13 @@ Returns the requested address in raw, non-formatted way. Note: Merges raw data w
 ___
 
 ```php
-public WC_Order,get_address ( $type = 'billing', string $undefined = NULL ) : array
+public get_address ( string $type = 'billing' ) : array
 ```
 
 ### Parameters
 ___
 #### type
-> **Optional.**   **Default: 'billing'**
-#### undefined
-> **Required.** *(string)* Billing or shipping. Anything else besides 'billing' will return shipping address.
+> **Optional.** *(string)* Billing or shipping. Anything else besides 'billing' will return shipping address.  **Default: 'billing'**
 
 ### Returns
 ___

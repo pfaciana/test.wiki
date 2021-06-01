@@ -7,12 +7,10 @@ Sets the array of applied coupon codes.
 ___
 
 ```php
-public WC_Cart,set_applied_coupons ( $value = [], array $undefined = NULL )
+public set_applied_coupons ( array $value = [] )
 ```
 
 ### Parameters
 ___
 #### value
-> **Optional.**   **Default: []**
-#### undefined
-> **Required.** *(array)* List of applied coupon codes.
+> **Optional.** *(array)* List of applied coupon codes.  **Default: []**

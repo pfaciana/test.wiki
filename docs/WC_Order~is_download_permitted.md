@@ -7,7 +7,7 @@ Checks if product download is permitted.
 ___
 
 ```php
-public WC_Order,is_download_permitted (  ) : bool
+public is_download_permitted (  ) : bool
 ```
 
 ### Returns

@@ -7,7 +7,7 @@ Get shipping_total.
 ___
 
 ```php
-public WC_Cart,get_shipping_total (  ) : float
+public get_shipping_total (  ) : float
 ```
 
 ### Returns

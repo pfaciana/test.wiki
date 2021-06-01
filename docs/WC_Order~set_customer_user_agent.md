@@ -7,14 +7,12 @@ Set customer user agent.
 ___
 
 ```php
-public WC_Order,set_customer_user_agent ( $value, string $undefined )
+public set_customer_user_agent ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Customer user agent.
 
 ### Throws

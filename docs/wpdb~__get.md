@@ -7,14 +7,12 @@ Makes private properties readable for backward compatibility.
 ___
 
 ```php
-public wpdb,__get ( $name, string $undefined ) : mixed
+public __get ( string $name ) : mixed
 ```
 
 ### Parameters
 ___
 #### name
-> **Required.**
-#### undefined
 > **Required.** *(string)* The private member to get, and optionally process
 
 ### Returns

@@ -7,7 +7,7 @@ Toggle payment gateway on or off via AJAX.
 ___
 
 ```php
-public WC_AJAX,toggle_gateway_enabled (  )
+public toggle_gateway_enabled (  )
 ```
 
 ### Changelog

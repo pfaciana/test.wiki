@@ -7,7 +7,7 @@ Get the total shipping refunded.
 ___
 
 ```php
-public WC_Order,get_total_shipping_refunded (  ) : float
+public get_total_shipping_refunded (  ) : float
 ```
 
 ### Returns

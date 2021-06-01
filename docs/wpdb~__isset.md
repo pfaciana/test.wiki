@@ -7,14 +7,12 @@ Makes private properties check-able for backward compatibility.
 ___
 
 ```php
-public wpdb,__isset ( $name, string $undefined ) : bool
+public __isset ( string $name ) : bool
 ```
 
 ### Parameters
 ___
 #### name
-> **Required.**
-#### undefined
 > **Required.** *(string)* The private member to check
 
 ### Returns

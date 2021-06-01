@@ -7,7 +7,7 @@ Should the shipping address form be shown.
 ___
 
 ```php
-public WC_Cart,needs_shipping_address (  ) : bool
+public needs_shipping_address (  ) : bool
 ```
 
 ### Returns

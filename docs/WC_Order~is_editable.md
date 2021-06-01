@@ -7,7 +7,7 @@ Checks if an order can be edited, specifically for use on the Edit Order screen.
 ___
 
 ```php
-public WC_Order,is_editable (  ) : bool
+public is_editable (  ) : bool
 ```
 
 ### Returns

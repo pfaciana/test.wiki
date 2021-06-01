@@ -7,7 +7,7 @@ Closes the current database connection.
 ___
 
 ```php
-public wpdb,close (  ) : bool
+public close (  ) : bool
 ```
 
 ### Returns

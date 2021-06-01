@@ -7,23 +7,17 @@ Set the quantity for an item in the cart.
 ___
 
 ```php
-public WC_Cart,set_quantity ( $cart_item_key, $quantity = 1, $refresh_totals = TRUE, string $undefined = NULL, int $undefined = NULL, bool $undefined = NULL ) : bool
+public set_quantity ( string $cart_item_key, int $quantity = 1, bool $refresh_totals = TRUE ) : bool
 ```
 
 ### Parameters
 ___
 #### cart_item_key
-> **Required.**
-#### quantity
-> **Optional.**   **Default: 1**
-#### refresh_totals
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Required.** *(string)* contains the id of the cart item.
-#### undefined
-> **Required.** *(int)* contains the quantity of the item.
-#### undefined
-> **Required.** *(bool)* whether or not to calculate totals after setting the new qty.
+#### quantity
+> **Optional.** *(int)* contains the quantity of the item.  **Default: 1**
+#### refresh_totals
+> **Optional.** *(bool)* whether or not to calculate totals after setting the new qty.  **Default: TRUE**
 
 ### Returns
 ___

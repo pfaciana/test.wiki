@@ -7,5 +7,5 @@ Add order discount via ajax.
 ___
 
 ```php
-public WC_AJAX,add_coupon_discount (  )
+public add_coupon_discount (  )
 ```

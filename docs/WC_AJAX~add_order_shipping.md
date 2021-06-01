@@ -7,5 +7,5 @@ Add order shipping cost via ajax.
 ___
 
 ```php
-public WC_AJAX,add_order_shipping (  )
+public add_order_shipping (  )
 ```

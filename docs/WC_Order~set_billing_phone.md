@@ -7,14 +7,12 @@ Set billing phone.
 ___
 
 ```php
-public WC_Order,set_billing_phone ( $value, string $undefined )
+public set_billing_phone ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing phone.
 
 ### Throws

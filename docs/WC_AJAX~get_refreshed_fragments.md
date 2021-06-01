@@ -7,5 +7,5 @@ Get a refreshed cart fragment, including the mini cart HTML.
 ___
 
 ```php
-public WC_AJAX,get_refreshed_fragments (  )
+public get_refreshed_fragments (  )
 ```

@@ -7,7 +7,7 @@ Gets the total excluding taxes.
 ___
 
 ```php
-public WC_Cart,get_total_ex_tax (  ) : string
+public get_total_ex_tax (  ) : string
 ```
 
 ### Returns

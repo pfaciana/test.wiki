@@ -7,14 +7,12 @@ Set discount_tax.
 ___
 
 ```php
-public WC_Cart,set_discount_tax ( $value, string $undefined )
+public set_discount_tax ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

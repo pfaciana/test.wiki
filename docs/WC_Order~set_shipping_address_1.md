@@ -7,14 +7,12 @@ Set shipping address line 1.
 ___
 
 ```php
-public WC_Order,set_shipping_address_1 ( $value, string $undefined )
+public set_shipping_address_1 ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping address line 1.
 
 ### Throws

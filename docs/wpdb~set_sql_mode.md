@@ -7,7 +7,7 @@ Change the current SQL mode, and ensure its WordPress compatibility.
 ___
 
 ```php
-public wpdb,set_sql_mode ( $modes = [], array $undefined = NULL )
+public set_sql_mode ( array $modes = [] )
 ```
 
 If no modes are passed, it will ensure the current MySQL server modes are compatible.
@@ -15,8 +15,6 @@ If no modes are passed, it will ensure the current MySQL server modes are compat
 ### Parameters
 ___
 #### modes
-> **Optional.**   **Default: []**
-#### undefined
 > **Optional.** *(array)* A list of SQL modes to set.  **Default: []**
 
 ### Changelog

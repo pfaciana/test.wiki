@@ -7,5 +7,5 @@ Handle submissions from assets/js/settings-views-html-settings-tax.js Backbone m
 ___
 
 ```php
-public WC_AJAX,tax_rates_save_changes (  )
+public tax_rates_save_changes (  )
 ```

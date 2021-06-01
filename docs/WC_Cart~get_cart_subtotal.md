@@ -7,15 +7,13 @@ Gets the sub total (after calculation).
 ___
 
 ```php
-public WC_Cart,get_cart_subtotal ( $compound = FALSE, bool $undefined = NULL ) : string
+public get_cart_subtotal ( bool $compound = FALSE ) : string
 ```
 
 ### Parameters
 ___
 #### compound
-> **Optional.**   **Default: FALSE**
-#### undefined
-> **Required.** *(bool)* whether to include compound taxes.
+> **Optional.** *(bool)* whether to include compound taxes.  **Default: FALSE**
 
 ### Returns
 ___

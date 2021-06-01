@@ -7,5 +7,5 @@ Delete order note via ajax.
 ___
 
 ```php
-public WC_AJAX,delete_order_note (  )
+public delete_order_note (  )
 ```

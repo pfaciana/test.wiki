@@ -7,7 +7,7 @@ Maybe set date paid.
 ___
 
 ```php
-public WC_Order,maybe_set_date_paid (  )
+public maybe_set_date_paid (  )
 ```
 
 Sets the date paid variable when transitioning to the payment complete order status. This is either processing or completed. This is not filtered to avoid infinite loops e.g. if loading an order via the filter.

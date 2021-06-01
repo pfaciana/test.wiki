@@ -7,14 +7,12 @@ Determine if a database supports a particular feature.
 ___
 
 ```php
-public wpdb,has_cap ( $db_cap, string $undefined ) : int|false
+public has_cap ( string $db_cap ) : int|false
 ```
 
 ### Parameters
 ___
 #### db_cap
-> **Required.**
-#### undefined
 > **Required.** *(string)* The feature to check for. Accepts 'collation', 'group_concat', 'subqueries', 'set_charset', 'utf8mb4', or 'utf8mb4_520'.
 
 ### Returns

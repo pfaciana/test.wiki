@@ -7,18 +7,14 @@ Retrieves the character set for the given column.
 ___
 
 ```php
-public wpdb,get_col_charset ( $table, $column, string $undefined, string $undefined ) : string|false|WP_Error
+public get_col_charset ( string $table, string $column ) : string|false|WP_Error
 ```
 
 ### Parameters
 ___
 #### table
-> **Required.**
-#### column
-> **Required.**
-#### undefined
 > **Required.** *(string)* Table name.
-#### undefined
+#### column
 > **Required.** *(string)* Column name.
 
 ### Returns

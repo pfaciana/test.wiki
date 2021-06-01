@@ -7,5 +7,5 @@ Handle submissions from assets/js/wc-shipping-zone-methods.js Backbone model.
 ___
 
 ```php
-public WC_AJAX,shipping_zone_methods_save_changes (  )
+public shipping_zone_methods_save_changes (  )
 ```

@@ -7,7 +7,7 @@ Search for product variations and return json.
 ___
 
 ```php
-public WC_AJAX,json_search_products_and_variations (  )
+public json_search_products_and_variations (  )
 ```
 
 ### See Also

@@ -7,5 +7,5 @@ Contains an array of cart items.
 ___
 
 ```php
-public array $WC_Cart,cart_contents = [];
+public array $cart_contents = [];
 ```

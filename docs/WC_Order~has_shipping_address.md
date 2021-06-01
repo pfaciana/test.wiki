@@ -7,7 +7,7 @@ Returns true if the order has a shipping address.
 ___
 
 ```php
-public WC_Order,has_shipping_address (  ) : boolean
+public has_shipping_address (  ) : boolean
 ```
 
 ### Returns

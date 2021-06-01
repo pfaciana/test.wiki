@@ -7,7 +7,7 @@ Do not use, deprecated.
 ___
 
 ```php
-public wpdb,_weak_escape ( $string, string $undefined ) : string
+public _weak_escape ( string $string ) : string
 ```
 
 Use esc_sql() or wpdb::prepare() instead.
@@ -15,8 +15,6 @@ Use esc_sql() or wpdb::prepare() instead.
 ### Parameters
 ___
 #### string
-> **Required.**
-#### undefined
 > **Required.** *(string)*
 
 ### Returns

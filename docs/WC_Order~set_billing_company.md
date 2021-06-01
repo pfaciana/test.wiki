@@ -7,14 +7,12 @@ Set billing company.
 ___
 
 ```php
-public WC_Order,set_billing_company ( $value, string $undefined )
+public set_billing_company ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing company.
 
 ### Throws

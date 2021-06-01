@@ -7,7 +7,7 @@ Get number of items in the cart.
 ___
 
 ```php
-public WC_Cart,get_cart_contents_count (  ) : int
+public get_cart_contents_count (  ) : int
 ```
 
 ### Returns

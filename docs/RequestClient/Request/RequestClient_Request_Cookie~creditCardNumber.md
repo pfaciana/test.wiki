@@ -7,7 +7,7 @@ ___
 ___
 
 ```php
-public Cookie,creditCardNumber ( $type = NULL, $formatted = FALSE, $separator = '-' ) : string
+public creditCardNumber ( $type = NULL, $formatted = FALSE, $separator = '-' ) : string
 ```
 
 ### Parameters

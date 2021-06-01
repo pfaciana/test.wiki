@@ -7,19 +7,15 @@ Manually define a key
 ___
 
 ```php
-public Cookie,setParam ( $key, $value = TRUE, string $undefined = NULL, mixed $undefined = NULL ) : mixed
+public setParam ( string $key, mixed $value = TRUE ) : mixed
 ```
 
 ### Parameters
 ___
 #### key
-> **Required.**
-#### value
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Required.** *(string)* The key to set
-#### undefined
-> **Required.** *(mixed)* The value of the key
+#### value
+> **Optional.** *(mixed)* The value of the key  **Default: TRUE**
 
 ### Returns
 ___

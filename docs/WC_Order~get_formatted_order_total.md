@@ -7,19 +7,15 @@ Gets order total - formatted for display.
 ___
 
 ```php
-public WC_Order,get_formatted_order_total ( $tax_display = '', $display_refunded = TRUE, string $undefined = NULL, bool $undefined = NULL ) : string
+public get_formatted_order_total ( string $tax_display = '', bool $display_refunded = TRUE ) : string
 ```
 
 ### Parameters
 ___
 #### tax_display
-> **Optional.**   **Default: ''**
+> **Optional.** *(string)* Type of tax display.  **Default: ''**
 #### display_refunded
-> **Optional.**   **Default: TRUE**
-#### undefined
-> **Required.** *(string)* Type of tax display.
-#### undefined
-> **Required.** *(bool)* If should include refunded value.
+> **Optional.** *(bool)* If should include refunded value.  **Default: TRUE**
 
 ### Returns
 ___

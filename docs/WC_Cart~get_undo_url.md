@@ -7,14 +7,12 @@ Gets the url to re-add an item into the cart.
 ___
 
 ```php
-public WC_Cart,get_undo_url ( $cart_item_key, string $undefined ) : string
+public get_undo_url ( string $cart_item_key ) : string
 ```
 
 ### Parameters
 ___
 #### cart_item_key
-> **Required.**
-#### undefined
 > **Required.** *(string)* Cart item key to undo.
 
 ### Returns

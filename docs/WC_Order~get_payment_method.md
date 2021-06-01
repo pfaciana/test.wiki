@@ -7,15 +7,13 @@ Get the payment method.
 ___
 
 ```php
-public WC_Order,get_payment_method ( $context = 'view', string $undefined = NULL ) : string
+public get_payment_method ( string $context = 'view' ) : string
 ```
 
 ### Parameters
 ___
 #### context
-> **Optional.**   **Default: 'view'**
-#### undefined
-> **Required.** *(string)* What the value is for. Valid values are view and edit.
+> **Optional.** *(string)* What the value is for. Valid values are view and edit.  **Default: 'view'**
 
 ### Returns
 ___

@@ -7,7 +7,7 @@ WordPress Users table
 ___
 
 ```php
-public string $wpdb,users ;
+public string $users ;
 ```
 
 ### Changelog

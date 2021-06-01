@@ -7,14 +7,12 @@ Get the product row price per item.
 ___
 
 ```php
-public WC_Cart,get_product_price ( $product, WC_Product $undefined ) : string
+public get_product_price ( WC_Product $product ) : string
 ```
 
 ### Parameters
 ___
 #### product
-> **Required.**
-#### undefined
 > **Required.** *(WC_Product)* Product object.
 
 ### Returns

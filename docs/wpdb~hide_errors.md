@@ -7,7 +7,7 @@ Disables showing of database errors.
 ___
 
 ```php
-public wpdb,hide_errors (  ) : bool
+public hide_errors (  ) : bool
 ```
 
 By default database errors are not shown.

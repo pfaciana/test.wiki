@@ -7,7 +7,7 @@ Get total tax amount.
 ___
 
 ```php
-public WC_Cart,get_total_tax (  ) : float
+public get_total_tax (  ) : float
 ```
 
 ### Returns

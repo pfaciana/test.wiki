@@ -7,14 +7,12 @@ Set customer ip address.
 ___
 
 ```php
-public WC_Order,set_customer_ip_address ( $value, string $undefined )
+public set_customer_ip_address ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Customer ip address.
 
 ### Throws

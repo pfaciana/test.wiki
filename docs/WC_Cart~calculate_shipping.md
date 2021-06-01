@@ -7,5 +7,5 @@ Uses the shipping class to calculate shipping then gets the totals when its fini
 ___
 
 ```php
-public WC_Cart,calculate_shipping (  )
+public calculate_shipping (  )
 ```

@@ -7,7 +7,7 @@ Adds a critical level message.
 ___
 
 ```php
-public WC_Logger_Interface,critical ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public critical ( string $message, array $context = [] )
 ```
 
 Critical conditions. Example: Application component unavailable, unexpected exception.
@@ -15,10 +15,6 @@ Critical conditions. Example: Application component unavailable, unexpected exce
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

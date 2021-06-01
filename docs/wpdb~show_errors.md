@@ -7,7 +7,7 @@ Enables showing of database errors.
 ___
 
 ```php
-public wpdb,show_errors ( $show = TRUE, bool $undefined = NULL ) : bool
+public show_errors ( bool $show = TRUE ) : bool
 ```
 
 This function should be used only to enable showing of errors. wpdb::hide_errors() should be used instead for hiding of errors. However, this function can be used to enable and disable showing of database errors.
@@ -15,9 +15,7 @@ This function should be used only to enable showing of errors. wpdb::hide_errors
 ### Parameters
 ___
 #### show
-> **Optional.**   **Default: TRUE**
-#### undefined
-> **Required.** *(bool)* Whether to show or hide errors
+> **Optional.** *(bool)* Whether to show or hide errors  **Default: TRUE**
 
 ### Returns
 ___

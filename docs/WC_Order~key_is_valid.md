@@ -7,14 +7,12 @@ Check if an order key is valid.
 ___
 
 ```php
-public WC_Order,key_is_valid ( $key, string $undefined ) : bool
+public key_is_valid ( string $key ) : bool
 ```
 
 ### Parameters
 ___
 #### key
-> **Required.**
-#### undefined
 > **Required.** *(string)* Order key.
 
 ### Returns

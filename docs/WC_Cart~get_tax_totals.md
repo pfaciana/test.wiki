@@ -7,7 +7,7 @@ Get taxes, merged by code, formatted ready for output.
 ___
 
 ```php
-public WC_Cart,get_tax_totals (  ) : array
+public get_tax_totals (  ) : array
 ```
 
 ### Returns

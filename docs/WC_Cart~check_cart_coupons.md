@@ -7,5 +7,5 @@ Check cart coupons for errors.
 ___
 
 ```php
-public WC_Cart,check_cart_coupons (  )
+public check_cart_coupons (  )
 ```

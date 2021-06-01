@@ -7,7 +7,7 @@ Generates and returns a placeholder escape string for use in queries returned by
 ___
 
 ```php
-public wpdb,placeholder_escape (  ) : string
+public placeholder_escape (  ) : string
 ```
 
 ### Returns

@@ -7,7 +7,7 @@ WordPress base table prefix.
 ___
 
 ```php
-public string $wpdb,base_prefix ;
+public string $base_prefix ;
 ```
 
 ### Changelog

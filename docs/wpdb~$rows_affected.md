@@ -7,7 +7,7 @@ Count of affected rows by previous query
 ___
 
 ```php
-public int $wpdb,rows_affected = 0;
+public int $rows_affected = 0;
 ```
 
 ### Changelog

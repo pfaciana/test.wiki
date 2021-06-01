@@ -7,7 +7,7 @@ Kill cached query results.
 ___
 
 ```php
-public wpdb,flush (  )
+public flush (  )
 ```
 
 ### Changelog

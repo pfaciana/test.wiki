@@ -7,7 +7,7 @@ Returns the contents of the cart in an array.
 ___
 
 ```php
-public WC_Cart,get_cart (  ) : array
+public get_cart (  ) : array
 ```
 
 ### Returns

@@ -7,14 +7,12 @@ Makes private properties un-settable for backward compatibility.
 ___
 
 ```php
-public wpdb,__unset ( $name, string $undefined )
+public __unset ( string $name )
 ```
 
 ### Parameters
 ___
 #### name
-> **Required.**
-#### undefined
 > **Required.** *(string)* The private member to unset
 
 ### Changelog

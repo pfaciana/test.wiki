@@ -7,19 +7,15 @@ Gets and formats a list of cart item data + variations for display on the fronte
 ___
 
 ```php
-public WC_Cart,get_item_data ( $cart_item, $flat = FALSE, array $undefined = NULL, bool $undefined = NULL ) : string
+public get_item_data ( array $cart_item, bool $flat = FALSE ) : string
 ```
 
 ### Parameters
 ___
 #### cart_item
-> **Required.**
-#### flat
-> **Optional.**   **Default: FALSE**
-#### undefined
 > **Required.** *(array)* Cart item object.
-#### undefined
-> **Required.** *(bool)* Should the data be returned flat or in a list.
+#### flat
+> **Optional.** *(bool)* Should the data be returned flat or in a list.  **Default: FALSE**
 
 ### Returns
 ___

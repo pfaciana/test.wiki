@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public DateTimeZone[] $Cookie,timezones ;
+public DateTimeZone[] $timezones ;
 ```

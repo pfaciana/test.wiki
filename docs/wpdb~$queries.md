@@ -7,7 +7,7 @@ Log of queries that were executed, for debugging purposes.
 ___
 
 ```php
-public array[] $wpdb,queries ;
+public array[] $queries ;
 ```
 
 ### Changelog

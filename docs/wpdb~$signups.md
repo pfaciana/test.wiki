@@ -7,7 +7,7 @@ Multisite Signups table
 ___
 
 ```php
-public string $wpdb,signups ;
+public string $signups ;
 ```
 
 ### Changelog

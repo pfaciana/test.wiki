@@ -7,5 +7,5 @@ Get customer details via ajax.
 ___
 
 ```php
-public WC_AJAX,get_customer_details (  )
+public get_customer_details (  )
 ```

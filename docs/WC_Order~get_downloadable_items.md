@@ -7,7 +7,7 @@ Get downloads from all line items for this order.
 ___
 
 ```php
-public WC_Order,get_downloadable_items (  ) : array
+public get_downloadable_items (  ) : array
 ```
 
 ### Returns

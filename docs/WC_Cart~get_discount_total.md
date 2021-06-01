@@ -7,7 +7,7 @@ Get discount_total.
 ___
 
 ```php
-public WC_Cart,get_discount_total (  ) : float
+public get_discount_total (  ) : float
 ```
 
 ### Returns

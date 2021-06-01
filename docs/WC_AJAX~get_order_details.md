@@ -7,5 +7,5 @@ Get order details.
 ___
 
 ```php
-public WC_AJAX,get_order_details (  )
+public get_order_details (  )
 ```

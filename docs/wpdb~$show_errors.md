@@ -7,7 +7,7 @@ Whether to show SQL/DB errors.
 ___
 
 ```php
-public bool $wpdb,show_errors = FALSE;
+public bool $show_errors = FALSE;
 ```
 
 is to show errors if both WP_DEBUG and WP_DEBUG_DISPLAY evaluated to true.

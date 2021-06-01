@@ -7,14 +7,12 @@ Set cart tax amount.
 ___
 
 ```php
-public WC_Cart,set_cart_contents_tax ( $value, string $undefined )
+public set_cart_contents_tax ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

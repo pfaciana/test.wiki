@@ -7,19 +7,15 @@ Get the full cookie with all it's parameters
 ___
 
 ```php
-public Cookie,getFullCookie ( $join = '; ', $keys = ['a', 1, TRUE, NULL,], string $undefined = NULL, array $undefined = NULL ) : string
+public getFullCookie ( string $join = '; ', array $keys = ['a', 1, TRUE, NULL,] ) : string
 ```
 
 ### Parameters
 ___
 #### join
-> **Optional.**   **Default: ';'**
+> **Optional.** *(string)* The delimiter to join the params  **Default: ';'**
 #### keys
-> **Optional.**   **Default: ['a', 1, TRUE, NULL,]**
-#### undefined
-> **Required.** *(string)* The delimiter to join the params
-#### undefined
-> **Required.** *(array)* Keys to filter in the response
+> **Optional.** *(array)* Keys to filter in the response  **Default: ['a', 1, TRUE, NULL,]**
 
 ### Returns
 ___

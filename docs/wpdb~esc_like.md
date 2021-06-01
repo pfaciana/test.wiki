@@ -7,7 +7,7 @@ First half of escaping for LIKE special characters % and _ before preparing for 
 ___
 
 ```php
-public wpdb,esc_like ( $text, string $undefined ) : string
+public esc_like ( string $text ) : string
 ```
 
 Use this only before wpdb::prepare() or esc_sql().  Reversing the order is very bad for security.
@@ -23,8 +23,6 @@ $sql  = esc_sql( $wpdb->esc_like( $input ) );
 ### Parameters
 ___
 #### text
-> **Required.**
-#### undefined
 > **Required.** *(string)* The raw text to be escaped. The input typed by the user should have no extra or deleted slashes.
 
 ### Returns

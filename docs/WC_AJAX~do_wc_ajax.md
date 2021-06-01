@@ -7,5 +7,5 @@ Check for WC Ajax request and fire action.
 ___
 
 ```php
-public WC_AJAX,do_wc_ajax (  )
+public do_wc_ajax (  )
 ```

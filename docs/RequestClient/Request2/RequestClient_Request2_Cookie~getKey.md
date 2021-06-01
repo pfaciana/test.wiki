@@ -7,7 +7,7 @@ Get the key for the cookie
 ___
 
 ```php
-public Cookie,getKey (  ) : mixed
+public getKey (  ) : mixed
 ```
 
 ### Returns

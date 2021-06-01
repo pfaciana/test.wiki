@@ -7,14 +7,12 @@ Set customer id.
 ___
 
 ```php
-public WC_Order,set_customer_id ( $value, int $undefined )
+public set_customer_id ( int $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(int)* Customer ID.
 
 ### Throws

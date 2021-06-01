@@ -7,5 +7,5 @@ Save attributes via ajax.
 ___
 
 ```php
-public WC_AJAX,save_attributes (  )
+public save_attributes (  )
 ```

@@ -7,7 +7,7 @@ Create a random key.
 ___
 
 ```php
-public Cookie,randomKey ( array $array = [] ) : int|string|null
+public randomKey ( array $array = [] ) : int|string|null
 ```
 
 ### Parameters

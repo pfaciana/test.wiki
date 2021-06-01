@@ -7,7 +7,7 @@ Gets the shipping total (after calculation).
 ___
 
 ```php
-public WC_Cart,get_cart_shipping_total (  ) : string
+public get_cart_shipping_total (  ) : string
 ```
 
 ### Returns

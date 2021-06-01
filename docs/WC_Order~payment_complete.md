@@ -7,7 +7,7 @@ When a payment is complete this function is called.
 ___
 
 ```php
-public WC_Order,payment_complete ( $transaction_id = '', string $undefined = NULL ) : bool
+public payment_complete ( string $transaction_id = '' ) : bool
 ```
 
 Most of the time this should mark an order as 'processing' so that admin can process/post the items. If the cart contains only downloadable items then the order is 'completed' since the admin needs to take no action. Stock levels are reduced at this point. Sales are also recorded for products. Finally, record the date of payment.
@@ -15,9 +15,7 @@ Most of the time this should mark an order as 'processing' so that admin can pro
 ### Parameters
 ___
 #### transaction_id
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Optional transaction id to store in post meta.
+> **Optional.** *(string)* Optional transaction id to store in post meta.  **Default: ''**
 
 ### Returns
 ___

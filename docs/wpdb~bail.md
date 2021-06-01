@@ -7,7 +7,7 @@ Wraps errors in a nice header and footer and dies.
 ___
 
 ```php
-public wpdb,bail ( $message, $error_code = '500', string $undefined = NULL, string $undefined = NULL ) : false|void
+public bail ( string $message, string $error_code = '500' ) : false|void
 ```
 
 Will not die if wpdb::$show_errors is false.
@@ -15,13 +15,9 @@ Will not die if wpdb::$show_errors is false.
 ### Parameters
 ___
 #### message
-> **Required.**
-#### error_code
-> **Optional.**   **Default: '500'**
-#### undefined
 > **Required.** *(string)* The Error message
-#### undefined
-> **Optional.** *(string)* A Computer readable string to identify the error.  **Default: ''**
+#### error_code
+> **Optional.** *(string)* A Computer readable string to identify the error.  **Default: '500'**
 
 ### Returns
 ___

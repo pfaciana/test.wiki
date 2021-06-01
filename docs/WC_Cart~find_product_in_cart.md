@@ -7,7 +7,7 @@ Check if product is in the cart and return cart item key.
 ___
 
 ```php
-public WC_Cart,find_product_in_cart ( $cart_id = FALSE, mixed $undefined = NULL ) : string
+public find_product_in_cart ( mixed $cart_id = FALSE ) : string
 ```
 
 Cart item key will be unique based on the item and its properties, such as variations.
@@ -15,9 +15,7 @@ Cart item key will be unique based on the item and its properties, such as varia
 ### Parameters
 ___
 #### cart_id
-> **Optional.**   **Default: FALSE**
-#### undefined
-> **Required.** *(mixed)* id of product to find in the cart.
+> **Optional.** *(mixed)* id of product to find in the cart.  **Default: FALSE**
 
 ### Returns
 ___

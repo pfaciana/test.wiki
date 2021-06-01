@@ -7,5 +7,5 @@ AJAX update order review on checkout.
 ___
 
 ```php
-public WC_AJAX,update_order_review (  )
+public update_order_review (  )
 ```

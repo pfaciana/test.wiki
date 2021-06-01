@@ -7,15 +7,13 @@ Returns whether or not a discount has been applied.
 ___
 
 ```php
-public WC_Cart,has_discount ( $coupon_code = '', string $undefined = NULL ) : bool
+public has_discount ( string $coupon_code = '' ) : bool
 ```
 
 ### Parameters
 ___
 #### coupon_code
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Coupon code to check.
+> **Optional.** *(string)* Coupon code to check.  **Default: ''**
 
 ### Returns
 ___

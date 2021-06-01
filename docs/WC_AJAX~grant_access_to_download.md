@@ -7,5 +7,5 @@ Grant download permissions via ajax function.
 ___
 
 ```php
-public WC_AJAX,grant_access_to_download (  )
+public grant_access_to_download (  )
 ```

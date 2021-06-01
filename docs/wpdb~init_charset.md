@@ -7,7 +7,7 @@ Set $this->charset and $this->collate
 ___
 
 ```php
-public wpdb,init_charset (  )
+public init_charset (  )
 ```
 
 ### Changelog

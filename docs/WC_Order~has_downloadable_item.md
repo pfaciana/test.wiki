@@ -7,7 +7,7 @@ Returns true if the order contains a downloadable product.
 ___
 
 ```php
-public WC_Order,has_downloadable_item (  ) : bool
+public has_downloadable_item (  ) : bool
 ```
 
 ### Returns

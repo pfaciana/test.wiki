@@ -7,7 +7,7 @@ Whether the database queries are ready to start executing.
 ___
 
 ```php
-public bool $wpdb,ready = FALSE;
+public bool $ready = FALSE;
 ```
 
 ### Changelog

@@ -7,7 +7,7 @@ Amount of queries made
 ___
 
 ```php
-public int $wpdb,num_queries = 0;
+public int $num_queries = 0;
 ```
 
 ### Changelog

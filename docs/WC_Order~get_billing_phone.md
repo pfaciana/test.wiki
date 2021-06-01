@@ -7,15 +7,13 @@ Get billing phone.
 ___
 
 ```php
-public WC_Order,get_billing_phone ( $context = 'view', string $undefined = NULL ) : string
+public get_billing_phone ( string $context = 'view' ) : string
 ```
 
 ### Parameters
 ___
 #### context
-> **Optional.**   **Default: 'view'**
-#### undefined
-> **Required.** *(string)* What the value is for. Valid values are view and edit.
+> **Optional.** *(string)* What the value is for. Valid values are view and edit.  **Default: 'view'**
 
 ### Returns
 ___

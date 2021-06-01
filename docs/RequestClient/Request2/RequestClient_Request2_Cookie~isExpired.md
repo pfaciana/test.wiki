@@ -7,7 +7,7 @@ Determines if the cookie is expired or not
 ___
 
 ```php
-public Cookie,isExpired (  ) : bool
+public isExpired (  ) : bool
 ```
 
 A cookie is NOT expired if there is no `Expires`, `Max-Age` data provided `Expires` is in the past `Max-Age` is <= 0 !!note: `Max-Age` overrides `Expires`

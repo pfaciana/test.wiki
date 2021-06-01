@@ -7,7 +7,7 @@ Gets the cart tax (after calculation).
 ___
 
 ```php
-public WC_Cart,get_cart_tax (  ) : string
+public get_cart_tax (  ) : string
 ```
 
 ### Returns

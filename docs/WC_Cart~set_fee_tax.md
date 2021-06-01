@@ -7,14 +7,12 @@ Set fee tax.
 ___
 
 ```php
-public WC_Cart,set_fee_tax ( $value, string $undefined )
+public set_fee_tax ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Value to set.
 
 ### Changelog

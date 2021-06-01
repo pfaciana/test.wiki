@@ -7,7 +7,7 @@ List of Multisite global tables
 ___
 
 ```php
-public array $wpdb,ms_global_tables = ['blogs', 'blogmeta', 'signups', 'site', 'sitemeta', 'sitecategories', 'registration_log', 'blog_versions',];
+public array $ms_global_tables = ['blogs', 'blogmeta', 'signups', 'site', 'sitemeta', 'sitecategories', 'registration_log', 'blog_versions',];
 ```
 
 ### See Also

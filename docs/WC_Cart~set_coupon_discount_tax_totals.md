@@ -7,15 +7,13 @@ Sets the array of calculated coupon tax totals.
 ___
 
 ```php
-public WC_Cart,set_coupon_discount_tax_totals ( $value = [], array $undefined = NULL )
+public set_coupon_discount_tax_totals ( array $value = [] )
 ```
 
 ### Parameters
 ___
 #### value
-> **Optional.**   **Default: []**
-#### undefined
-> **Required.** *(array)* Value to set.
+> **Optional.** *(array)* Value to set.  **Default: []**
 
 ### Changelog
 ___

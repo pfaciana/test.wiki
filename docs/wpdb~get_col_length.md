@@ -7,18 +7,14 @@ Retrieve the maximum string length allowed in a given column. The length may eit
 ___
 
 ```php
-public wpdb,get_col_length ( $table, $column, string $undefined, string $undefined ) : array|false|WP_Error
+public get_col_length ( string $table, string $column ) : array|false|WP_Error
 ```
 
 ### Parameters
 ___
 #### table
-> **Required.**
-#### column
-> **Required.**
-#### undefined
 > **Required.** *(string)* Table name.
-#### undefined
+#### column
 > **Required.** *(string)* Column name.
 
 ### Returns

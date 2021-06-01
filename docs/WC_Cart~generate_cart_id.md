@@ -7,27 +7,19 @@ Generate a unique ID for the cart item being added.
 ___
 
 ```php
-public WC_Cart,generate_cart_id ( $product_id, $variation_id = 0, $variation = [], $cart_item_data = [], int $undefined = NULL, int $undefined = NULL, array $undefined = NULL, array $undefined = NULL ) : string
+public generate_cart_id ( int $product_id, int $variation_id = 0, array $variation = [], array $cart_item_data = [] ) : string
 ```
 
 ### Parameters
 ___
 #### product_id
-> **Required.**
-#### variation_id
-> **Optional.**   **Default: 0**
-#### variation
-> **Optional.**   **Default: []**
-#### cart_item_data
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(int)* - id of the product the key is being generated for.
-#### undefined
-> **Required.** *(int)* of the product the key is being generated for.
-#### undefined
-> **Required.** *(array)* data for the cart item.
-#### undefined
-> **Required.** *(array)* other cart item data passed which affects this items uniqueness in the cart.
+#### variation_id
+> **Optional.** *(int)* of the product the key is being generated for.  **Default: 0**
+#### variation
+> **Optional.** *(array)* data for the cart item.  **Default: []**
+#### cart_item_data
+> **Optional.** *(array)* other cart item data passed which affects this items uniqueness in the cart.  **Default: []**
 
 ### Returns
 ___

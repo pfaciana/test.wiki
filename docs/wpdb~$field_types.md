@@ -7,7 +7,7 @@ Format specifiers for DB columns. Columns not listed here default to %s. Initial
 ___
 
 ```php
-public array $wpdb,field_types = [];
+public array $field_types = [];
 ```
 
 Keys are column names, values are format types: 'ID' => '%d'

@@ -7,7 +7,7 @@ Gets the total discount amount.
 ___
 
 ```php
-public WC_Cart,get_total_discount (  ) : mixed
+public get_total_discount (  ) : mixed
 ```
 
 ### Returns

@@ -7,14 +7,12 @@ Set shipping city.
 ___
 
 ```php
-public WC_Order,set_shipping_city ( $value, string $undefined )
+public set_shipping_city ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping city.
 
 ### Throws

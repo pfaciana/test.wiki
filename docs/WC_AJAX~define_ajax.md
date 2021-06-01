@@ -7,5 +7,5 @@ Set WC AJAX constant and headers.
 ___
 
 ```php
-public WC_AJAX,define_ajax (  )
+public define_ajax (  )
 ```

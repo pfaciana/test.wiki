@@ -7,7 +7,7 @@ Adds an alert level message.
 ___
 
 ```php
-public WC_Logger_Interface,alert ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public alert ( string $message, array $context = [] )
 ```
 
 Action must be taken immediately. Example: Entire website down, database unavailable, etc.
@@ -15,10 +15,6 @@ Action must be taken immediately. Example: Entire website down, database unavail
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

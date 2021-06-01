@@ -7,14 +7,12 @@ Set billing state.
 ___
 
 ```php
-public WC_Order,set_billing_state ( $value, string $undefined )
+public set_billing_state ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing state.
 
 ### Throws

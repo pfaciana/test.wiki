@@ -7,15 +7,13 @@ Set all calculated totals.
 ___
 
 ```php
-public WC_Cart,set_totals ( $value = [], array $undefined = NULL )
+public set_totals ( array $value = [] )
 ```
 
 ### Parameters
 ___
 #### value
-> **Optional.**   **Default: []**
-#### undefined
-> **Required.** *(array)* Value to set.
+> **Optional.** *(array)* Value to set.  **Default: []**
 
 ### Changelog
 ___

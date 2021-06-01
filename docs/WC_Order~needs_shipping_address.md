@@ -7,7 +7,7 @@ Checks if an order needs display the shipping address, based on shipping method.
 ___
 
 ```php
-public WC_Order,needs_shipping_address (  ) : bool
+public needs_shipping_address (  ) : bool
 ```
 
 ### Returns

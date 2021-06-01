@@ -7,7 +7,7 @@ Get's the URL to edit the order in the backend.
 ___
 
 ```php
-public WC_Order,get_edit_order_url (  ) : string
+public get_edit_order_url (  ) : string
 ```
 
 ### Returns

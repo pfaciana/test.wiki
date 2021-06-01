@@ -7,7 +7,7 @@ Get a formatted billing full name.
 ___
 
 ```php
-public WC_Order,get_formatted_billing_full_name (  ) : string
+public get_formatted_billing_full_name (  ) : string
 ```
 
 ### Returns

@@ -7,7 +7,7 @@ Prepares a SQL query for safe execution. Uses sprintf()-like syntax.
 ___
 
 ```php
-public wpdb,prepare ( $query, $args, string $undefined, array|mixed $undefined, mixed $args,... ) : string|void
+public prepare ( string $query, array|mixed $args, mixed $args,... ) : string|void
 ```
 
 The following placeholders can be used in the query string: %d (integer) %f (float) %s (string)
@@ -25,12 +25,8 @@ Examples: $wpdb->prepare( "SELECT * FROM `table` WHERE `column` = %s AND `field`
 ### Parameters
 ___
 #### query
-> **Required.**
-#### args
-> **Required.**
-#### undefined
 > **Required.** *(string)* Query statement with sprintf()-like placeholders
-#### undefined
+#### args
 > **Required.** *(array|mixed)* The array of variables to substitute into the query's placeholders if being called with an array of arguments, or the first variable to substitute into the query's placeholders if being called with individual arguments.
 #### args,...
 > **Required.** *(mixed)* further variables to substitute into the query's placeholders if being called wih individual arguments.

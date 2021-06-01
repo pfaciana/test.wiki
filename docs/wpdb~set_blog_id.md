@@ -7,19 +7,15 @@ Sets blog id.
 ___
 
 ```php
-public wpdb,set_blog_id ( $blog_id, $network_id = 0, int $undefined = NULL, int $undefined = NULL ) : int
+public set_blog_id ( int $blog_id, int $network_id = 0 ) : int
 ```
 
 ### Parameters
 ___
 #### blog_id
-> **Required.**
-#### network_id
-> **Optional.**   **Default: 0**
-#### undefined
 > **Required.** *(int)*
-#### undefined
-> **Optional.** *(int)*
+#### network_id
+> **Optional.** *(int)*  **Default: 0**
 
 ### Returns
 ___

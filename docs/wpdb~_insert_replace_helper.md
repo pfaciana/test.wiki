@@ -7,7 +7,7 @@ Helper function for insert and replace.
 ___
 
 ```php
-public wpdb,_insert_replace_helper ( $table, $data, $format = NULL, $type = 'INSERT', string $undefined = NULL, array $undefined = NULL, array|string $undefined = NULL, string $undefined = NULL ) : int|false
+public _insert_replace_helper ( string $table, array $data, array|string $format = NULL, string $type = 'INSERT' ) : int|false
 ```
 
 Runs an insert or replace query based on $type argument.
@@ -15,20 +15,12 @@ Runs an insert or replace query based on $type argument.
 ### Parameters
 ___
 #### table
-> **Required.**
-#### data
-> **Required.**
-#### format
-> **Required.**
-#### type
-> **Optional.**   **Default: 'INSERT'**
-#### undefined
 > **Required.** *(string)* Table name
-#### undefined
+#### data
 > **Required.** *(array)* Data to insert (in column => value pairs). Both $data columns and $data values should be "raw" (neither should be SQL escaped). Sending a null value will cause the column to be set to NULL - the corresponding format is ignored in this case.
-#### undefined
-> **Optional.** *(array|string)* An array of formats to be mapped to each of the value in $data. If string, that format will be used for all of the values in $data. A format is one of '%d', '%f', '%s' (integer, float, string). If omitted, all values in $data will be treated as strings unless otherwise specified in wpdb::$field_types.  **Default: []**
-#### undefined
+#### format
+> **Optional.** *(array|string)* An array of formats to be mapped to each of the value in $data. If string, that format will be used for all of the values in $data. A format is one of '%d', '%f', '%s' (integer, float, string). If omitted, all values in $data will be treated as strings unless otherwise specified in wpdb::$field_types.  **Default: NULL**
+#### type
 > **Optional.** *(string)* What type of operation is this? INSERT or REPLACE.  **Default: 'INSERT'**
 
 ### Returns

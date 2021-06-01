@@ -7,7 +7,7 @@ Generates a URL to view an order from the my account page.
 ___
 
 ```php
-public WC_Order,get_view_order_url (  ) : string
+public get_view_order_url (  ) : string
 ```
 
 ### Returns

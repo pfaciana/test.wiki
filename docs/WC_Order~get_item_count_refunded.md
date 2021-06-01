@@ -7,15 +7,13 @@ Gets the count of order items of a certain type that have been refunded.
 ___
 
 ```php
-public WC_Order,get_item_count_refunded ( $item_type = '', string $undefined = NULL ) : string
+public get_item_count_refunded ( string $item_type = '' ) : string
 ```
 
 ### Parameters
 ___
 #### item_type
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Item type.
+> **Optional.** *(string)* Item type.  **Default: ''**
 
 ### Returns
 ___

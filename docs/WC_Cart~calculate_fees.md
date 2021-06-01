@@ -7,7 +7,7 @@ Trigger an action so 3rd parties can add custom fees.
 ___
 
 ```php
-public WC_Cart,calculate_fees (  )
+public calculate_fees (  )
 ```
 
 ### Changelog

@@ -7,7 +7,7 @@ List order notes (public) for the customer.
 ___
 
 ```php
-public WC_Order,get_customer_order_notes (  ) : array
+public get_customer_order_notes (  ) : array
 ```
 
 ### Returns

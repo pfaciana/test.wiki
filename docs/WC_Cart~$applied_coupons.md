@@ -7,5 +7,5 @@ Contains an array of coupon codes applied to the cart.
 ___
 
 ```php
-public array $WC_Cart,applied_coupons = [];
+public array $applied_coupons = [];
 ```

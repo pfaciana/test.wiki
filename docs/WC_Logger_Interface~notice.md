@@ -7,7 +7,7 @@ Adds a notice level message.
 ___
 
 ```php
-public WC_Logger_Interface,notice ( $message, $context = [], string $undefined = NULL, array $undefined = NULL )
+public notice ( string $message, array $context = [] )
 ```
 
 Normal but significant events.
@@ -15,10 +15,6 @@ Normal but significant events.
 ### Parameters
 ___
 #### message
-> **Required.**
-#### context
-> **Optional.**   **Default: []**
-#### undefined
 > **Required.** *(string)* Log message.
-#### undefined
+#### context
 > **Optional.** *(array)* Additional information for log handlers.  **Default: []**

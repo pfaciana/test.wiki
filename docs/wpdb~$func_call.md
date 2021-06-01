@@ -7,7 +7,7 @@ A textual description of the last query/get_row/get_var call
 ___
 
 ```php
-public string $wpdb,func_call ;
+public string $func_call ;
 ```
 
 ### Changelog

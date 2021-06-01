@@ -7,7 +7,7 @@ Generates a URL for the thanks page (order received).
 ___
 
 ```php
-public WC_Order,get_checkout_order_received_url (  ) : string
+public get_checkout_order_received_url (  ) : string
 ```
 
 ### Returns

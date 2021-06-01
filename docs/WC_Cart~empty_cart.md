@@ -7,12 +7,10 @@ Empties the cart and optionally the persistent cart too.
 ___
 
 ```php
-public WC_Cart,empty_cart ( $clear_persistent_cart = TRUE, bool $undefined = NULL )
+public empty_cart ( bool $clear_persistent_cart = TRUE )
 ```
 
 ### Parameters
 ___
 #### clear_persistent_cart
-> **Optional.**   **Default: TRUE**
-#### undefined
-> **Required.** *(bool)* Should the persistant cart be cleared too.  **Default: TRUE**
+> **Optional.** *(bool)* Should the persistant cart be cleared too.  **Default: TRUE**

@@ -7,15 +7,13 @@ Get the total number of items refunded.
 ___
 
 ```php
-public WC_Order,get_total_qty_refunded ( $item_type = 'line_item', string $undefined = NULL ) : int
+public get_total_qty_refunded ( string $item_type = 'line_item' ) : int
 ```
 
 ### Parameters
 ___
 #### item_type
-> **Optional.**   **Default: 'line_item'**
-#### undefined
-> **Required.** *(string)* Type of the item we're checking, if not a line_item.
+> **Optional.** *(string)* Type of the item we're checking, if not a line_item.  **Default: 'line_item'**
 
 ### Returns
 ___

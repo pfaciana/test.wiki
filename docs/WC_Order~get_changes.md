@@ -7,5 +7,5 @@ Expands the shipping and billing information in the changes array.
 ___
 
 ```php
-public WC_Order,get_changes (  )
+public get_changes (  )
 ```

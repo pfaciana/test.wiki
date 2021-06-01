@@ -7,7 +7,7 @@ Whether to suppress database errors.
 ___
 
 ```php
-public wpdb,suppress_errors ( $suppress = TRUE, bool $undefined = NULL ) : bool
+public suppress_errors ( bool $suppress = TRUE ) : bool
 ```
 
 By default database errors are suppressed, with a simple call to this function they can be enabled.
@@ -15,8 +15,6 @@ By default database errors are suppressed, with a simple call to this function t
 ### Parameters
 ___
 #### suppress
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Optional.** *(bool)* New value.  **Default: TRUE**
 
 ### Returns

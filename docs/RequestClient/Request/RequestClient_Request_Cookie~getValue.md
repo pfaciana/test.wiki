@@ -7,7 +7,7 @@ Get value for this cookie
 ___
 
 ```php
-public Cookie,getValue (  ) : mixed
+public getValue (  ) : mixed
 ```
 
 ### Returns

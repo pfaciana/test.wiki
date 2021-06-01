@@ -7,7 +7,7 @@ Count of rows returned by previous query
 ___
 
 ```php
-public int $wpdb,num_rows = 0;
+public int $num_rows = 0;
 ```
 
 ### Changelog

@@ -7,14 +7,12 @@ Set shipping state.
 ___
 
 ```php
-public WC_Order,set_shipping_state ( $value, string $undefined )
+public set_shipping_state ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping state.
 
 ### Throws

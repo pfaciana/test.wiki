@@ -7,15 +7,13 @@ Get a formatted billing address for the order.
 ___
 
 ```php
-public WC_Order,get_formatted_billing_address ( $empty_content = '', string $undefined = NULL ) : string
+public get_formatted_billing_address ( string $empty_content = '' ) : string
 ```
 
 ### Parameters
 ___
 #### empty_content
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Content to show if no address is present. @since 3.3.0.
+> **Optional.** *(string)* Content to show if no address is present. @since 3.3.0.  **Default: ''**
 
 ### Returns
 ___

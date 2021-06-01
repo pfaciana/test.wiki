@@ -7,14 +7,12 @@ Set shipping country.
 ___
 
 ```php
-public WC_Order,set_shipping_country ( $value, string $undefined )
+public set_shipping_country ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Shipping country.
 
 ### Throws

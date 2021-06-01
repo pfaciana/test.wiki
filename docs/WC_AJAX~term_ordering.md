@@ -7,5 +7,5 @@ Ajax request handling for categories ordering.
 ___
 
 ```php
-public WC_AJAX,term_ordering (  )
+public term_ordering (  )
 ```

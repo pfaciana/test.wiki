@@ -7,7 +7,7 @@ Get cart items quantities - merged so we can do accurate stock checks on items a
 ___
 
 ```php
-public WC_Cart,get_cart_item_quantities (  ) : array
+public get_cart_item_quantities (  ) : array
 ```
 
 ### Returns

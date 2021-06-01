@@ -7,7 +7,7 @@ List of WordPress per-blog tables
 ___
 
 ```php
-public array $wpdb,tables = ['posts', 'comments', 'links', 'options', 'postmeta', 'terms', 'term_taxonomy', 'term_relationships', 'termmeta', 'commentmeta',];
+public array $tables = ['posts', 'comments', 'links', 'options', 'postmeta', 'terms', 'term_taxonomy', 'term_relationships', 'termmeta', 'commentmeta',];
 ```
 
 ### See Also

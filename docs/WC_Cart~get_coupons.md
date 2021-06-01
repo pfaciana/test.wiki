@@ -7,14 +7,12 @@ Get array of applied coupon objects and codes.
 ___
 
 ```php
-public WC_Cart,get_coupons ( $deprecated = NULL, null $undefined = NULL ) : array
+public get_coupons ( null $deprecated = NULL ) : array
 ```
 
 ### Parameters
 ___
 #### deprecated
-> **Required.**
-#### undefined
 > **Required.** *(null)* No longer used.
 
 ### Returns

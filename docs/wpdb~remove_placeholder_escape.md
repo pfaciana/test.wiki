@@ -7,14 +7,12 @@ Removes the placeholder escape strings from a query.
 ___
 
 ```php
-public wpdb,remove_placeholder_escape ( $query, string $undefined ) : string
+public remove_placeholder_escape ( string $query ) : string
 ```
 
 ### Parameters
 ___
 #### query
-> **Required.**
-#### undefined
 > **Required.** *(string)* The query from which the placeholder will be removed.
 
 ### Returns

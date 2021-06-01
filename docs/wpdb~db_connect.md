@@ -7,7 +7,7 @@ Connect to and select database.
 ___
 
 ```php
-public wpdb,db_connect ( $allow_bail = TRUE, bool $undefined = NULL ) : bool
+public db_connect ( bool $allow_bail = TRUE ) : bool
 ```
 
 If $allow_bail is false, the lack of database connection will need to be handled manually.
@@ -15,8 +15,6 @@ If $allow_bail is false, the lack of database connection will need to be handled
 ### Parameters
 ___
 #### allow_bail
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Optional.** *(bool)* Allows the function to bail.  **Default: TRUE**
 
 ### Returns

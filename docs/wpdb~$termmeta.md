@@ -7,7 +7,7 @@ WordPress Term Meta table.
 ___
 
 ```php
-public string $wpdb,termmeta ;
+public string $termmeta ;
 ```
 
 ### Changelog

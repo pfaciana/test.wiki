@@ -7,15 +7,13 @@ See if order matches cart_hash.
 ___
 
 ```php
-public WC_Order,has_cart_hash ( $cart_hash = '', string $undefined = NULL ) : bool
+public has_cart_hash ( string $cart_hash = '' ) : bool
 ```
 
 ### Parameters
 ___
 #### cart_hash
-> **Optional.**   **Default: ''**
-#### undefined
-> **Required.** *(string)* Cart hash.
+> **Optional.** *(string)* Cart hash.  **Default: ''**
 
 ### Returns
 ___

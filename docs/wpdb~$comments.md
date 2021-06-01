@@ -7,7 +7,7 @@ WordPress Comments table
 ___
 
 ```php
-public string $wpdb,comments ;
+public string $comments ;
 ```
 
 ### Changelog

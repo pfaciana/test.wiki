@@ -7,5 +7,5 @@ Save variations via AJAX.
 ___
 
 ```php
-public WC_AJAX,save_variations (  )
+public save_variations (  )
 ```

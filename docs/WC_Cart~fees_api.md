@@ -7,7 +7,7 @@ Return reference to fees API.
 ___
 
 ```php
-public WC_Cart,fees_api (  ) : WC_Cart_Fees
+public fees_api (  ) : WC_Cart_Fees
 ```
 
 ### Returns

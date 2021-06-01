@@ -7,5 +7,5 @@ Constructor for the cart class. Loads options and hooks in the init method.
 ___
 
 ```php
-public WC_Cart,__construct (  )
+public __construct (  )
 ```

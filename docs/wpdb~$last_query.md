@@ -7,7 +7,7 @@ Last query made
 ___
 
 ```php
-public array $wpdb,last_query ;
+public array $last_query ;
 ```
 
 ### Changelog

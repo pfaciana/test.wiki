@@ -7,19 +7,15 @@ Get the discount amount for a used coupon.
 ___
 
 ```php
-public WC_Cart,get_coupon_discount_amount ( $code, $ex_tax = TRUE, string $undefined = NULL, bool $undefined = NULL ) : float
+public get_coupon_discount_amount ( string $code, bool $ex_tax = TRUE ) : float
 ```
 
 ### Parameters
 ___
 #### code
-> **Required.**
-#### ex_tax
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Required.** *(string)* coupon code.
-#### undefined
-> **Required.** *(bool)* inc or ex tax.
+#### ex_tax
+> **Optional.** *(bool)* inc or ex tax.  **Default: TRUE**
 
 ### Returns
 ___

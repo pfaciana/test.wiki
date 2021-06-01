@@ -7,14 +7,12 @@ Set order key.
 ___
 
 ```php
-public WC_Order,set_order_key ( $value, string $undefined )
+public set_order_key ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Max length 22 chars.
 
 ### Throws

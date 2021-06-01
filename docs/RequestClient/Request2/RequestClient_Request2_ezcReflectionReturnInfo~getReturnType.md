@@ -7,7 +7,7 @@ Register a post status. Do not use before init.
 ___
 
 ```php
-public ezcReflectionReturnInfo,getReturnType ( string $name = NULL, $value = NULL, $expires = 1, $path = '', $domain = '', $secure = FALSE, $httponly = FALSE, $samesite = NULL, $maxage = NULL, string $post_status = NULL, array|string $args = NULL ) : object
+public getReturnType ( string $name = NULL, $value = NULL, $expires = 1, $path = '', $domain = '', $secure = FALSE, $httponly = FALSE, $samesite = NULL, $maxage = NULL, string $post_status = NULL, array|string $args = NULL ) : object
 ```
 
 A simple function for creating or modifying a post status based on the parameters given. The function will accept an array (second optional parameter), along with a string for the post status name.

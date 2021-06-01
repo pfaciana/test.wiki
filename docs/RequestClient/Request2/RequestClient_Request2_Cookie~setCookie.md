@@ -7,7 +7,7 @@ Manually set all the cookie arguments
 ___
 
 ```php
-public Cookie,setCookie ( string $name = NULL, $value = NULL, $expires = 1, $path = '', $domain = '', $secure = FALSE, $httponly = FALSE, $samesite = NULL, $maxage = NULL, string $undefined = NULL, string $undefined = NULL, mixed $undefined = NULL, string $undefined = NULL, string $undefined = NULL, bool $undefined = NULL, bool $undefined = NULL, string $undefined = NULL, int $undefined = NULL ) : bool
+public setCookie ( string $name = NULL, string $value = NULL, mixed $expires = 1, string $path = '', string $domain = '', bool $secure = FALSE, bool $httponly = FALSE, string $samesite = NULL, int $maxage = NULL ) : bool
 ```
 
 The third parameter can also be an associative array of all remaining parameters
@@ -15,40 +15,22 @@ The third parameter can also be an associative array of all remaining parameters
 ### Parameters
 ___
 #### name
-> **Required.** *(string)*
-#### value
-> **Required.**
-#### expires
-> **Optional.**   **Default: 1**
-#### path
-> **Optional.**   **Default: ''**
-#### domain
-> **Optional.**   **Default: ''**
-#### secure
-> **Optional.**   **Default: FALSE**
-#### httponly
-> **Optional.**   **Default: FALSE**
-#### samesite
-> **Required.**
-#### maxage
-> **Required.**
-#### undefined
 > **Required.** *(string)* Name
-#### undefined
+#### value
 > **Required.** *(string)* Value
-#### undefined
-> **Required.** *(mixed)* Expires
-#### undefined
-> **Required.** *(string)* Path
-#### undefined
-> **Required.** *(string)* Domain
-#### undefined
-> **Required.** *(bool)* Secure
-#### undefined
-> **Required.** *(bool)* HttpOnly
-#### undefined
+#### expires
+> **Optional.** *(mixed)* Expires  **Default: 1**
+#### path
+> **Optional.** *(string)* Path  **Default: ''**
+#### domain
+> **Optional.** *(string)* Domain  **Default: ''**
+#### secure
+> **Optional.** *(bool)* Secure  **Default: FALSE**
+#### httponly
+> **Optional.** *(bool)* HttpOnly  **Default: FALSE**
+#### samesite
 > **Required.** *(string)* SameSite
-#### undefined
+#### maxage
 > **Required.** *(int)* Max-Age
 
 ### Returns

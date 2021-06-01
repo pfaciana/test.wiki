@@ -7,7 +7,7 @@ Bulk edit variations via AJAX.
 ___
 
 ```php
-public WC_AJAX,bulk_edit_variations (  )
+public bulk_edit_variations (  )
 ```
 
 ### Usage

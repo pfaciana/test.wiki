@@ -7,5 +7,5 @@ ___
 ___
 
 ```php
-public string $Cookie,uri ;
+public string $uri ;
 ```

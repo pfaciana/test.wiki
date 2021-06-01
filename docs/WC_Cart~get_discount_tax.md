@@ -7,7 +7,7 @@ Get discount_tax.
 ___
 
 ```php
-public WC_Cart,get_discount_tax (  ) : float
+public get_discount_tax (  ) : float
 ```
 
 ### Returns

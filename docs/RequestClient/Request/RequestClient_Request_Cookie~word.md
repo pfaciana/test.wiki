@@ -7,7 +7,7 @@ ___
 ___
 
 ```php
-public Cookie,word (  ) : string
+public word (  ) : string
 ```
 
 ### Returns

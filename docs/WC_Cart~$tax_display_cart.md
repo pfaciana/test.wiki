@@ -7,5 +7,5 @@ Are prices in the cart displayed inc or excl tax?
 ___
 
 ```php
-public string $WC_Cart,tax_display_cart = 'incl';
+public string $tax_display_cart = 'incl';
 ```

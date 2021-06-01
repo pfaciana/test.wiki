@@ -7,14 +7,12 @@ Set payment method title.
 ___
 
 ```php
-public WC_Order,set_payment_method_title ( $value, string $undefined )
+public set_payment_method_title ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Payment method title.
 
 ### Throws

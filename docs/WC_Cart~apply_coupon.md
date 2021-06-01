@@ -7,14 +7,12 @@ Applies a coupon code passed to the method.
 ___
 
 ```php
-public WC_Cart,apply_coupon ( $coupon_code, string $undefined ) : bool
+public apply_coupon ( string $coupon_code ) : bool
 ```
 
 ### Parameters
 ___
 #### coupon_code
-> **Required.**
-#### undefined
 > **Required.** *(string)* - The code to apply.
 
 ### Returns

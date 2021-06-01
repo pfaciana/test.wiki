@@ -7,19 +7,15 @@ Sets the table prefix for the WordPress tables.
 ___
 
 ```php
-public wpdb,set_prefix ( $prefix, $set_table_names = TRUE, string $undefined = NULL, bool $undefined = NULL ) : string|WP_Error
+public set_prefix ( string $prefix, bool $set_table_names = TRUE ) : string|WP_Error
 ```
 
 ### Parameters
 ___
 #### prefix
-> **Required.**
-#### set_table_names
-> **Optional.**   **Default: TRUE**
-#### undefined
 > **Required.** *(string)* Alphanumeric name for the new prefix.
-#### undefined
-> **Optional.** *(bool)* Whether the table names, e.g. wpdb::$posts, should be updated or not.
+#### set_table_names
+> **Optional.** *(bool)* Whether the table names, e.g. wpdb::$posts, should be updated or not.  **Default: TRUE**
 
 ### Returns
 ___

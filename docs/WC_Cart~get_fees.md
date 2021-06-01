@@ -7,7 +7,7 @@ Return all added fees from the Fees API.
 ___
 
 ```php
-public WC_Cart,get_fees (  ) : array
+public get_fees (  ) : array
 ```
 
 ### Returns

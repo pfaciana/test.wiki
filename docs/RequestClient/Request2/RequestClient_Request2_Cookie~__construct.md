@@ -7,20 +7,14 @@ Cookie constructor.
 ___
 
 ```php
-public Cookie,__construct ( $cookie = NULL, $url = NULL, $timestamp = NULL, string|array $undefined = NULL, string $undefined = NULL, int $undefined = NULL )
+public __construct ( string|array $cookie = NULL, string $url = NULL, int $timestamp = NULL )
 ```
 
 ### Parameters
 ___
 #### cookie
-> **Required.**
-#### url
-> **Required.**
-#### timestamp
-> **Required.**
-#### undefined
 > **Required.** *(string|array)* can be either a url encode string or a parsed array
-#### undefined
+#### url
 > **Required.** *(string)* current page url, used for Secure and Domain properties
-#### undefined
+#### timestamp
 > **Required.** *(int)* current time in Unix, used for Expires property  End Cookie constructor.

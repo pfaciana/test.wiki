@@ -7,7 +7,7 @@ Starts the timer, for debugging purposes.
 ___
 
 ```php
-public wpdb,timer_start (  ) : true
+public timer_start (  ) : true
 ```
 
 ### Returns

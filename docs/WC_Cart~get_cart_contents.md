@@ -7,7 +7,7 @@ Gets cart contents.
 ___
 
 ```php
-public WC_Cart,get_cart_contents (  ) : array
+public get_cart_contents (  ) : array
 ```
 
 ### Returns

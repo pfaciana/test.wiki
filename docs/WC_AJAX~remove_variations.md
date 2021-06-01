@@ -7,5 +7,5 @@ Delete variations via ajax function.
 ___
 
 ```php
-public WC_AJAX,remove_variations (  )
+public remove_variations (  )
 ```

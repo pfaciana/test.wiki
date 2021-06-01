@@ -7,5 +7,5 @@ Mark an order with a status.
 ___
 
 ```php
-public WC_AJAX,mark_order_status (  )
+public mark_order_status (  )
 ```

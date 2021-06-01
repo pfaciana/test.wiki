@@ -7,14 +7,12 @@ Returns a specific item in the cart.
 ___
 
 ```php
-public WC_Cart,get_cart_item ( $item_key, string $undefined ) : array
+public get_cart_item ( string $item_key ) : array
 ```
 
 ### Parameters
 ___
 #### item_key
-> **Required.**
-#### undefined
 > **Required.** *(string)* Cart item key.
 
 ### Returns

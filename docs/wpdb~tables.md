@@ -7,7 +7,7 @@ Returns an array of WordPress tables.
 ___
 
 ```php
-public wpdb,tables ( $scope = 'all', $prefix = TRUE, $blog_id = 0, string $undefined = NULL, bool $undefined = NULL, int $undefined = NULL ) : array
+public tables ( string $scope = 'all', bool $prefix = TRUE, int $blog_id = 0 ) : array
 ```
 
 Also allows for the CUSTOM_USER_TABLE and CUSTOM_USER_META_TABLE to override the WordPress users and usermeta tables that would otherwise be determined by the prefix.
@@ -19,16 +19,10 @@ The scope argument can take one of the following:
 ### Parameters
 ___
 #### scope
-> **Optional.**   **Default: 'all'**
-#### prefix
-> **Optional.**   **Default: TRUE**
-#### blog_id
-> **Optional.**   **Default: 0**
-#### undefined
 > **Optional.** *(string)* Can be all, global, ms_global, blog, or old tables.  **Default: 'all'**
-#### undefined
+#### prefix
 > **Optional.** *(bool)* Whether to include table prefixes.  **Default: 'true. If blog prefix is requested, then the custom users and usermeta tables will be mapped'**
-#### undefined
+#### blog_id
 > **Optional.** *(int)* The blog_id to prefix.  **Default: 'wpdb::$blogid. Used only when prefix is requested'**
 
 ### Returns

@@ -7,7 +7,7 @@ Multisite Site Metadata table
 ___
 
 ```php
-public string $wpdb,sitemeta ;
+public string $sitemeta ;
 ```
 
 ### Changelog

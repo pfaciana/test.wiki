@@ -7,7 +7,7 @@ Perform a MySQL database query, using current database connection.
 ___
 
 ```php
-public wpdb,query ( $query, string $undefined ) : int|bool
+public query ( string $query ) : int|bool
 ```
 
 More information can be found on the codex page.
@@ -15,8 +15,6 @@ More information can be found on the codex page.
 ### Parameters
 ___
 #### query
-> **Required.**
-#### undefined
 > **Required.** *(string)* Database query
 
 ### Returns

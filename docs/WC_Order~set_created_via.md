@@ -7,14 +7,12 @@ Set created via.
 ___
 
 ```php
-public WC_Order,set_created_via ( $value, string $undefined )
+public set_created_via ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Created via.
 
 ### Throws

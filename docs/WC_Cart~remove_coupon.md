@@ -7,14 +7,12 @@ Remove a single coupon by code.
 ___
 
 ```php
-public WC_Cart,remove_coupon ( $coupon_code, string $undefined ) : bool
+public remove_coupon ( string $coupon_code ) : bool
 ```
 
 ### Parameters
 ___
 #### coupon_code
-> **Required.**
-#### undefined
 > **Required.** *(string)* Code of the coupon to remove.
 
 ### Returns

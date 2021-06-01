@@ -7,7 +7,7 @@ Multisite Sitewide Terms table
 ___
 
 ```php
-public string $wpdb,sitecategories ;
+public string $sitecategories ;
 ```
 
 ### Changelog

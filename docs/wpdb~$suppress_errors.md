@@ -7,7 +7,7 @@ Whether to suppress errors during the DB bootstrapping.
 ___
 
 ```php
-public bool $wpdb,suppress_errors = FALSE;
+public bool $suppress_errors = FALSE;
 ```
 
 ### Changelog

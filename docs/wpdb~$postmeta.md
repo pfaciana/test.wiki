@@ -7,7 +7,7 @@ WordPress Post Metadata table
 ___
 
 ```php
-public string $wpdb,postmeta ;
+public string $postmeta ;
 ```
 
 ### Changelog

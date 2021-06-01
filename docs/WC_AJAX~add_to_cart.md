@@ -7,5 +7,5 @@ AJAX add to cart.
 ___
 
 ```php
-public WC_AJAX,add_to_cart (  )
+public add_to_cart (  )
 ```

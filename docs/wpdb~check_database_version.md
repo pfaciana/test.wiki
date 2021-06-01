@@ -7,7 +7,7 @@ Whether MySQL database is at least the required minimum version.
 ___
 
 ```php
-public wpdb,check_database_version (  ) : WP_Error|void
+public check_database_version (  ) : WP_Error|void
 ```
 
 ### Returns

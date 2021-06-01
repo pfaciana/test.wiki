@@ -7,14 +7,12 @@ Set billing email.
 ___
 
 ```php
-public WC_Order,set_billing_email ( $value, string $undefined )
+public set_billing_email ( string $value )
 ```
 
 ### Parameters
 ___
 #### value
-> **Required.**
-#### undefined
 > **Required.** *(string)* Billing email.
 
 ### Throws

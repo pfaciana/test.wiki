@@ -7,5 +7,5 @@ Toggle Featured status of a product from admin.
 ___
 
 ```php
-public WC_AJAX,feature_product (  )
+public feature_product (  )
 ```
