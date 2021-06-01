@@ -1,5 +1,5 @@
 
-# Cookie
+# \RequestClient\Request2\Cookie
 ___
 Class Cookie
 
@@ -8,6 +8,8 @@ Class Cookie
 ___
 
 ```php
+namespace RequestClient\Request2;
+
 abstract class Cookie extends CookieHeaders {
 
   /* Traits */

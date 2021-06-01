@@ -1,5 +1,5 @@
 
-# ezcReflectionReturnInfo
+# \RequestClient\Request2\ezcReflectionReturnInfo
 ___
 
 
@@ -8,6 +8,8 @@ ___
 ___
 
 ```php
+namespace RequestClient\Request2;
+
 trait ezcReflectionReturnInfo {
 
   /* Traits */

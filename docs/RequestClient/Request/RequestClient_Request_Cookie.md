@@ -1,5 +1,5 @@
 
-# Cookie
+# \RequestClient\Request\Cookie
 ___
 Class Cookie
 
@@ -8,6 +8,8 @@ Class Cookie
 ___
 
 ```php
+namespace RequestClient\Request;
+
 class Cookie {
 
   /* No Public Constants */
