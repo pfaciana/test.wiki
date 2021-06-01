@@ -11,7 +11,7 @@ ___
 abstract class Cookie extends CookieHeaders {
 
   /* Traits */
-  use CurlProxyTrait, CurlProxyTrait2
+  use CurlProxyTrait, CurlProxyTrait2;
 
   /* Constants */
   public array CONSTANT4 = 'constant value 4';

@@ -15,7 +15,7 @@ trait ezcReflectionReturnInfo {
     smallTalk from B;
     bigTalk from A;
     talk from B::bigTalk;
-  }
+  };
 
   /* Constants */
   None.
