@@ -13,4 +13,4 @@ wc_template_redirect (  )
 
 ___
 
-[Go back to the Phils Table of Contents](Phils-Table-of-Contents)
+[Go back to the Home](Home)
